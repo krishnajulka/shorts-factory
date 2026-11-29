@@ -39,6 +39,18 @@ in the first seconds and the rest watched only ~12 s. So, for every Short:
    Every line lands a laugh: surprising exact specifics ("forty pairs of shoes, on your
    credit card"), the third item in a list breaks the pattern, and quoted reactions of
    five words or fewer. Read LESSONS.md for what the audience laughed at and liked.
+5. **Write for adults 25-44 (retargeted 2026-11-29, owner approved).** YouTube
+   Analytics: 65% of our viewers are 25-44 (25-34: 31.9%, 35-44: 32.9%), only 18.5%
+   are 13-24. Top countries: Philippines, US, Malaysia, UK, Indonesia, Australia
+   (English-speaking, global). Our best Shorts were already adult-life topics: money
+   (saver-spender), work (too-honest), phone life (autocorrect-true). So the premise
+   comes from adult everyday life, the stuff people send to a friend or partner with
+   "this is so us": work and bosses, coworkers, meetings, rent and bills, salary day,
+   saving vs spending, dating, marriage and in-laws, parenting, group chats, being
+   tired, gym resolutions, online shopping, delivery apps, landlords, traffic.
+   Characters are adults (employees, couples, parents, roommates). Still
+   family-friendly and clean: no swearing, no gore, nothing sexual, no real people or
+   brands.
 
 ## The recipe (every Short)
 
@@ -126,7 +138,8 @@ narrator-hero's own signature.
   skeleton:
   1. **"What if" + want + obstacle in the first sentence or two.** "What if you were
      too strong to keep any job? Bolt wanted the new game, but had zero dollars."
-     Something every teen wants right now; a reason he can't have it. The title must
+     Something every working adult wants right now (a vacation, a day off, rent paid,
+     a new couch, a quiet weekend, a raise); a reason he can't have it. The title must
      NOT be another "He was too X to keep a job" (used six times by 2026-11-28 and
      the newest ones dropped); find a fresh angle every time.
   2. **Attempts, 3 (not more), each 1-2 sentences, ~5 seconds:** a real everyday job or
@@ -178,9 +191,9 @@ narrator-hero's own signature.
 Monday/Tuesday counter template, "Thanks, Ben" endings, "X never learns" endings,
 toddler-level stakes (chores, cake, Grandma's cookies), "small animal steals food".
 
-**Audience:** teens and young adults. Real stakes (danger, money, losing something,
-embarrassment, history), told the way a kid tells a friend: plain words, fast, a bit
-of attitude. Still family-friendly: no gore, no real people mocked, no brands or
+**Audience:** adults 25-44, worldwide English (see owner rule 5). Real adult stakes
+(money, job, rent, relationships, embarrassment, being exhausted), told the way you
+tell a funny story to a friend: plain words, fast, a bit of attitude. Still family-friendly: no gore, no real people mocked, no brands or
 copyrighted characters.
 
 ## Length and shape (the validator enforces these)
