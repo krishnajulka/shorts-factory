@@ -59,7 +59,18 @@ const validate = (story) => {
   need(firstScene <= 16, `scene 1 must be 16 words or fewer (has ${firstScene}) — cut to scene 2 within ~3 s so the opening never sits still`);
   need(story.hookCard === undefined || typeof story.hookCard === "boolean", "hookCard must be true or false");
   const totalWords = (story.scenes ?? []).reduce((n, s) => n + (s.text ?? "").split(/\s+/).filter(Boolean).length, 0);
-  need(totalWords >= 140 && totalWords <= 185, `narration is ${totalWords} words; keep it 140-185 (about 45-60 seconds once pauses are squeezed)`);
+  // Owner decision 2026-11-29: 45-60 s Shorts were swiped away (Instagram skip 38-43%,
+  // ~12 s watched). Short and tight: 25-35 s.
+  need(totalWords >= 80 && totalWords <= 115, `narration is ${totalWords} words; keep it 80-115 (about 25-35 seconds once pauses are squeezed)`);
+  need((story.scenes?.length ?? 0) <= 9, `${story.scenes?.length} scenes; use 6-9 for a 25-35 s Short`);
+  // Owner decision 2026-11-29: open on mystery, with "What if".
+  const firstSentence = (story.scenes?.[0]?.text ?? "").match(/^[^.!?]*[.!?]?/)[0].trim();
+  need(/^what if\b/i.test(firstSentence) && firstSentence.endsWith("?"), `the first sentence must be a "What if ...?" question (has "${firstSentence}")`);
+  // Owner decision 2026-11-29: no loop ending; the last line is the final punchline,
+  // never a repeat of the opening.
+  const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
+  const openingWords = firstSentence.toLowerCase().replace(/^what if\s+/, "").split(/\s+/).slice(0, 4).join(" ");
+  need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);
   need(phraseScenes.length <= 2, `catchphrase is on ${phraseScenes.length} scenes; use it at most twice (the first scene and the last)`);
@@ -170,7 +181,7 @@ const story = {
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
 console.log(`✓ Tightened voice: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-if (voiceSeconds < 44 || voiceSeconds > 61) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for 45-60 s (add or cut a beat)`);
+if (voiceSeconds < 24 || voiceSeconds > 37) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for 25-35 s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);
 writeFileSync(propsPath, props);

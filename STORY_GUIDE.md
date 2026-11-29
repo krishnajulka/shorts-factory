@@ -15,26 +15,44 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## Owner rules, 2026-11-29 (override anything below that disagrees)
+
+The 45-60 s Shorts were too long: on Instagram the newest ones lost 38-43% of viewers
+in the first seconds and the rest watched only ~12 s. So, for every Short:
+
+1. **25-35 seconds: 80-115 words, 6-9 scenes.** Cut every line that isn't a joke, a
+   reveal or a turn. If it could be shorter, make it shorter.
+2. **Open on mystery with "What if...?"** The first sentence is a "What if ...?"
+   question that makes the viewer need the answer: "What if every typo you sent came
+   true?" "What if you were too hungry to keep any job?" Hold back the full payoff:
+   the question promises something crazy, scene 2 starts delivering it. The `hook`
+   banner asks the same question in ≤ 6 words ("WHAT IF TYPOS CAME TRUE? 📱"). The
+   validator enforces it.
+3. **No loop ending.** Never repeat or echo the opening line at the end; it confused
+   viewers. The last line is the biggest punchline, and the video ends on it.
+4. **Funnier, faster.** No "You see," explainer lines (they are where people swipe).
+   Every line lands a laugh: surprising exact specifics ("forty pairs of shoes, on your
+   credit card"), the third item in a list breaks the pattern, and quoted reactions of
+   five words or fewer. Read LESSONS.md for what the audience laughed at and liked.
+
 ## The recipe (every Short)
 
-1. **Impossible hook, reason hidden (first sentence, 10 words or fewer).** Something that
-   sounds like it can't be true: "Seventy-four soldiers destroyed a bridge without
-   firing a shot." "In my town, your shadow does what you secretly want." No setup, no
-   date first, no names first.
+1. **"What if...?" hook, reason hidden (first sentence, 12 words or fewer).** A
+   question that sounds like it can't be true: "What if seventy-four soldiers broke a
+   bridge without firing a shot?" "What if your shadow did what you secretly want?"
+   No setup, no date first, no names first.
 2. **Setup in one breath.** Who, where, one exact number, and what's at stake.
 3. **The mocker.** Someone laughs at the hero or the situation, ideally in a short
    line in quotes: "An army, against giant chickens?" The hero stays calm.
 4. **Escalate three times.** It gets weirder or bigger in visible steps, and the
    mocker gets cockier. Every scene is the next step; never two scenes with the
    same beat.
-5. **"You see," (exactly once).** One plain line that explains the trick through
-   something the viewer has done themselves: pushing a swing, blowing on soup,
-   catching a phone as it slides off a table.
-6. **Payoff, shown not explained.** The biggest reveal is the last line. No moral, no
-   "and that's why", no call to follow after it (except the in-character like ask
-   in the quest montage type below).
-7. **Loop.** The last line flows back into the first one so a replay feels seamless
-   (the bridge Short ends with its own first sentence).
+5. **No "You see," explainer** (dropped 2026-11-29: explaining is where viewers swipe).
+   If the trick needs explaining, show it in the visuals instead.
+6. **Payoff, shown not explained.** The biggest reveal is the last line and the video
+   ends on it. No moral, no "and that's why", no call to follow after it (except the
+   in-character like ask in the quest montage type below).
+7. **No loop** (dropped 2026-11-29): never repeat the opening line at the end.
 
 ### Kill the swipe: the first 3 seconds (the owner's #1 priority)
 
@@ -46,9 +64,10 @@ s); the story file must give it something to work with:
   (shock, jump, grow, shake). Never open on characters just standing.
 - **Scene 1 is one sentence plus at most one short follow-up (≤ 16 words).** The
   premise lands in under 2.5 s; cut to scene 2 (new framing or setting) right after.
-- **The first sentence is the whole absurd situation**, said plainly: "You found a
-  genie, but your worst enemy gets double." Not a teaser, no names first, no setup.
-- **`hook` = the same situation in ≤ 6 words** plus one emoji ("ENEMY GETS DOUBLE 🧞").
+- **The first sentence is a "What if ...?" question about the absurd situation**:
+  "What if a genie gave your worst enemy double?" Clear enough to picture instantly,
+  mysterious enough that the viewer needs scene 2. No names first, no setup.
+- **`hook` = the same question in ≤ 6 words** plus one emoji ("WHAT IF ENEMY GETS DOUBLE? 🧞").
   Short enough to read in one glance; the banner disappears when sentence 1 ends.
 - `"hookCard": false` hides the banner entirely (A/B test; see LESSONS.md "Next
   experiment").
@@ -75,12 +94,13 @@ sentence only explains. So:
 6. **Blunder ending, ideally double.** First fail, then an even bigger one caused by
    the same trait ("he couldn't hear her through his noise-cancelling headphones...
    then he replied 'Are you available for a quick call next week?'").
-7. **Catchphrase bookends + loop.** The channel catchphrase right after the hook line
-   and again just before the last line, and the last line repeats/flows into the first.
+7. **Catchphrase bookends, no loop.** The channel catchphrase right after the hook
+   line and again just before the last line. The last line is new: never an echo of
+   the first.
 
 Dead air is removed automatically (every pause in the voice is squeezed to a split
-second), so a Short now runs about 3.2-3.4 words per second: write 140-185 words
-(the validator enforces it; about 160 is the sweet spot).
+second), so a Short now runs about 3.2-3.4 words per second: write 80-115 words
+(the validator enforces it; about 100 is the sweet spot, ~30 s).
 
 ### The channel catchphrase: "Yap! Yap! YAP!"
 
@@ -97,11 +117,14 @@ narrator-hero's own signature.
 ### Story types (rotate; never the same type twice in a row)
 
 - **Overpowered quest montage (the owner's favourite: write this one at least every
-  other Short).** Modelled on a 9.5M-view Short (53 s, ~150 words). Its exact skeleton:
-  1. **Want + obstacle in the first sentence.** "Bolt wanted the new game everyone's
-     waiting for, but he had zero dollars." Something every teen wants right now; a
-     reason he can't have it. Nothing else before it.
-  2. **Attempts, 4-5, each 2-3 sentences, ~6 seconds:** a real everyday job or
+  other Short).** Modelled on a 9.5M-view Short, cut down to our 25-35 s length. Its
+  skeleton:
+  1. **"What if" + want + obstacle in the first sentence or two.** "What if you were
+     too strong to keep any job? Bolt wanted the new game, but had zero dollars."
+     Something every teen wants right now; a reason he can't have it. The title must
+     NOT be another "He was too X to keep a job" (used six times by 2026-11-28 and
+     the newest ones dropped); find a fresh angle every time.
+  2. **Attempts, 3 (not more), each 1-2 sentences, ~5 seconds:** a real everyday job or
      try → he's absurdly too good at it, with a big exact number ("four hundred
      pizzas in four minutes") → a one-line quoted complaint from someone
      ("It arrived before I ordered it!") → he gets fired or it fails for a ridiculous
@@ -157,9 +180,10 @@ copyrighted characters.
 
 ## Length and shape (the validator enforces these)
 
-- **140-185 words total = 45-60 seconds** (pauses are squeezed out automatically). Never shorter, never longer.
-- 8-12 scenes, each `text` 8-20 words (validator allows 5-22).
-- First sentence of scene 1 ≤ 12 words; scene 1 ≤ 16 words in total.
+- **80-115 words total = 25-35 seconds** (pauses are squeezed out automatically). Never shorter, never longer.
+- 6-9 scenes, each `text` 8-18 words (validator allows 5-22).
+- First sentence of scene 1 is a "What if ...?" question of ≤ 12 words; scene 1 ≤ 16 words in total.
+- The last scene never repeats the opening (no loop).
 - Every scene has something moving: an action, a drop, a burst, a bouncing or
   collapsing set, a swing, a crowd, or `speed`. Static scenes are where people leave.
 - 1-2 stickers per scene on punchy words; 5-10 story `keywords` (lowercase words from
