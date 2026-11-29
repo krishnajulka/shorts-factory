@@ -17,6 +17,11 @@ views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 
 ## Owner rules, 2026-11-29 (override anything below that disagrees)
 
+**Rule zero, permanent (owner): make the swipe-away rate as low as possible.** Every
+choice (premise, first sentence, first frame, length, every line) is judged first by
+"will this make someone swipe?" The Instagram skip rate in stories/IG_STATS.md and
+YouTube's % watched are the scoreboard. Never remove this rule.
+
 The 45-60 s Shorts were too long: on Instagram the newest ones lost 38-43% of viewers
 in the first seconds and the rest watched only ~12 s. So, for every Short:
 
