@@ -15,3 +15,4 @@ checks this list so a story is never posted twice.
 - 2026-11-27 — 2026-11-27-brave-scaredy — https://www.instagram.com/reel/DgPkH4KADdr/ (full screen)
 - 2026-11-28 — 2026-11-28-planner-improviser — https://www.instagram.com/reel/DgRw-HJxDWg/ (full screen)
 - 2026-11-28 — 2026-11-28-too-hungry — https://www.instagram.com/reel/DgSN8jvhwH2/ (full screen)
+- 2026-11-29 — 2026-11-29-autocorrect-true — https://www.instagram.com/reel/DgT13JXProz/ (full screen)

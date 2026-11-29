@@ -1,0 +1,155 @@
+{
+  "id": "2026-11-29-autocorrect-true",
+  "title": "Autocorrect Comes True",
+  "youtube": {
+    "title": "Your phone makes everything you type come true, but autocorrect ruins it 📱😱",
+    "description": "Your phone makes everything you type come true, but autocorrect ruins it. One text to Max, and a hippo is on the couch... #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "autocorrect", "funny", "animation", "phone", "hippo"]
+  },
+  "logline": "Everything you type on your phone comes true, but autocorrect changes one word every time: a pit, a hippo, a mall and finally a giant hen. Turning autocorrect off turns it on.",
+  "comment": "What would YOUR autocorrect ruin? 📱",
+  "hook": "AUTOCORRECT MAKES TYPOS COME TRUE 📱",
+  "narrator": "liam",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["phone", "autocorrect", "pit", "hippo", "mall", "shoes", "hen", "max"],
+  "cast": {
+    "you": { "species": "bean", "color": "#4dabf7", "name": "You" },
+    "max": { "species": "bean", "color": "#f4a261", "name": "Max" },
+    "hippo": { "emoji": "🦛" },
+    "hen": { "emoji": "🐔" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your phone makes everything you type come true, but autocorrect ruins it.",
+      "setting": "room",
+      "light": "gold",
+      "focus": "you",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "you", "x": 380, "mood": "shock", "face": "right", "hold": "📱", "action": "jump", "at": "phone" }
+      ],
+      "stickers": [{ "word": "phone", "emoji": "📱" }]
+    },
+    {
+      "id": "max",
+      "text": "Your best friend Max laughed. \"Fake,\" he said. \"Type something.\" You typed: \"I want a pet.\"",
+      "setting": "room",
+      "light": "day",
+      "focus": "max",
+      "actors": [
+        { "who": "you", "x": 260, "mood": "smug", "face": "right", "hold": "📱" },
+        { "who": "max", "x": 740, "mood": "smug", "face": "left", "size": 1.2 }
+      ],
+      "stickers": [{ "word": "pet", "emoji": "🐶" }]
+    },
+    {
+      "id": "pit",
+      "text": "Autocorrect sent: \"I want a pit.\" The floor vanished. Max fell down a pit two miles deep.",
+      "setting": "room",
+      "light": "danger",
+      "focus": "max",
+      "effects": ["shake"],
+      "actors": [
+        { "who": "you", "x": 240, "mood": "shock", "face": "right", "hold": "📱" },
+        { "who": "max", "x": 740, "mood": "shock", "face": "left", "size": 1.2, "action": "fall", "at": "fell" }
+      ],
+      "flash": "vanished",
+      "stickers": [{ "word": "pit", "emoji": "🕳️" }]
+    },
+    {
+      "id": "hippo",
+      "text": "You panicked and typed: \"Send help.\" Autocorrect sent: \"Send hippo.\" A hippo crashed through the roof.",
+      "setting": "room",
+      "light": "danger",
+      "focus": "hippo",
+      "actors": [
+        { "who": "you", "x": 240, "mood": "shock", "face": "right", "hold": "📱" },
+        { "who": "hippo", "x": 700, "mood": "smug", "face": "left", "size": 1.7, "action": "enter", "at": "crashed" }
+      ],
+      "burst": { "at": "crashed", "emoji": "💥" },
+      "stickers": [{ "word": "hippo", "emoji": "🦛" }]
+    },
+    {
+      "id": "mall",
+      "text": "Max climbed out on its back, screaming. You typed: \"Stop!\" Autocorrect sent: \"Shop!\" The whole city became one giant mall.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "you",
+      "actors": [
+        { "who": "you", "x": 220, "mood": "shock", "face": "right", "hold": "📱" },
+        { "who": "max", "x": 520, "mood": "shock", "face": "left", "action": "shake", "at": "screaming" },
+        { "who": "hippo", "x": 820, "mood": "happy", "face": "left", "size": 1.5 }
+      ],
+      "burst": { "at": "mall", "emoji": "🛍️" },
+      "stickers": [{ "word": "Shop", "emoji": "🛍️" }]
+    },
+    {
+      "id": "shoes",
+      "text": "The hippo bought forty pairs of shoes. On your credit card.",
+      "setting": "city",
+      "light": "day",
+      "focus": "hippo",
+      "actors": [
+        { "who": "you", "x": 240, "mood": "sad", "face": "right", "action": "faint", "at": "card" },
+        { "who": "hippo", "x": 700, "mood": "smug", "face": "left", "size": 1.6, "hold": "👟", "action": "jump", "at": "forty" }
+      ],
+      "burst": { "at": "forty", "emoji": "👟" },
+      "stickers": [{ "word": "card", "emoji": "💳" }]
+    },
+    {
+      "id": "yousee",
+      "text": "You see, it's like texting with a cracked screen. Your thumb never lands where you aimed.",
+      "setting": "room",
+      "light": "day",
+      "focus": "you",
+      "actors": [
+        { "who": "you", "x": 400, "mood": "sad", "face": "right", "hold": "📱", "action": "shake", "at": "thumb" }
+      ],
+      "stickers": [{ "word": "cracked", "emoji": "💔" }]
+    },
+    {
+      "id": "off",
+      "text": "So you made the smartest move ever. You typed: \"Turn autocorrect off.\" Autocorrect sent: \"Turn autocorrect ON.\"",
+      "setting": "room",
+      "light": "gold",
+      "focus": "you",
+      "effects": ["rays"],
+      "actors": [
+        { "who": "you", "x": 320, "mood": "happy", "face": "right", "hold": "📱", "action": "jump", "at": "smartest" },
+        { "who": "max", "x": 700, "mood": "shock", "face": "left" }
+      ],
+      "flash": "ON",
+      "stickers": [{ "word": "ON", "emoji": "🔛" }]
+    },
+    {
+      "id": "end",
+      "text": "Max begged you to stop typing. You nodded, and typed: \"The end.\" Autocorrect sent: \"The hen.\"",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "max",
+      "actors": [
+        { "who": "you", "x": 240, "mood": "sad", "face": "right", "hold": "📱" },
+        { "who": "max", "x": 720, "mood": "sad", "face": "left", "action": "shake", "at": "begged" }
+      ],
+      "stickers": [{ "word": "hen", "emoji": "🐔" }]
+    },
+    {
+      "id": "loop",
+      "text": "A hen the size of a mall landed on your phone. Your phone makes everything you type come true,",
+      "setting": "city",
+      "light": "danger",
+      "focus": "you",
+      "catchphrase": "before",
+      "effects": ["shake"],
+      "actors": [
+        { "who": "you", "x": 240, "mood": "shock", "face": "right" },
+        { "who": "hen", "x": 700, "mood": "smug", "face": "left", "size": 1.9, "action": "enter", "at": "landed" }
+      ],
+      "flash": "landed"
+    }
+  ]
+}
