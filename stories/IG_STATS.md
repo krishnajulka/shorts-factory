@@ -1,9 +1,10 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-11-30 by vidiq_instagram_owner_insights (reels). 2 followers. All Reels are 45-60 s (old format); no 25-35 s Reel yet.
+Updated 2026-11-30 by vidiq_instagram_owner_insights (reels). 2 followers. First 25-35 s Reel: endless-call (2026-11-30).
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30-endless-call | 1703 | 14 | 0 | 0 | 0 | 54.2 | 22.7 | 2026-11-30 | https://www.instagram.com/reel/DgWgjTcxLT3/ |
 | 2026-11-29-too-curious | 1148 | 11 | 0 | 0 | 0 | 26.1 | 30.9 | 2026-11-29 | https://www.instagram.com/reel/DgUXZEJMtlH/ |
 | 2026-11-29-autocorrect-true | 1710 | 33 | 0 | 1 | 0 | 48.1 | 23.0 | 2026-11-29 | https://www.instagram.com/reel/DgT13JXProz/ |
 | 2026-11-28-too-hungry | 543 | 3 | 0 | 0 | 0 | 24.9 | 38.4 | 2026-11-28 | https://www.instagram.com/reel/DgSN8jvhwH2/ |
