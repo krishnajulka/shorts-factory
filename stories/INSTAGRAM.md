@@ -17,3 +17,4 @@ checks this list so a story is never posted twice.
 - 2026-11-28 — 2026-11-28-too-hungry — https://www.instagram.com/reel/DgSN8jvhwH2/ (full screen)
 - 2026-11-29 — 2026-11-29-autocorrect-true — https://www.instagram.com/reel/DgT13JXProz/ (full screen)
 - 2026-11-29 — 2026-11-29-too-curious — https://www.instagram.com/reel/DgUXZEJMtlH/ (full screen)
+- 2026-11-30 — 2026-11-30-endless-call — https://www.instagram.com/reel/DgWgjTcxLT3/ (full screen)
