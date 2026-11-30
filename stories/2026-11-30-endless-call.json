@@ -1,0 +1,99 @@
+{
+  "id": "2026-11-30-endless-call",
+  "title": "The Five-Minute Call",
+  "youtube": {
+    "title": "What if your boss's five-minute call never ended? 💻😭",
+    "description": "What if your boss's five-minute call never ended? It started at nine. You're still on it... #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "boss", "work", "meeting", "funny", "animation"]
+  },
+  "logline": "Your boss starts a five-minute call that never ends: lunch, midnight, a wedding and a toddler later you finally say it could have been an email, and your boss schedules a call about that.",
+  "comment": "How long was your longest 'quick call'? 💻",
+  "hook": "WHAT IF THE CALL NEVER ENDED? 💻",
+  "narrator": "liam",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["boss", "call", "update", "mute", "greg", "synergy", "email", "agenda"],
+  "cast": {
+    "you": { "species": "bean", "color": "#4dabf7", "name": "You" },
+    "boss": { "species": "bean", "color": "#6c757d", "name": "Boss" },
+    "greg": { "species": "bean", "color": "#f4a261", "name": "Greg" },
+    "toddler": { "emoji": "👶" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if your boss's five-minute call never ended? It began at nine. You're still on it.",
+      "setting": "room", "light": "gold", "focus": "you", "catchphrase": "after",
+      "actors": [
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "hold": "💻", "action": "shake", "at": "ended" },
+        { "who": "boss", "x": 780, "mood": "smug", "face": "left", "size": 1.2 }
+      ],
+      "stickers": [{ "word": "five-minute", "emoji": "⏱️" }]
+    },
+    {
+      "id": "lunch",
+      "text": "By lunch, he said, \"Quick update.\" Forty people nodded. Nobody had an update.",
+      "setting": "room", "light": "day", "focus": "boss",
+      "crowd": { "who": "greg", "count": 20, "mood": "sad", "until": "nodded" },
+      "actors": [
+        { "who": "boss", "x": 540, "mood": "smug", "face": "left", "size": 1.3, "action": "bow", "at": "update" }
+      ],
+      "stickers": [{ "word": "Forty", "emoji": "👥" }]
+    },
+    {
+      "id": "midnight",
+      "text": "By midnight you'd eaten dinner, showered, and cried. All on mute.",
+      "setting": "room", "light": "night", "focus": "you",
+      "actors": [
+        { "who": "you", "x": 540, "mood": "sad", "face": "right", "hold": "🍝", "action": "shake", "at": "cried" }
+      ],
+      "stickers": [{ "word": "mute", "emoji": "🔇" }]
+    },
+    {
+      "id": "greg",
+      "text": "Day three, Greg from Accounting got married on the call. Boss said, \"Congrats. Back to it.\"",
+      "setting": "room", "light": "gold", "focus": "greg",
+      "actors": [
+        { "who": "greg", "x": 330, "mood": "happy", "face": "right", "hat": "🎩", "action": "jump", "at": "married" },
+        { "who": "boss", "x": 760, "mood": "smug", "face": "left", "size": 1.2 }
+      ],
+      "burst": { "at": "married", "emoji": "💍" },
+      "stickers": [{ "word": "married", "emoji": "💒" }]
+    },
+    {
+      "id": "year",
+      "text": "By year two, you'd been promoted twice, and your toddler's first word was \"Synergy.\"",
+      "setting": "room", "light": "dusk", "focus": "toddler",
+      "actors": [
+        { "who": "you", "x": 260, "mood": "sad", "face": "right", "hold": "💻" },
+        { "who": "toddler", "x": 720, "mood": "happy", "face": "left", "size": 1.4, "action": "jump", "at": "Synergy" }
+      ],
+      "stickers": [{ "word": "promoted", "emoji": "📈" }]
+    },
+    {
+      "id": "email",
+      "text": "You finally unmuted. \"This could have been an email!\" The whole call gasped.",
+      "setting": "room", "light": "danger", "focus": "you",
+      "effects": ["shake"],
+      "crowd": { "who": "greg", "count": 24, "mood": "shock", "until": "gasped" },
+      "actors": [
+        { "who": "you", "x": 540, "mood": "angry", "face": "right", "size": 1.3, "action": "jump", "at": "email" }
+      ],
+      "flash": "email",
+      "stickers": [{ "word": "email", "emoji": "📧" }]
+    },
+    {
+      "id": "end",
+      "text": "Everyone cheered. Your boss nodded slowly. \"Great idea. Let's hop on a quick call about it.\"",
+      "setting": "room", "light": "gold", "focus": "boss", "catchphrase": "before",
+      "effects": ["rays"],
+      "actors": [
+        { "who": "you", "x": 260, "mood": "shock", "face": "right", "action": "faint", "at": "call" },
+        { "who": "boss", "x": 780, "mood": "smug", "face": "left", "size": 1.3, "action": "bow", "at": "Great" }
+      ],
+      "stickers": [{ "word": "call", "emoji": "📞" }]
+    }
+  ]
+}
