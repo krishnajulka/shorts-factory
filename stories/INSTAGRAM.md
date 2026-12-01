@@ -19,3 +19,4 @@ checks this list so a story is never posted twice.
 - 2026-11-29 — 2026-11-29-too-curious — https://www.instagram.com/reel/DgUXZEJMtlH/ (full screen)
 - 2026-11-30 — 2026-11-30-endless-call — https://www.instagram.com/reel/DgWgjTcxLT3/ (full screen)
 - 2026-11-30 — 2026-11-30-haggler — https://www.instagram.com/reel/DgW1wUTNVXW/ (full screen)
+- 2026-12-01 — 2026-12-01-vanishing-salary — https://www.instagram.com/reel/DgY-A4RyeNY/ (full screen)
