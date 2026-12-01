@@ -8,8 +8,9 @@ evidence wins. Cite the stories a lesson comes from.
 
 ## Next experiment
 
-0. **Quest montage with a social/adult trait, no job list (2026-12-01-yes-woman, 12 PM IST).** Hero "can't say no" and her free Saturday is eaten by boss, neighbor and a stranger's wedding; blunder = she finally types "no" and panics into inviting the whole office. 34 s, Kokoro voice. Judge at 24 h: YouTube likes/views vs haggler (1,000 / 11) and Instagram skip vs 22.7% / 54% watched. Hypothesis: a relatable people-pleaser trait beats earlier fantasy traits (strong, fast, lucky). Next Short (4 PM) must NOT be a quest montage: use a second-person dilemma on adult life.
-0a. **Open: vanishing-salary (dilemma, adult money pain, 8 AM IST 12-01).** At ~4 h: 429 YouTube views, 9 likes (2.1% like rate, the best of the new format so far vs endless-call 0.3%, haggler 1.1%). Instagram not read this run. Hypothesis (1 Short): salary-day money pain likes better than work-call humour; verify at 24 h.
+0. **Dilemma with a couples/home-life premise (2026-12-01-snitch-fridge, 4 PM IST).** Fridge texts your partner every midnight snack; blunder = toaster snitches after you unplug, partner is standing behind you. 33 s, Kokoro voice. Judge at 24 h: YouTube like rate vs vanishing-salary (17 likes / 706 views = 2.4% at ~7 h, best of the new format) and yes-woman; Instagram skip vs 22.7% (endless-call). Hypothesis: relatable couple/home humour likes at least as well as money pain.
+0a. **Open: yes-woman (quest montage, social trait).** At ~3 h: 301 YouTube views, 3 likes (1.0%); Instagram not read. Judge at 24 h against haggler (1,004 / 11) .
+0b **Open: vanishing-salary (dilemma, adult money pain, 8 AM IST 12-01).** At ~4 h: 429 YouTube views, 9 likes (2.1% like rate, the best of the new format so far vs endless-call 0.3%, haggler 1.1%). Instagram not read this run. Hypothesis (1 Short): salary-day money pain likes better than work-call humour; verify at 24 h.
 0b. **Open: haggler (quest montage, money angle).** YouTube ~1,000 views, 11 likes (1.1%); Instagram numbers unavailable.
 0c. **Open: endless-call.** YouTube ~1,114 views, 3 likes (0.3%); Instagram 54.2% watched / 22.7% skip (best watch time of the account). Funny but not likeable; money premises like better.
 

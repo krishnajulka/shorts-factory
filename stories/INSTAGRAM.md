@@ -21,3 +21,4 @@ checks this list so a story is never posted twice.
 - 2026-11-30 — 2026-11-30-haggler — https://www.instagram.com/reel/DgW1wUTNVXW/ (full screen)
 - 2026-12-01 — 2026-12-01-vanishing-salary — https://www.instagram.com/reel/DgY-A4RyeNY/ (full screen)
 - 2026-12-01 — 2026-12-01-yes-woman — https://www.instagram.com/reel/DgZZqkLh6zX/ (full screen)
+- 2026-12-01 — 2026-12-01-snitch-fridge — https://www.instagram.com/reel/DgZ1Yo-h1t6/ (full screen)
