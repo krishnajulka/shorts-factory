@@ -22,3 +22,4 @@ checks this list so a story is never posted twice.
 - 2026-12-01 — 2026-12-01-vanishing-salary — https://www.instagram.com/reel/DgY-A4RyeNY/ (full screen)
 - 2026-12-01 — 2026-12-01-yes-woman — https://www.instagram.com/reel/DgZZqkLh6zX/ (full screen)
 - 2026-12-01 — 2026-12-01-snitch-fridge — https://www.instagram.com/reel/DgZ1Yo-h1t6/ (full screen)
+- 2026-12-02 — 2026-12-02-too-early — https://www.instagram.com/reel/DgbjDUXgiBi/ (full screen)
