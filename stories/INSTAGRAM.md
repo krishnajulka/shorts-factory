@@ -24,3 +24,4 @@ checks this list so a story is never posted twice.
 - 2026-12-01 — 2026-12-01-snitch-fridge — https://www.instagram.com/reel/DgZ1Yo-h1t6/ (full screen)
 - 2026-12-02 — 2026-12-02-too-early — https://www.instagram.com/reel/DgbjDUXgiBi/ (full screen)
 - 2026-12-02 — 2026-12-02-rent-per-minute — https://www.instagram.com/reel/Dgb-Pjdu_e3/ (full screen)
+- 2026-12-02 — 2026-12-02-no-secrets — https://www.instagram.com/reel/DgcZ6f3Tr3O/ (full screen)
