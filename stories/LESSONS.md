@@ -158,3 +158,25 @@ evidence wins. Cite the stories a lesson comes from.
 - Planting a detail early that pays off (crooked wings → fits through the crooked gap).
 
 **2026-12-01 8 AM run (101 Shorts, 78 subs, ~76.8k views):** ceiling still ~1,100 YouTube views (autocorrect-true 1,119, too-honest 1,116, endless-call 1,095, haggler 980 at ~20 h). Likes: haggler 11 (1.1%), autocorrect 14 (1.3%), endless-call 3 (0.3%). Instagram insights and paid research were NOT available this run: vidIQ credits are at 1 (balance resets next billing cycle), so IG_STATS.md is unchanged from 11-30. Publishing to Instagram still works (free). Trends (refreshed today): top is long (Hindi/Ghibli, 150-180 s) plus one 31 s real-story frog Short (2.9M) and a 36 s Hindi ghost-comedy (8M); median 137 s. Owner note stands: our 25-35 s length is far below the trending median; only change with the owner's OK.
+
+## 2026-12-03: YouTube "stayed" % (did not swipe away) is now in STATS.md
+
+YouTube's engaged views ÷ views = the share of viewers who did NOT swipe away. It is the
+number YouTube uses to decide whether a Short leaves the ~1,000-view test. STATS.md now
+has a "stayed" column. Read it first every run, before views.
+
+What it showed (the averages per format):
+- "In my town, ..." rule-world openings (11-24/25): **60-69% stayed**, the best on the channel
+  (broken promises 62%, every lie 69%, Thanksgiving never ends 69%).
+- "He was too X to keep a job" (11-25..29): 47-58%.
+- "What if ...?" openings (11-30..12-01): 46-51% so far. That is LOWER than "In my town".
+- Old kids/animal stories (Oct-Nov): 27-57%, mostly ~45%.
+- Even 69% stayed still stopped at ~1,000 views. A breakout needs 70%+ AND something
+  more (see the layout test below).
+- Shorts posted as the 4th upload of a day (14:50 UTC) got almost no views (3-26). Never
+  post more than 3 a day.
+
+LAYOUT A/B TEST (from 2026-12-04): youtube.mjs uploads every other story to YouTube as the
+FULL-SCREEN render (the Instagram version, which gets 1,500-1,700 views and ~23% skip on
+Instagram). STATS.md marks those as "FULL SCREEN" in the bottom column. After 6+ of each,
+compare stayed % and views, and keep the winner.

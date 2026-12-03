@@ -121,10 +121,24 @@ const accessToken = async () => {
   }
 };
 
+// Layout A/B test (2026-12-03): every other story goes to YouTube as the
+// full-screen render (<id>.ig.mp4, the Instagram version), the rest as the
+// split screen. A story's "youtubeLayout": "full" | "split" overrides it.
+const TEST_START = "2026-12-04";
+const layoutFor = (story) => {
+  if (story.youtubeLayout === "full" || story.youtubeLayout === "split") return story.youtubeLayout;
+  if (!story.id || story.id < TEST_START) return "split";
+  const ids = readdirSync(join(root, "stories"))
+    .filter((f) => f.endsWith(".json") && f.slice(0, -5) >= TEST_START && f.slice(0, -5) < story.id).length;
+  return ids % 2 === 0 ? "full" : "split";
+};
+
 const upload = async (storyArg) => {
   const story = JSON.parse(readFileSync(join(root, storyArg), "utf8"));
   const outDir = join(root, "out/shorts", story.id);
-  const video = join(outDir, `${story.id}.mp4`);
+  const layout = layoutFor(story);
+  const video = join(outDir, layout === "full" ? `${story.id}.ig.mp4` : `${story.id}.mp4`);
+  console.log(`YouTube layout for this Short: ${layout === "full" ? "FULL SCREEN" : "split screen"}`);
   const record = join(outDir, "youtube.json");
   if (existsSync(record)) {
     console.log(`Already uploaded: https://youtube.com/shorts/${JSON.parse(readFileSync(record, "utf8")).videoId} (delete ${record} to re-upload)`);
@@ -267,11 +281,11 @@ const stats = async () => {
   // Watch-time metrics from YouTube Analytics (lags ~1-2 days behind views).
   const today = new Date().toISOString().slice(0, 10);
   const analytics = await getJson(
-    `https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-01-01&endDate=${today}&metrics=views,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained&dimensions=video&maxResults=200&sort=-views`,
+    `https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-01-01&endDate=${today}&metrics=views,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained,engagedViews&dimensions=video&maxResults=200&sort=-views`,
     token,
     { optional: true },
   );
-  const byVideo = Object.fromEntries((analytics?.rows ?? []).map((r) => [r[0], { avgSeconds: r[2], avgPercent: r[3], shares: r[5], subs: r[6] }]));
+  const byVideo = Object.fromEntries((analytics?.rows ?? []).map((r) => [r[0], { avgSeconds: r[2], avgPercent: r[3], shares: r[5], subs: r[6], stayed: r[1] ? Math.round((100 * r[7]) / r[1]) : undefined }]));
 
   const stories = readdirSync(join(root, "stories"))
     .filter((f) => f.endsWith(".json"))
@@ -290,21 +304,22 @@ const stats = async () => {
         views: Number(v.statistics.viewCount ?? 0),
         likes: Number(v.statistics.likeCount ?? 0),
         comments: Number(v.statistics.commentCount ?? 0),
+        stayed: a.stayed === undefined ? "—" : `${a.stayed}%`,
         avgPercent: a.avgPercent === undefined ? "—" : `${Math.round(a.avgPercent)}%`,
         avgSeconds: a.avgSeconds === undefined ? "—" : `${Math.round(a.avgSeconds)}s`,
         subs: a.subs ?? "—",
         narrator: s?.narrator ?? "?",
-        bottom: s?.bottom ?? "?",
+        bottom: s ? (layoutFor(s) === "full" ? "FULL SCREEN" : s.bottom ?? "?") : "?",
         url: `https://youtube.com/shorts/${v.id}`,
       };
     })
     .sort((a, b) => b.views - a.views);
 
-  const header = "| views | likes | comments | avg watched | avg seconds | subs gained | story | narrator | bottom | published (UTC) | title |\n|---|---|---|---|---|---|---|---|---|---|---|";
-  const lines = rows.map((r) => `| ${r.views} | ${r.likes} | ${r.comments} | ${r.avgPercent} | ${r.avgSeconds} | ${r.subs} | ${r.story} | ${r.narrator} | ${r.bottom} | ${r.published} | [${r.title.replace(/\|/g, "/")}](${r.url}) |`);
+  const header = "| views | stayed | likes | comments | avg watched | avg seconds | subs gained | story | narrator | bottom | published (UTC) | title |\n|---|---|---|---|---|---|---|---|---|---|---|---|";
+  const lines = rows.map((r) => `| ${r.views} | ${r.stayed} | ${r.likes} | ${r.comments} | ${r.avgPercent} | ${r.avgSeconds} | ${r.subs} | ${r.story} | ${r.narrator} | ${r.bottom} | ${r.published} | [${r.title.replace(/\|/g, "/")}](${r.url}) |`);
   const body = `# Channel stats\n\nUpdated ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC by \`node scripts/youtube.mjs stats\`. **Subscribers: ${channel.items[0].statistics.subscriberCount} · total channel views: ${channel.items[0].statistics.viewCount} · videos: ${channel.items[0].statistics.videoCount}.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
-Sorted by views. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).\n\n${header}\n${lines.join("\n")}\n`;
+Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).\n\n${header}\n${lines.join("\n")}\n`;
   writeFileSync(join(root, "stories/STATS.md"), body);
   console.log(`✓ Wrote stories/STATS.md (${rows.length} videos)`);
 };
