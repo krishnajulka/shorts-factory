@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-03-balance-voice",
+  "title": "Balance Voice",
+  "youtube": {
+    "title": "What if a voice announced your bank balance at every checkout? 💳😭",
+    "description": "What if a voice announced your bank balance out loud at every checkout? Coffee, groceries, a first date, and payday. #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "money", "bank", "payday", "adulting", "broke", "funny", "animation"]
+  },
+  "logline": "A voice announces your bank balance out loud at every checkout, so strangers pity you, your date matches you, and on payday the whole store cheers until it subtracts the rent.",
+  "comment": "What would your balance voice say today? 💳",
+  "hook": "WHAT IF CHECKOUT SAID YOUR BALANCE? 💳",
+  "narrator": "jessica",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["balance", "checkout", "eleven", "cookie", "date", "payday", "rent", "cheered"],
+  "cast": {
+    "you": { "species": "bean", "color": "#4dabf7", "name": "You" },
+    "clerk": { "species": "bean", "color": "#e76f51", "name": "Barista" },
+    "date": { "species": "bean", "color": "#f783ac", "name": "Date" },
+    "card": { "emoji": "💳" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if a voice announced your bank balance at every checkout? Ding. Eleven dollars.",
+      "setting": "city", "light": "gold", "focus": "you", "catchphrase": "after",
+      "actors": [
+        { "who": "you", "x": 380, "mood": "shock", "face": "right", "hold": "💳", "action": "shake", "at": "voice" },
+        { "who": "clerk", "x": 780, "mood": "shock", "face": "left", "size": 1.2 }
+      ],
+      "burst": { "at": "Ding.", "emoji": "💵" },
+      "stickers": [{ "word": "balance", "emoji": "💳" }]
+    },
+    {
+      "id": "coffee",
+      "text": "At the coffee shop, the barista heard it. She gave you a free cookie and a look of pity.",
+      "setting": "city", "light": "day", "focus": "clerk",
+      "actors": [
+        { "who": "clerk", "x": 760, "mood": "sad", "face": "left", "size": 1.2, "hold": "🍪", "action": "bow", "at": "cookie" },
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "action": "jump", "at": "free" }
+      ],
+      "stickers": [{ "word": "cookie", "emoji": "🍪" }]
+    },
+    {
+      "id": "store",
+      "text": "At the grocery store, strangers left coupons in your cart. A man cried by the eggs.",
+      "setting": "city", "light": "dusk", "focus": "you",
+      "effects": ["speed"],
+      "crowd": { "who": "clerk", "count": 6, "mood": "sad", "until": "eggs" },
+      "actors": [
+        { "who": "you", "x": 400, "mood": "shock", "face": "right", "hold": "🛒", "action": "run", "at": "strangers" }
+      ],
+      "drop": { "at": "coupons", "emoji": "🎟️", "to": "you" },
+      "stickers": [{ "word": "eggs", "emoji": "🥚" }]
+    },
+    {
+      "id": "cash",
+      "text": "So you went cash only. The ATM announced it to the whole line, then applauded.",
+      "setting": "city", "light": "night", "focus": "you",
+      "actors": [
+        { "who": "you", "x": 300, "mood": "angry", "face": "right", "action": "shake", "at": "announced" },
+        { "who": "clerk", "x": 780, "mood": "smug", "face": "left", "size": 1.2, "hold": "🏧" }
+      ],
+      "stickers": [{ "word": "ATM", "emoji": "🏧" }]
+    },
+    {
+      "id": "date",
+      "text": "Date night. The check came. The voice said, \"Eleven dollars.\" She said, \"Mine is nine.\" Love.",
+      "setting": "room", "light": "dusk", "focus": "date",
+      "actors": [
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "hold": "💳" },
+        { "who": "date", "x": 780, "mood": "happy", "face": "left", "hold": "💳", "action": "jump", "at": "Love." }
+      ],
+      "burst": { "at": "Love.", "emoji": "💕" },
+      "stickers": [{ "word": "nine", "emoji": "9️⃣" }]
+    },
+    {
+      "id": "payday",
+      "text": "Friday, payday. You tapped your card and the voice said, \"Two thousand dollars.\" The store cheered.",
+      "setting": "city", "light": "gold", "focus": "you",
+      "effects": ["confetti"],
+      "crowd": { "who": "clerk", "count": 10, "mood": "happy", "until": "cheered." },
+      "actors": [
+        { "who": "you", "x": 540, "mood": "happy", "face": "right", "size": 1.3, "hold": "💳", "action": "jump", "at": "Two" }
+      ],
+      "stickers": [{ "word": "thousand", "emoji": "🤑" }]
+    },
+    {
+      "id": "end",
+      "text": "Then it added, \"After rent, eleven dollars.\" Behind you, the barista handed over a cookie.",
+      "setting": "city", "light": "danger", "focus": "you", "catchphrase": "before",
+      "effects": ["vignette"],
+      "actors": [
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "size": 1.3, "action": "shake", "at": "eleven" },
+        { "who": "clerk", "x": 780, "mood": "sad", "face": "left", "size": 1.2, "hold": "🍪", "action": "bow", "at": "cookie" }
+      ],
+      "flash": "rent,",
+      "stickers": [{ "word": "cookie", "emoji": "🍪" }]
+    }
+  ]
+}

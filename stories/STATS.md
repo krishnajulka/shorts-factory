@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-02 10:44 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 78 · total channel views: 80198 · videos: 106.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-03 02:45 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 79 · total channel views: 81976 · videos: 107.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -14,11 +14,11 @@ Sorted by views. "avg watched" is the average share of the Short people watched 
 | 1285 | 6 | 1 | 58% | 25s | 2 | 2026-10-25-ghost-sings | jessica | rings | 2026-10-25 10:48 | [Something under his bed whimpered every midnight 👻🎺](https://youtube.com/shorts/C4JYNIc7OO8) |
 | 1272 | 14 | 0 | 47% | 16s | 1 | 2026-10-27-gnome-walks | callum | territory | 2026-10-27 10:48 | [The garden gnome creeps closer every night 🧙😨](https://youtube.com/shorts/NBmGvHy1gTA) |
 | 1272 | 20 | 0 | 61% | 19s | 3 | 2026-10-27-spider-prank | jessica | breakout | 2026-10-27 02:48 | [He pranked his sister 30 days. She waited. 🕷️😂](https://youtube.com/shorts/0XgtY0D88cs) |
-| 1262 | 11 | 0 | 49% | 16s | 4 | 2026-10-26-parrot-whistle | callum | plinko | 2026-10-26 02:50 | [Every dog in town howls at HIS house at 2 AM 🐕🌙](https://youtube.com/shorts/73KGEtWYnDM) |
+| 1263 | 11 | 0 | 49% | 16s | 4 | 2026-10-26-parrot-whistle | callum | plinko | 2026-10-26 02:50 | [Every dog in town howls at HIS house at 2 AM 🐕🌙](https://youtube.com/shorts/73KGEtWYnDM) |
 | 1260 | 16 | 0 | 63% | 18s | 1 | 2026-10-26-vacuum-race | liam | race | 2026-10-26 06:49 | [His robot vacuum sneaks out every night 🤖🏁](https://youtube.com/shorts/i6Eq3vQ2cM4) |
 | 1183 | 13 | 2 | 61% | 17s | 4 | 2026-11-03-tiny-door | callum | stack | 2026-11-03 02:51 | [A tiny door grew in her wall. Day 5: it opened 🚪🐭](https://youtube.com/shorts/xtPj8yMYS5c) |
 | 1165 | 9 | 0 | 66% | 24s | 0 | 2026-10-30-five-minutes | jessica | dominoes | 2026-10-30 10:53 | [Dad said five more minutes. Kiki counted. ⏰😤](https://youtube.com/shorts/7DQdrsduFw8) |
-| 1154 | 3 | 1 | 62% | 19s | 1 | 2026-11-30-endless-call | liam | parkour | 2026-11-30 03:27 | [What if your boss's five-minute call never ended? 💻😭](https://youtube.com/shorts/fVfFvc4JFvU) |
+| 1157 | 3 | 1 | 63% | 19s | 1 | 2026-11-30-endless-call | liam | parkour | 2026-11-30 03:27 | [What if your boss's five-minute call never ended? 💻😭](https://youtube.com/shorts/fVfFvc4JFvU) |
 | 1129 | 8 | 0 | 40% | 19s | 1 | 2026-10-30-scarecrow-nest | jessica | stack | 2026-10-30 06:59 | [The scarecrow had ONE job: scare crows 🐦🌾](https://youtube.com/shorts/N3qaQVc2pw8) |
 | 1123 | 14 | 3 | 57% | 30s | 0 | 2026-11-29-autocorrect-true | liam | parkour | 2026-11-29 03:15 | [Your phone makes everything you type come true, but autocorrect ruins it 📱😱](https://youtube.com/shorts/6zsDA9KV6r4) |
 | 1119 | 10 | 1 | 59% | 32s | 2 | 2026-11-26-too-honest | liam | parkour | 2026-11-26 02:58 | [He was too honest to keep a job 🤥😂](https://youtube.com/shorts/9OWUjawqHLM) |
@@ -28,13 +28,13 @@ Sorted by views. "avg watched" is the average share of the Short people watched 
 | 1072 | 15 | 0 | 77% | 25s | 3 | 2026-10-29-snail-race | liam | race | 2026-10-29 02:49 | [A snail challenged a cheetah to a race. He won. 🐌🏁](https://youtube.com/shorts/bF4ibGemgHw) |
 | 1054 | 9 | 2 | 51% | 28s | 0 | 2026-11-26-pilot-faints | jessica | parkour | 2026-11-26 07:05 | [The pilot fainted, and you're the only gamer onboard ✈️😱](https://youtube.com/shorts/ex7BpYvenaQ) |
 | 1052 | 17 | 4 | 76% | 36s | 3 | 2026-11-25-genie-double | liam | parkour | 2026-11-25 10:57 | [You found a genie, but your worst enemy gets double 🧞😤](https://youtube.com/shorts/1_lZh2WVDoU) |
+| 1048 | 19 | 1 | 66% | 21s | 0 | 2026-12-01-vanishing-salary | liam | parkour | 2026-12-01 03:02 | [What if your salary vanished one second after payday? 💸😭](https://youtube.com/shorts/4zER_nvWGxw) |
 | 1048 | 12 | 1 | 49% | 25s | 2 | 2026-11-28-too-polite | liam | parkour | 2026-11-28 03:27 | [He was too polite to keep a job 🙏😂](https://youtube.com/shorts/dZuhSQPci8k) |
-| 1046 | 19 | 1 | — | — | — | 2026-12-01-vanishing-salary | liam | parkour | 2026-12-01 03:02 | [What if your salary vanished one second after payday? 💸😭](https://youtube.com/shorts/4zER_nvWGxw) |
 | 1041 | 4 | 1 | 58% | 19s | 0 | 2026-11-19-hidden-controller | jessica | dominoes | 2026-11-19 02:51 | [Ben hid Mia's game controller every day 🎮😈 (Part 19)](https://youtube.com/shorts/oxFyOKi5f-I) |
 | 1039 | 9 | 1 | 75% | 24s | 1 | 2026-11-17-teleporter-box | jessica | obby | 2026-11-17 16:08 | [Ben built a fake TELEPORTER for Mia 📦😈 (Part 17)](https://youtube.com/shorts/NXevdpa6AgQ) |
+| 1038 | 11 | 1 | 57% | 20s | 1 | 2026-11-30-haggler | liam | parkour | 2026-11-30 07:11 | [What if you haggled with everything? 🤑😂](https://youtube.com/shorts/p6qoHU42nBM) |
 | 1037 | 10 | 1 | 42% | 15s | 1 | 2026-11-05-nine-lives | george | stack | 2026-11-05 02:53 | [A cat had 9 lives. A red dot wanted all of them 🐱🔴](https://youtube.com/shorts/PkzwUHKpmjY) |
 | 1034 | 12 | 2 | 56% | 19s | 1 | 2026-11-02-moon-mouse | george | stack | 2026-11-02 02:55 | [Every night, the moon gets smaller. Here's why 🌙🐭](https://youtube.com/shorts/iqEKdZh334o) |
-| 1033 | 11 | 1 | 0% | 0s | 0 | 2026-11-30-haggler | liam | parkour | 2026-11-30 07:11 | [What if you haggled with everything? 🤑😂](https://youtube.com/shorts/p6qoHU42nBM) |
 | 1031 | 11 | 1 | 66% | 18s | 0 | 2026-11-02-toll-booth | jessica | obby | 2026-11-02 06:52 | [Ben charged his sister a toll to walk 🪙😈 (Part 3)](https://youtube.com/shorts/jUo7wREt27g) |
 | 1028 | 12 | 1 | 63% | 21s | 3 | 2026-11-04-puppy-chores | george | stack | 2026-11-04 02:51 | [He did 5 days of chores to earn a puppy 🐶🧹](https://youtube.com/shorts/92dmzQBv6Ok) |
 | 1028 | 5 | 1 | 69% | 22s | 0 | 2026-11-03-rabbit-tower | liam | dominoes | 2026-11-03 00:52 | [A snail raced a rabbit up 100 floors 🐌🐇 (Part 3)](https://youtube.com/shorts/xzKwdmUnI0o) |
@@ -49,17 +49,18 @@ Sorted by views. "avg watched" is the average share of the Short people watched 
 | 997 | 12 | 1 | 68% | 20s | 0 | 2026-11-19-crow-gifts | liam | stack | 2026-11-19 07:08 | [Why crows bring you gifts 🐦🥜](https://youtube.com/shorts/JzXCaLTv51o) |
 | 996 | 7 | 1 | 45% | 26s | 0 | 2026-11-27-too-lucky | callum | parkour | 2026-11-27 07:29 | [He was too lucky to keep a job 🍀😂](https://youtube.com/shorts/maYpTUHkpgI) |
 | 994 | 9 | 1 | 44% | 17s | 1 | 2026-11-20-firefly-blinks | george | obby | 2026-11-20 10:51 | [A firefly had 5 blinks of light left ✨🐢](https://youtube.com/shorts/2Jl7wWwP2cI) |
+| 985 | 9 | 1 | 0% | 0s | 0 | 2026-12-01-yes-woman | liam | parkour | 2026-12-01 07:04 | [What if you couldn't say no to anyone? 😬😂](https://youtube.com/shorts/8xKYrFTlFIU) |
 | 985 | 9 | 1 | 61% | 19s | 1 | 2026-11-18-creeping-plant | callum | obby | 2026-11-18 10:49 | [Every night, his plant crept closer to his bed 🪴😨](https://youtube.com/shorts/ldyE2aNLwZQ) |
 | 983 | 6 | 1 | 39% | 15s | 0 | 2026-11-09-sandcastle-tide | george | obby | 2026-11-09 02:54 | [Five towers. Five waves. Grandpa was late 🏰🌊](https://youtube.com/shorts/oDZSCWKz5pU) |
-| 981 | 9 | 1 | — | — | — | 2026-12-01-yes-woman | liam | parkour | 2026-12-01 07:04 | [What if you couldn't say no to anyone? 😬😂](https://youtube.com/shorts/8xKYrFTlFIU) |
 | 980 | 13 | 1 | 46% | 25s | 2 | 2026-11-29-too-curious | liam | parkour | 2026-11-29 07:35 | [He was too curious to keep a job 🔴😂](https://youtube.com/shorts/_7z1K5eiiLI) |
 | 977 | 6 | 0 | 33% | 20s | 0 | 2026-10-25-lighthouse-looked-away | george | wheel | 2026-10-24 18:46 | [The lighthouse that turned AWAY from the sea 🗼🌊](https://youtube.com/shorts/sRxTZhzLgsc) |
 | 970 | 10 | 1 | 61% | 18s | 1 | 2026-11-12-floor-lava | jessica | stack | 2026-11-12 10:50 | [Ben yelled 'the floor is LAVA' at Mia 🌋😈 (Part 15)](https://youtube.com/shorts/sl2b1lT6Guo) |
 | 970 | 5 | 1 | 65% | 20s | 1 | 2026-11-05-simon-says | jessica | obby | 2026-11-05 06:53 | [Ben played Simon Says with his sister 🗣️😈 (Part 6)](https://youtube.com/shorts/WDcg9ZzixkQ) |
 | 960 | 11 | 1 | 45% | 14s | 2 | 2026-11-08-toys-closer | callum | dominoes | 2026-11-08 06:52 | [Every night, Jo's toys crept closer to his bed 🧸😨](https://youtube.com/shorts/J8pZft59oas) |
-| 956 | 9 | 1 | — | — | — | 2026-12-01-snitch-fridge | liam | parkour | 2026-12-01 11:06 | [What if your fridge reported every midnight snack to your partner? 🧀😂](https://youtube.com/shorts/J9lNqbG38_A) |
 | 956 | 3 | 1 | 81% | 21s | 1 | 2026-11-04-beach-hole | jessica | soap | 2026-11-04 06:53 | [Ben dug a trap for his sister at the beach 🕳️😈 (Part 5)](https://youtube.com/shorts/V2z6QgjoYTc) |
 | 953 | 11 | 2 | 66% | 17s | 2 | 2026-11-08-diwali-lamps | jessica | obby | 2026-11-08 02:51 | [Ben blew out Mia's Diwali lamps 🪔😈 (Part 8)](https://youtube.com/shorts/mASfWXVvgsQ) |
+| 952 | 8 | 1 | — | — | — | 2026-12-02-rent-per-minute | liam | parkour | 2026-12-02 07:01 | [What if your landlord charged rent per minute you're home? 🏠⏱️](https://youtube.com/shorts/SSmkAFmnU9w) |
+| 951 | 9 | 1 | — | — | — | 2026-12-01-snitch-fridge | liam | parkour | 2026-12-01 11:06 | [What if your fridge reported every midnight snack to your partner? 🧀😂](https://youtube.com/shorts/J9lNqbG38_A) |
 | 949 | 12 | 2 | 51% | 15s | 2 | 2026-10-31-candy-tax | jessica | obby | 2026-10-31 06:57 | [Ben taxed Mia's Halloween candy 🎃🌶️ (Part 2)](https://youtube.com/shorts/sar3PMsNJaA) |
 | 948 | 7 | 1 | 57% | 19s | 2 | 2026-11-18-ice-cream-truck | jessica | stack | 2026-11-18 06:52 | [Ben said the ice cream truck was SOLD OUT 🍦😈 (Part 18)](https://youtube.com/shorts/Z_dp6zw-eQU) |
 | 946 | 6 | 1 | 60% | 28s | 3 | 2026-11-24-bridge-break | liam | parkour | 2026-11-24 06:17 | [74 soldiers broke a bridge without firing a shot 🌉💥](https://youtube.com/shorts/vWaUkooL_gI) |
@@ -69,20 +70,20 @@ Sorted by views. "avg watched" is the average share of the Short people watched 
 | 936 | 10 | 0 | 45% | 24s | 3 | duck-doorstep | brian | spiral | 2026-10-24 17:20 | [Someone left a duck on her doorstep for 400 days 🦆](https://youtube.com/shorts/ssowpmlm8cA) |
 | 933 | 15 | 1 | 64% | 19s | 1 | 2026-11-07-wet-paint | jessica | dominoes | 2026-11-07 06:52 | [Ben put a fake WET PAINT sign on the sofa 🎨😈 (Part 7)](https://youtube.com/shorts/9077upeWUno) |
 | 923 | 14 | 0 | 49% | 18s | 2 | 2026-10-28-elevator-buttons | callum | spiral | 2026-10-28 10:51 | [His elevator grows ONE new button every night 🛗😨](https://youtube.com/shorts/oblZwk-IGWU) |
+| 918 | 9 | 1 | — | — | — | 2026-12-02-no-secrets | jessica | parkour | 2026-12-02 11:04 | [What if you could not keep one secret? 🤐😂](https://youtube.com/shorts/xuhwjtcYyoI) |
 | 918 | 4 | 1 | 52% | 16s | 0 | 2026-11-09-radio-ghost | jessica | dominoes | 2026-11-09 06:51 | [Ben whispered 'ghost' messages to scare Mia 👻📻 (Part 10)](https://youtube.com/shorts/HX9I560YYto) |
+| 916 | 5 | 1 | — | — | — | 2026-12-02-too-early | liam | parkour | 2026-12-02 03:04 | [What if you arrived everywhere a day early? ⏰😂](https://youtube.com/shorts/PP1vMd_uJJY) |
 | 914 | 7 | 1 | 68% | 21s | 1 | 2026-11-08-fort-rules | jessica | stack | 2026-11-08 10:55 | [Ben built a fort with 5 rules against Mia 🏰😈 (Part 9)](https://youtube.com/shorts/LnR4adlaLZI) |
 | 911 | 9 | 1 | 54% | 16s | 0 | 2026-11-12-salt-cupcakes | jessica | obby | 2026-11-12 02:53 | [Ben swapped Mia's sugar for salt 🧁🧂 (Part 14)](https://youtube.com/shorts/mF16U7atl9g) |
 | 907 | 8 | 1 | 54% | 16s | 1 | 2026-11-10-broccoli-monster | jessica | stack | 2026-11-10 10:53 | [Ben pretended to be a monster under Mia's bed 👻🥦 (Part 12)](https://youtube.com/shorts/YgdawD6XG6k) |
 | 901 | 7 | 1 | 50% | 16s | 1 | 2026-11-11-stair-creaks | callum | stack | 2026-11-11 10:49 | [Every night, something creaks closer to her room 🪜😨](https://youtube.com/shorts/KaWxREDLCk8) |
 | 900 | 6 | 1 | 47% | 15s | 2 | 2026-11-20-red-balloon | brian | dominoes | 2026-11-20 02:51 | [Every day, a red balloon floated closer to her 🎈😨](https://youtube.com/shorts/yW6QTGw185k) |
 | 895 | 10 | 1 | 64% | 18s | 1 | 2026-11-11-freeze-cookies | jessica | dominoes | 2026-11-11 06:50 | [Ben froze Mia and ate Grandma's cookies 🍪😈 (Part 13)](https://youtube.com/shorts/CeyoPrNWGD8) |
-| 890 | 4 | 1 | — | — | — | 2026-12-02-too-early | liam | parkour | 2026-12-02 03:04 | [What if you arrived everywhere a day early? ⏰😂](https://youtube.com/shorts/PP1vMd_uJJY) |
 | 889 | 9 | 1 | 55% | 14s | 1 | 2026-11-12-owl-squeak | liam | dominoes | 2026-11-12 06:52 | [Why owls turn their heads all the way around 🦉🐭](https://youtube.com/shorts/NpzcDNCJVCM) |
 | 886 | 8 | 1 | 67% | 22s | 1 | 2026-11-20-fast-clock | jessica | stack | 2026-11-20 06:52 | [Ben set Mia's clock one hour FAST every day ⏰😈 (Part 21)](https://youtube.com/shorts/x9MsIsF7E6Y) |
 | 850 | 4 | 1 | 43% | 14s | 0 | 2026-11-10-whoopee-cushion | jessica | obby | 2026-11-10 02:52 | [Ben hid a toot cushion on Mia's chair 5 days 💨🪑 (Part 11)](https://youtube.com/shorts/7U5I1Vcb1wM) |
 | 789 | 5 | 1 | 45% | 27s | 1 | 2026-11-28-planner-improviser | george | parkour | 2026-11-28 07:28 | [Planner vs Improviser: who wins one day at the theme park? 🎢📋](https://youtube.com/shorts/UkQcFC6CHRc) |
 | 702 | 6 | 1 | 38% | 15s | 0 | 2026-11-01-robot-letter | george | soap | 2026-11-01 10:42 | [A tiny robot had 90% battery to deliver ONE letter 🤖✉️](https://youtube.com/shorts/vhcChf9fh-s) |
-| 656 | 9 | 1 | — | — | — | 2026-12-02-rent-per-minute | liam | parkour | 2026-12-02 07:01 | [What if your landlord charged rent per minute you're home? 🏠⏱️](https://youtube.com/shorts/SSmkAFmnU9w) |
 | 580 | 2 | 1 | 51% | 18s | 0 | 2026-11-09-rooster-sun | george | stack | 2026-11-09 10:53 | [Why roosters scream at the sun every morning 🐓☀️](https://youtube.com/shorts/-QoM6Fu03uM) |
 | 426 | 6 | 0 | 61% | 21s | 0 | 2026-10-28-last-pancake | liam | plinko | 2026-10-28 02:48 | [He relived the same Monday 41 times. The fix? 🥞⏰](https://youtube.com/shorts/DrDSaMhPCgU) |
 | 425 | 8 | 1 | 36% | 13s | 2 | 2026-11-07-tiny-rocket | george | obby | 2026-11-07 02:40 | [The tiny rocket was picked last on Diwali 🚀🪔](https://youtube.com/shorts/nwko6DfjkUY) |
