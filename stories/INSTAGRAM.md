@@ -27,3 +27,4 @@ checks this list so a story is never posted twice.
 - 2026-12-02 — 2026-12-02-no-secrets — https://www.instagram.com/reel/DgcZ6f3Tr3O/ (full screen)
 - 2026-12-03 — 2026-12-03-balance-voice — https://www.instagram.com/reel/DgeI8iaoi3M/ (full screen)
 - 2026-12-03 — 2026-12-03-never-sleeps — https://www.instagram.com/reel/DgejQjksvwM/ (full screen)
+- 2026-12-03 — 2026-12-03-as-pictured — https://www.instagram.com/reel/DgfADJvpMkb/ (full screen)
