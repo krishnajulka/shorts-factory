@@ -1,6 +1,6 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-11-30 by vidiq_instagram_owner_insights (reels). NOT refreshed since: vidIQ credits exhausted (1 left), insights cost 5. 2 followers. First 25-35 s Reel: endless-call (2026-11-30).
+Updated 2026-11-30 by vidiq_instagram_owner_insights (reels). NOT refreshed since 2026-11-30 (owner-insights tool missing from connector; 12-04 run skipped): vidIQ credits exhausted (1 left), insights cost 5. 2 followers. First 25-35 s Reel: endless-call (2026-11-30).
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
