@@ -183,3 +183,11 @@ LAYOUT A/B TEST (from 2026-12-04): youtube.mjs uploads every other story to YouT
 FULL-SCREEN render (the Instagram version, which gets 1,500-1,700 views and ~23% skip on
 Instagram). STATS.md marks those as "FULL SCREEN" in the bottom column. After 6+ of each,
 compare stayed % and views, and keep the winner.
+
+## OWNER DECISION 2026-12-04: MIX "IN MY TOWN" AND "WHAT IF" OPENINGS
+
+From 2026-12-05, the opening alternates by day: an odd day of the month opens with
+"What if ...?", an even day with "In my town, ...". The validator enforces this.
+- Compare the two openings by "stayed" % in STATS.md, not by views.
+- The layout test alternates per story and the opening test per day, so the two
+  results stay separate.

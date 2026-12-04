@@ -65,11 +65,25 @@ const validate = (story) => {
   need((story.scenes?.length ?? 0) <= 9, `${story.scenes?.length} scenes; use 6-9 for a 25-35 s Short`);
   // Owner decision 2026-11-29: open on mystery, with "What if".
   const firstSentence = (story.scenes?.[0]?.text ?? "").match(/^[^.!?]*[.!?]?/)[0].trim();
-  need(/^what if\b/i.test(firstSentence) && firstSentence.endsWith("?"), `the first sentence must be a "What if ...?" question (has "${firstSentence}")`);
+  // Owner decision 2026-12-04: from 2026-12-05, alternate by day with "In my town, ..."
+  // rule-world openings, which kept the most YouTube viewers (60-69% stayed vs 46-51%
+  // for "What if"). Odd day of the month = "What if ...?", even day = "In my town, ...".
+  const isWhatIf = /^what if\b/i.test(firstSentence) && firstSentence.endsWith("?");
+  const isMyTown = /^in my town\b/i.test(firstSentence);
+  need(isWhatIf || isMyTown, `the first sentence must be a "What if ...?" question or start "In my town, ..." (has "${firstSentence}")`);
+  const day = Number(String(story.id ?? "").slice(8, 10));
+  if (String(story.id ?? "") >= "2026-12-05" && day) {
+    need(
+      day % 2 === 1 ? isWhatIf : isMyTown,
+      day % 2 === 1
+        ? `odd day of the month: open with a "What if ...?" question (has "${firstSentence}")`
+        : `even day of the month: open with "In my town, ..." (has "${firstSentence}")`,
+    );
+  }
   // Owner decision 2026-11-29: no loop ending; the last line is the final punchline,
   // never a repeat of the opening.
   const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
-  const openingWords = firstSentence.toLowerCase().replace(/^what if\s+/, "").split(/\s+/).slice(0, 4).join(" ");
+  const openingWords = firstSentence.toLowerCase().replace(/^(what if|in my town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
   need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);

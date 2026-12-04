@@ -27,7 +27,15 @@ in the first seconds and the rest watched only ~12 s. So, for every Short:
 
 1. **25-35 seconds: 80-115 words, 6-9 scenes.** Cut every line that isn't a joke, a
    reveal or a turn. If it could be shorter, make it shorter.
-2. **Open on mystery with "What if...?"** The first sentence is a "What if ...?"
+2. **Opening: "What if...?" on odd days, "In my town, ..." on even days (owner,
+   2026-12-04).** YouTube's "stayed" % in STATS.md showed that "In my town" rule-world
+   openings kept 60-69% of viewers, against 46-51% for "What if". So the two alternate
+   by the day of the month in the story id, and the validator enforces it.
+   - **"In my town" form:** "In my town, every lie makes you lighter." State one
+     strange rule flatly, as fact, in the first sentence. Then show the trouble it
+     causes in adult life: work, money, rent, dating. Set `"speaker"` on the
+     narrator's character.
+   - **"What if" form:** the first sentence is a "What if ...?"
    question that makes the viewer need the answer: "What if every typo you sent came
    true?" "What if you were too hungry to keep any job?" Hold back the full payoff:
    the question promises something crazy, scene 2 starts delivering it. The `hook`
@@ -200,7 +208,7 @@ copyrighted characters.
 
 - **80-115 words total = 25-35 seconds** (pauses are squeezed out automatically). Never shorter, never longer.
 - 6-9 scenes, each `text` 8-18 words (validator allows 5-22).
-- First sentence of scene 1 is a "What if ...?" question of ≤ 12 words; scene 1 ≤ 16 words in total.
+- First sentence of scene 1 is a "What if ...?" question (odd days) or an "In my town, ..." rule (even days), ≤ 12 words; scene 1 ≤ 16 words in total.
 - The last scene never repeats the opening (no loop).
 - Every scene has something moving: an action, a drop, a burst, a bouncing or
   collapsing set, a swing, a crowd, or `speed`. Static scenes are where people leave.
