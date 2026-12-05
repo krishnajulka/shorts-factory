@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-05-energy-battery",
+  "title": "Energy Battery",
+  "youtube": {
+    "title": "What if your energy showed as a battery above your head? 🪫😴",
+    "description": "What if your energy showed as a battery above your head? Work, parenting, in-laws, and a stranger with a charger. #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "tired", "adulting", "parenting", "inlaws", "work", "funny", "animation"]
+  },
+  "logline": "Everyone's energy shows as a battery above their head. You are at four percent, your mother-in-law outlasts you, and a stranger charges you at the bakery, but your baby is always at one hundred.",
+  "comment": "What percent are you at right now? 🪫",
+  "hook": "WHAT IF YOU HAD A BATTERY? 🪫",
+  "narrator": "jessica",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["battery", "four", "boss", "coffee", "toddler", "mother-in-law", "zero", "plugged", "baby", "power"],
+  "cast": {
+    "you": { "species": "bean", "color": "#4dabf7", "name": "You" },
+    "boss": { "species": "bean", "color": "#e76f51", "name": "Boss" },
+    "mil": { "species": "bean", "color": "#c77dff", "name": "Mother-in-law" },
+    "baby": { "species": "bean", "color": "#ffd43b", "name": "Baby" },
+    "plug": { "emoji": "🔌" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if your energy showed as a battery above your head? Yours says four percent.",
+      "setting": "room", "light": "gold", "focus": "you", "catchphrase": "after",
+      "actors": [
+        { "who": "you", "x": 400, "mood": "shock", "face": "right", "hat": "🪫", "action": "shake", "at": "battery" },
+        { "who": "boss", "x": 780, "mood": "shock", "face": "left", "size": 1.2, "hat": "🔋" }
+      ],
+      "stickers": [{ "word": "four", "emoji": "🪫" }]
+    },
+    {
+      "id": "boss",
+      "text": "At work, your boss saw red. She said, \"Take the afternoon.\" Then, \"After the report.\"",
+      "setting": "city", "light": "day", "focus": "boss",
+      "actors": [
+        { "who": "boss", "x": 760, "mood": "happy", "face": "left", "size": 1.2, "hat": "🔋", "action": "bow", "at": "afternoon." },
+        { "who": "you", "x": 300, "mood": "sad", "face": "right", "hat": "🪫", "action": "faint", "at": "report." }
+      ],
+      "stickers": [{ "word": "report", "emoji": "📄" }]
+    },
+    {
+      "id": "charge",
+      "text": "Coffee gave you twelve percent. A nap, nineteen. Your toddler's bedtime story, minus thirty.",
+      "setting": "room", "light": "dusk", "focus": "you",
+      "effects": ["shake"],
+      "actors": [
+        { "who": "you", "x": 400, "mood": "sad", "face": "right", "hat": "🪫", "hold": "☕", "action": "jump", "at": "nap," },
+        { "who": "baby", "x": 780, "mood": "happy", "face": "left", "size": 0.8, "hat": "🔋" }
+      ],
+      "stickers": [{ "word": "Coffee", "emoji": "☕" }, { "word": "minus", "emoji": "📉" }]
+    },
+    {
+      "id": "mil",
+      "text": "Your mother-in-law visited at one hundred percent. Six hours later, you were at zero. She was at a hundred and one.",
+      "setting": "room", "light": "dusk", "focus": "mil",
+      "actors": [
+        { "who": "mil", "x": 760, "mood": "happy", "face": "left", "size": 1.3, "hat": "🔋", "action": "grow", "at": "hundred" },
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "hat": "🪫", "action": "faint", "at": "zero." }
+      ],
+      "stickers": [{ "word": "zero.", "emoji": "💀" }]
+    },
+    {
+      "id": "plug",
+      "text": "At zero, you fell asleep in line. A stranger plugged you into the bakery wall. Ten minutes: eighty percent.",
+      "setting": "city", "light": "gold", "focus": "you",
+      "effects": ["confetti"],
+      "actors": [
+        { "who": "you", "x": 450, "mood": "happy", "face": "right", "size": 1.3, "hat": "🪫", "action": "jump", "at": "eighty" }
+      ],
+      "changes": [],
+      "drop": { "at": "plugged", "emoji": "🔌", "to": "you" },
+      "stickers": [{ "word": "eighty", "emoji": "🔋" }]
+    },
+    {
+      "id": "end",
+      "text": "Saturday, you hit one hundred. The baby woke up at three a.m. Her battery said one hundred. Yours said, \"Low power mode.\"",
+      "setting": "room", "light": "danger", "focus": "baby", "catchphrase": "before",
+      "effects": ["vignette"],
+      "actors": [
+        { "who": "baby", "x": 760, "mood": "happy", "face": "left", "size": 1.1, "hat": "🔋", "action": "jump", "at": "woke" },
+        { "who": "you", "x": 300, "mood": "shock", "face": "right", "size": 1.2, "hat": "🪫", "action": "shake", "at": "Low" }
+      ],
+      "changes": [{ "at": "Low", "mood": "sad", "hat": "🪫" }],
+      "flash": "three",
+      "stickers": [{ "word": "baby", "emoji": "👶" }]
+    }
+  ]
+}
