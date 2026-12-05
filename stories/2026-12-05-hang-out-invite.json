@@ -1,0 +1,319 @@
+{
+  "id": "2026-12-05-hang-out-invite",
+  "title": "Hang Out Invite",
+  "youtube": {
+    "title": "What if \"we should hang out\" became a real invite? 📅😭",
+    "description": "What if \"we should hang out\" became a real calendar invite? Old classmates, coworkers, your mom, and one very bad \"we need to talk\". #shorts #story #funny #fyp",
+    "tags": [
+      "shorts",
+      "story",
+      "storytime",
+      "adulting",
+      "friends",
+      "work",
+      "mom",
+      "relationships",
+      "funny",
+      "animation"
+    ]
+  },
+  "logline": "Every time you say 'we should hang out sometime', a real calendar invite is sent and attendance is mandatory. Classmates, coworkers and your mom book you solid, and then your wife says 'we need to talk'.",
+  "comment": "Who keeps saying 'we should hang out' to you? 📅",
+  "hook": "WHAT IF PLANS WERE BINDING? 📅",
+  "narrator": "liam",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": [
+    "invite",
+    "sixteen",
+    "reunion",
+    "declined",
+    "kevin",
+    "slide",
+    "mom",
+    "daily",
+    "twenty",
+    "talk"
+  ],
+  "cast": {
+    "you": {
+      "species": "bean",
+      "color": "#4dabf7",
+      "name": "You"
+    },
+    "kevin": {
+      "species": "bean",
+      "color": "#e76f51",
+      "name": "Kevin"
+    },
+    "mom": {
+      "species": "bean",
+      "color": "#c77dff",
+      "name": "Mom"
+    },
+    "wife": {
+      "species": "bean",
+      "color": "#ffd43b",
+      "name": "Wife"
+    },
+    "phone": {
+      "emoji": "📱"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if \"we should hang out\" became a real invite? Ding. Sixteen at once.",
+      "setting": "room",
+      "light": "gold",
+      "focus": "you",
+      "catchphrase": "after",
+      "actors": [
+        {
+          "who": "you",
+          "x": 450,
+          "mood": "shock",
+          "face": "right",
+          "hold": "📱",
+          "action": "shake",
+          "at": "Ding."
+        }
+      ],
+      "stickers": [
+        {
+          "word": "invite?",
+          "emoji": "📅"
+        },
+        {
+          "word": "Sixteen",
+          "emoji": "🔔"
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "text": "Every old classmate you ever promised. Reunion: Saturday, seven a.m. Dress code: yearbook photo.",
+      "setting": "city",
+      "light": "day",
+      "focus": "you",
+      "crowd": {
+        "who": "kevin",
+        "count": 12,
+        "mood": "happy",
+        "until": "photo."
+      },
+      "actors": [
+        {
+          "who": "you",
+          "x": 450,
+          "mood": "sad",
+          "face": "right",
+          "action": "bow",
+          "at": "Saturday,"
+        }
+      ],
+      "stickers": [
+        {
+          "word": "seven",
+          "emoji": "⏰"
+        },
+        {
+          "word": "yearbook",
+          "emoji": "📸"
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "text": "You declined. Declining sent a new invite: \"Why?\" Required: you. Optional: your anxiety.",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "you",
+      "actors": [
+        {
+          "who": "you",
+          "x": 450,
+          "mood": "shock",
+          "face": "right",
+          "hold": "📱",
+          "action": "jump",
+          "at": "declined."
+        }
+      ],
+      "drop": {
+        "at": "invite:",
+        "emoji": "📩",
+        "to": "you"
+      },
+      "stickers": [
+        {
+          "word": "Why?",
+          "emoji": "❓"
+        }
+      ]
+    },
+    {
+      "id": "kevin",
+      "text": "You told Kevin, \"Lunch sometime!\" Eleven coworkers showed up. Kevin brought slides.",
+      "setting": "city",
+      "light": "day",
+      "focus": "kevin",
+      "crowd": {
+        "who": "kevin",
+        "count": 11,
+        "mood": "happy",
+        "until": "up."
+      },
+      "actors": [
+        {
+          "who": "kevin",
+          "x": 740,
+          "mood": "smug",
+          "face": "left",
+          "size": 1.3,
+          "hold": "📊",
+          "action": "grow",
+          "at": "slides."
+        },
+        {
+          "who": "you",
+          "x": 300,
+          "mood": "shock",
+          "face": "right",
+          "action": "shake",
+          "at": "Eleven"
+        }
+      ],
+      "stickers": [
+        {
+          "word": "Eleven",
+          "emoji": "🧑‍💼"
+        },
+        {
+          "word": "slides.",
+          "emoji": "📊"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": "Your mom said, \"Call me sometime.\" Recurring: daily. No end date. Reminder: guilt.",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "mom",
+      "actors": [
+        {
+          "who": "mom",
+          "x": 750,
+          "mood": "happy",
+          "face": "left",
+          "size": 1.3,
+          "hold": "📞",
+          "action": "grow",
+          "at": "daily."
+        },
+        {
+          "who": "you",
+          "x": 300,
+          "mood": "sad",
+          "face": "right",
+          "action": "faint",
+          "at": "daily."
+        }
+      ],
+      "stickers": [
+        {
+          "word": "daily.",
+          "emoji": "🔁"
+        },
+        {
+          "word": "guilt.",
+          "emoji": "😔"
+        }
+      ]
+    },
+    {
+      "id": "booked",
+      "text": "By Friday, you were booked till twenty thirty. Silence sent an invite: \"Everything okay?\"",
+      "setting": "city",
+      "light": "night",
+      "focus": "you",
+      "effects": [
+        "vignette"
+      ],
+      "actors": [
+        {
+          "who": "you",
+          "x": 450,
+          "mood": "sad",
+          "face": "right",
+          "action": "faint",
+          "at": "Friday,"
+        }
+      ],
+      "stickers": [
+        {
+          "word": "twenty",
+          "emoji": "🗓️"
+        },
+        {
+          "word": "Silence",
+          "emoji": "🤫"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "Then your wife sighed, \"We need to talk.\" Your phone dinged. Required: you. Optional: your mom.",
+      "setting": "room",
+      "light": "danger",
+      "focus": "wife",
+      "catchphrase": "before",
+      "effects": [
+        "vignette"
+      ],
+      "actors": [
+        {
+          "who": "wife",
+          "x": 760,
+          "mood": "sad",
+          "face": "left",
+          "size": 1.2,
+          "action": "bow",
+          "at": "sighed,"
+        },
+        {
+          "who": "you",
+          "x": 300,
+          "mood": "shock",
+          "face": "right",
+          "hold": "📱",
+          "action": "shake",
+          "at": "dinged."
+        },
+        {
+          "who": "mom",
+          "x": 920,
+          "mood": "happy",
+          "face": "left",
+          "size": 0.9,
+          "action": "enter",
+          "at": "mom."
+        }
+      ],
+      "flash": "dinged.",
+      "stickers": [
+        {
+          "word": "talk.",
+          "emoji": "💬"
+        },
+        {
+          "word": "mom.",
+          "emoji": "👵"
+        }
+      ]
+    }
+  ]
+}
