@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-05-forgotten",
+  "title": "Forgotten",
+  "youtube": {
+    "title": "What if everyone forgot you the second you left? 🫥😂",
+    "description": "What if everyone forgot you the second you left the room? Priya just wanted her paycheck... #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "work", "payday", "funny", "animation", "adult life"]
+  },
+  "logline": "Everyone forgets Priya the moment she leaves the room, so she cannot get her paycheck, until she finally stays put and payroll writes the check to the wrong name.",
+  "comment": "Who in your life always forgets you? 🫥",
+  "hook": "WHAT IF EVERYONE FORGOT YOU? 🫥",
+  "narrator": "jessica",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["forgot", "paycheck", "payroll", "hired", "bank", "pen", "husband", "check"],
+  "cast": {
+    "priya": { "species": "bean", "color": "#ff6b9d", "name": "Priya" },
+    "clerk": { "species": "bean", "color": "#6c757d", "name": "Clerk" },
+    "husband": { "species": "bean", "color": "#3a86ff", "name": "Sam" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if everyone forgot you the second you left the room? Priya just wanted her paycheck.",
+      "setting": "city", "light": "day", "focus": "priya", "catchphrase": "after",
+      "actors": [
+        { "who": "priya", "x": 440, "mood": "shock", "face": "right", "action": "jump", "at": "forgot" }
+      ],
+      "stickers": [{ "word": "paycheck", "emoji": "💵" }]
+    },
+    {
+      "id": "office",
+      "text": "She walked into payroll. \"Who?\" She stepped out, came back. \"Who?\" Hired six times by lunch.",
+      "setting": "room", "light": "day", "focus": "priya",
+      "actors": [
+        { "who": "priya", "x": 300, "mood": "sad", "face": "right", "action": "enter", "at": "walked" },
+        { "who": "clerk", "x": 780, "mood": "shock", "face": "left", "action": "shake", "at": "Who" }
+      ],
+      "stickers": [{ "word": "six", "emoji": "6️⃣" }]
+    },
+    {
+      "id": "bank",
+      "text": "The bank was worse. The teller met her eleven times and gave her a free pen.",
+      "setting": "city", "light": "day", "focus": "priya",
+      "actors": [
+        { "who": "priya", "x": 300, "mood": "angry", "face": "right", "hold": "🖊️", "action": "spin", "at": "pen" },
+        { "who": "clerk", "x": 780, "mood": "happy", "face": "left", "action": "jump", "at": "met" }
+      ],
+      "stickers": [{ "word": "pen", "emoji": "🖊️" }]
+    },
+    {
+      "id": "dinner",
+      "text": "At dinner, her husband forgot her between bites. \"Is this seat taken?\" \"Sam, I'm your wife!\" \"Sure, sit.\"",
+      "setting": "room", "light": "dusk", "focus": "husband",
+      "actors": [
+        { "who": "husband", "x": 780, "mood": "smug", "face": "left", "hold": "🍝", "action": "shake", "at": "taken" },
+        { "who": "priya", "x": 300, "mood": "shock", "face": "right", "action": "jump", "at": "wife" }
+      ],
+      "stickers": [{ "word": "wife", "emoji": "💍" }]
+    },
+    {
+      "id": "tally",
+      "text": "By evening, she'd met four hundred strangers again and earned zero dollars. So she stopped leaving.",
+      "setting": "city", "light": "night", "focus": "priya",
+      "actors": [
+        { "who": "priya", "x": 300, "mood": "sad", "face": "right", "action": "bow", "at": "zero" },
+        { "who": "clerk", "x": 780, "mood": "shock", "face": "left" }
+      ],
+      "stickers": [{ "word": "four", "emoji": "👥" }]
+    },
+    {
+      "id": "stay",
+      "text": "She stood perfectly still for two hours. Payroll sweated, remembered, and finally printed her check.",
+      "setting": "room", "light": "gold", "focus": "priya",
+      "effects": ["confetti"],
+      "actors": [
+        { "who": "priya", "x": 300, "mood": "smug", "face": "right", "action": "grow", "at": "still" },
+        { "who": "clerk", "x": 780, "mood": "shock", "face": "left", "hold": "💵", "action": "shake", "at": "sweated" }
+      ],
+      "stickers": [{ "word": "check", "emoji": "🧾" }]
+    },
+    {
+      "id": "end",
+      "text": "She cheered. The check said: Pay to the order of: Who?",
+      "setting": "room", "light": "gold", "focus": "priya", "catchphrase": "before",
+      "actors": [
+        { "who": "priya", "x": 300, "mood": "shock", "face": "right", "hold": "🧾", "action": "faint", "at": "Who" },
+        { "who": "clerk", "x": 780, "mood": "happy", "face": "left", "action": "jump", "at": "cheered" }
+      ],
+      "burst": { "at": "Who", "emoji": "❓" },
+      "stickers": [{ "word": "Who", "emoji": "❓" }]
+    }
+  ]
+}

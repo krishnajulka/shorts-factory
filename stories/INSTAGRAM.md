@@ -30,3 +30,4 @@ checks this list so a story is never posted twice.
 - 2026-12-03 — 2026-12-03-as-pictured — https://www.instagram.com/reel/DgfADJvpMkb/ (full screen)
 - 2026-12-04 — 2026-12-04-reply-all — https://www.instagram.com/reel/DggsDTPBTgk/ (full screen)
 - 2026-12-05 — 2026-12-05-energy-battery — https://www.instagram.com/reel/DgjRJFfKbAM/ (full screen)
+- 2026-12-05 — 2026-12-05-forgotten — https://www.instagram.com/reel/Dgjsea_sPTo/ (full screen)
