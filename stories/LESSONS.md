@@ -1,14 +1,15 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Rewritten 2026-12-05 (8 AM IST run) from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-06 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
 1. **Open (2026-12-05-energy-battery, 8 AM IST): "What if" dilemma, tired-adult premise with a VISIBLE gimmick.** Everyone's energy is a battery emoji worn above the head (you at 4%, mother-in-law at 101%, baby at 100%); ending = baby's full battery vs "Low power mode". 33 s, Kokoro (Jessica), 6 scenes, no loop. Judge at 24 h on "stayed" % (What-if average is ~48-49%) and like rate vs the dilemma bar (balance-voice 1.6%, vanishing-salary 1.8%) and the quest floor (~0.8%). Hypothesis (1 Short): a premise you can SEE in one frame (a number or icon on every character) holds viewers better than a spoken-only premise.
 1b. **Open (2026-12-05-forgotten, 12 PM IST, YouTube FULL SCREEN): What-if quest montage with a social-pain trait (everyone forgets you the second you leave; paycheck stake, husband beat, "Pay to the order of: Who?" ending).** Judge at 24 h on "stayed" % vs What-if mean ~49% and like rate vs quest floor ~0.8%. Hypothesis (1 Short): a one-word callback gag ("Who?") repeated every scene lifts like rate. Also first FULL SCREEN vs split data point once 2 days old.
-2. **Next Short (2026-12-06, even day = "In my town", must be a quest montage because today is not one): the town's rule creates the overpowered trait, adult money/work/couple stake, fresh title (NOT "too X to keep a job").** Judge "stayed" % against the My-town average (~66%) and like rate vs reply-all (0.76%). If a My-town quest montage stays under 1% likes, switch quest montages to adult money-pain angles only.
+2. **Open (2026-12-06-last-word, 8 AM IST, YouTube FULL SCREEN): My-town quest montage, marriage/adult stake (Rita wins every argument via "last word wins", loses the dishwasher fight to her husband's snore).** 33 s, Kokoro (Liam), 8 scenes, no loop. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs quest floor ~0.8% and reply-all 0.76%. If it stays under 1% likes, switch quest montages to pure money-pain angles. Hypothesis (1 Short): a couples/home punchline ending (not a job) lifts likes.
+3. **Next Short (2026-12-06 12 PM IST, even day = "In my town"):** dilemma-type is due (previous was a quest), rule-world opening, money-pain premise (public money shame is the like-rate leader).
 
 **Closed:** reply-all (quest montage, office email, 12-04) = 919 views / 7 likes (0.76%) at ~23 h: hypothesis "universal workplace pain lifts the quest like rate" did NOT hold; as-pictured (dilemma, warm beat, 12-03) = 978 / 6 (0.6%): warm beat did not repeat balance-voice's 1.6%, so that win was the premise (public money shame). never-sleeps (quest, 12-03) = 1,116 / 9 (0.8%), not dead.
 
@@ -20,7 +21,7 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 5. **YouTube views hit a ~900-1,150 ceiling at ~24 h for every type**: even 69% stayed (thanks-table 1,011) did not escape the ~1,000-view test. A breakout needs 70%+ stayed AND more likes/shares; no format has yet produced it.
 6. **True stories, versus, and old kids/animal stories are the weakest** (bridge-break 60% stayed but ~950 views, molasses-wave 5 views; Ben vs Mia 27-44% stayed). Do not write them.
 7. **Never post a 4th Short in a day** (14:50 UTC uploads got 3-26 views).
-8. **Layout test (FULL SCREEN vs split YouTube, from 12-04):** only reply-all (full screen) exists and its "stayed" is not in yet (lags ~2 days). Instagram earlier: full screen held ~9.5 points less video than split (35.5% vs 45.0% watched), but the owner chose full screen for Instagram.
+8. **Layout test (FULL SCREEN vs split YouTube, from 12-04):** first data point (hypothesis, 1 Short): reply-all (full screen, What-if) = 57% stayed vs What-if split mean ~49%; forgotten (full) and last-word (full, 12-06) pending. Instagram earlier: full screen held ~9.5 points less video than split (35.5% vs 45.0% watched), but the owner chose full screen for Instagram.
 9. **Avg % watched is highest on short Shorts** (cat-cup 84% at 26 s, saver-spender 93%): 25-35 s is right; the trending list (median 60 s, many 60-180 s Hindi/Indonesian/Tamil stories) is longer, so owner note: a 45 s test would need the owner's OK.
 
 ## Instagram (skip rate scoreboard)

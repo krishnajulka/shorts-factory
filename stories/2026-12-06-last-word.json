@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-06-last-word",
+  "title": "Last Word",
+  "youtube": {
+    "title": "In my town, whoever gets the last word wins 🗣️😂",
+    "description": "In my town, whoever gets the last word wins the argument. Rita never loses, except at home... #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "marriage", "couples", "funny", "animation", "adult life"]
+  },
+  "logline": "In a town where the last word wins every argument, Rita beats everyone, but cannot beat her husband Sam over the dishwasher, because his snore gets the last word.",
+  "comment": "Who always gets the last word in your house? 🗣️",
+  "hook": "LAST WORD WINS EVERYTHING 🗣️",
+  "narrator": "liam",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["last", "word", "argument", "gym", "landlord", "dishwasher", "snore", "goodnight"],
+  "cast": {
+    "me": { "species": "bean", "color": "#4dabf7", "name": "Me" },
+    "rita": { "species": "bean", "color": "#ff6b9d", "name": "Rita" },
+    "boss": { "species": "bean", "color": "#6c757d", "name": "Manager" },
+    "sam": { "species": "bean", "color": "#3a86ff", "name": "Sam" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, whoever gets the last word wins the argument. Rita never loses.",
+      "setting": "city", "light": "day", "focus": "rita", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "smug", "face": "right", "action": "grow", "at": "never" },
+        { "who": "me", "x": 780, "mood": "shock", "face": "left", "action": "jump", "at": "word" }
+      ],
+      "stickers": [{ "word": "word", "emoji": "🗣️" }]
+    },
+    {
+      "id": "gym",
+      "text": "Except to her husband Sam, over the dishwasher. So she trained. Gym manager: \"Cancellation takes ninety days.\" Rita: \"Zero.\"",
+      "setting": "room", "light": "day", "focus": "boss", "speaker": "me",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "angry", "face": "right", "action": "shake", "at": "Zero" },
+        { "who": "boss", "x": 780, "mood": "shock", "face": "left", "action": "shake", "at": "ninety" }
+      ],
+      "stickers": [{ "word": "Zero", "emoji": "0️⃣" }]
+    },
+    {
+      "id": "refund",
+      "text": "He cried, refunded three years, and asked for her autograph.",
+      "setting": "room", "light": "gold", "focus": "boss", "speaker": "me",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "smug", "face": "right", "hold": "💵" },
+        { "who": "boss", "x": 780, "mood": "sad", "face": "left", "action": "bow", "at": "cried" }
+      ],
+      "stickers": [{ "word": "autograph", "emoji": "✍️" }]
+    },
+    {
+      "id": "landlord",
+      "text": "Her landlord raised the rent. One reply later, he lowered it and thanked her.",
+      "setting": "city", "light": "day", "focus": "boss", "speaker": "me",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "smug", "face": "right", "action": "jump", "at": "reply" },
+        { "who": "boss", "x": 780, "mood": "shock", "face": "left", "hold": "🏠", "action": "bow", "at": "thanked" }
+      ],
+      "stickers": [{ "word": "rent", "emoji": "🏠" }]
+    },
+    {
+      "id": "tally",
+      "text": "By Friday she'd beaten ninety-one people, a cop, and a goat.",
+      "setting": "city", "light": "dusk", "focus": "rita", "speaker": "me",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "sad", "face": "right", "action": "spin", "at": "goat" },
+        { "who": "me", "x": 780, "mood": "shock", "face": "right", "action": "exit", "at": "goat" }
+      ],
+      "stickers": [{ "word": "goat", "emoji": "🐐" }]
+    },
+    {
+      "id": "home",
+      "text": "Sam loaded one bowl. Rita gave a forty-minute speech. He yawned. \"Goodnight.\"",
+      "setting": "room", "light": "night", "focus": "sam", "speaker": "me",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "angry", "face": "right", "action": "shake", "at": "speech" },
+        { "who": "sam", "x": 780, "mood": "smug", "face": "left", "hold": "🥣", "action": "bow", "at": "yawned" }
+      ],
+      "stickers": [{ "word": "bowl", "emoji": "🥣" }]
+    },
+    {
+      "id": "roar",
+      "text": "Rita roared, \"Goodnight, but I'M right!\" Sam smiled and fell asleep.",
+      "setting": "room", "light": "night", "focus": "rita", "speaker": "me",
+      "effects": ["shake"],
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "angry", "face": "right", "action": "jump", "at": "roared" },
+        { "who": "sam", "x": 780, "mood": "happy", "face": "left", "action": "faint", "at": "asleep" }
+      ],
+      "stickers": [{ "word": "asleep", "emoji": "😴" }]
+    },
+    {
+      "id": "end",
+      "text": "Then he snored. The snore got the last word.",
+      "setting": "room", "light": "night", "focus": "rita", "speaker": "me", "catchphrase": "before",
+      "actors": [
+        { "who": "rita", "x": 300, "mood": "shock", "face": "right", "action": "faint", "at": "last" },
+        { "who": "sam", "x": 780, "mood": "smug", "face": "left", "action": "float", "at": "snored" }
+      ],
+      "burst": { "at": "snored", "emoji": "💤" },
+      "stickers": [{ "word": "snored", "emoji": "😴" }]
+    }
+  ]
+}
