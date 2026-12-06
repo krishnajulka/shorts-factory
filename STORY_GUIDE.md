@@ -15,6 +15,48 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-06: EMOTIONAL TWIST STORIES (overrides everything below)
+
+**Why:** 40 comedy Shorts in a row (Nov 20 to Dec 6) all stopped at 900-1,200
+YouTube views. Changing the opening, layout or length made no difference, and shares
+were near zero. This week's fastest-growing animated story Shorts (TRENDS.md) are
+almost all emotional:
+- "Poor father mouse saves every coin to buy glasses for his family": 11.7M
+- "Behind every family is love, patience & forgiveness": 1M
+- "She waited 13 years for her honeymoon": 900k
+- "Your talent is not measured by your size": 490k
+
+Our own best Short ever is the emotional one, "A snowman had one day left to see
+spring" (1,779 views). People share what makes them feel something.
+
+**Every Short is now an emotional twist story:**
+1. **A hidden act of love, sacrifice or loyalty**, shown through small funny or
+   strange behaviour that looks wrong at first. Examples: a dad who "wastes" money
+   on bus tickets every day; a grandma who keeps failing the same test; a cat that
+   steals one sock a night; a coworker who always eats lunch alone in the car.
+2. **The middle keeps its light humour and the mocker**: people judge the hero.
+   Never sad or slow; every line still moves fast.
+3. **The twist in the last 1-2 scenes reveals WHY.** It reframes everything before
+   it and hits the heart: they were saving for someone, waiting for someone,
+   protecting someone. The last line is short and quiet (≤ 10 words), and it lands
+   the feeling. Example: "The tickets were for the bus his daughter takes home. He
+   rode it every night, so she'd never ride alone."
+4. **Still the same openings**: "In my town, ..." / "What if ...?" by day, plus no
+   loop and 25-35 s. The opening states the strange behaviour, never the reason.
+5. **Who:** relatable adults and families: parents, grandparents, couples,
+   coworkers, pets of adults, neighbours. Real stakes: money, time, health, being
+   alone, growing old. Clean and family-friendly. No death shown on screen, no
+   illness details; at most a gentle hint.
+6. **The `comment` question invites people to share their own story**: "Who in
+   your life does this?" Put "Send this to someone who..." in the YouTube
+   description's first line.
+7. **Narrator: `"narrator": "jessica"`** (the warmest free voice, Kokoro af_heart,
+   while ElevenLabs is out of credits). Moods: `happy`, `sad`, `shock`; put a
+   `burst` or a slow zoom on the reveal.
+8. **Retired for now:** pure-gag stories, the overpowered quest montage, "too X to
+   keep a job", and second-person comedy dilemmas. Humour is now the seasoning;
+   the heart is the meal.
+
 ## Owner rules, 2026-11-29 (override anything below that disagrees)
 
 **Rule zero, permanent (owner): make the swipe-away rate as low as possible.** Every

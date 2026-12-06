@@ -1,0 +1,96 @@
+{
+  "id": "model-bus-dad",
+  "title": "Dad's Bus Ticket",
+  "youtube": {
+    "title": "What if Dad bought a bus ticket every night and never left? 🚌🥹",
+    "description": "Send this to a dad who never says it out loud. #shorts #story #dad #family",
+    "tags": ["shorts", "story", "dad", "family", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Every night Dad buys a bus ticket, rides the number 40 and comes straight back. Everyone mocks it, until the narrator learns it is the last bus home from his sister's night school.",
+  "comment": "Who in your life quietly does something like this? 🥹",
+  "hook": "DAD'S SECRET BUS RIDE 🚌",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["bus", "ticket", "dad", "night", "school", "alone", "behind"],
+  "cast": {
+    "dad": { "species": "bean", "color": "#4dabf7", "name": "Dad" },
+    "mom": { "species": "bean", "color": "#f783ac", "name": "Mom" },
+    "sis": { "species": "bean", "color": "#ffd43b", "name": "Sis" },
+    "bus": { "emoji": "🚌" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if Dad bought a bus ticket every night, and never left?",
+      "setting": "city", "light": "night", "focus": "dad", "catchphrase": "after",
+      "actors": [
+        { "who": "dad", "x": 420, "mood": "happy", "face": "right", "hold": "🎟️", "action": "jump", "at": "ticket" },
+        { "who": "bus", "x": 1000, "toX": 760, "size": 1.6, "action": "enter", "at": "bus" }
+      ],
+      "stickers": [{ "word": "ticket", "emoji": "🎟️" }]
+    },
+    {
+      "id": "route",
+      "text": "Every night at nine, Dad paid two dollars, rode the number 40, and came straight back.",
+      "setting": "city", "light": "night", "focus": "dad",
+      "actors": [
+        { "who": "dad", "x": 200, "toX": 820, "mood": "happy", "face": "right", "action": "run", "at": "rode" }
+      ],
+      "effects": ["speed"],
+      "stickers": [{ "word": "40", "emoji": "🚌" }, { "word": "back", "emoji": "🔁" }]
+    },
+    {
+      "id": "mock",
+      "text": "Mom called it his \"midlife crisis.\" The neighbours called it \"the bus thing.\"",
+      "setting": "room", "light": "dusk", "focus": "mom",
+      "actors": [
+        { "who": "mom", "x": 320, "mood": "smug", "face": "right", "action": "shake", "at": "crisis" },
+        { "who": "dad", "x": 780, "mood": "happy", "face": "left", "hold": "🎟️" }
+      ],
+      "stickers": [{ "word": "crisis", "emoji": "🤡" }]
+    },
+    {
+      "id": "tally",
+      "text": "Thirty nights. Sixty dollars. He never sat down. He just stood by the back door.",
+      "setting": "city", "light": "night", "focus": "dad",
+      "actors": [
+        { "who": "dad", "x": 540, "mood": "happy", "face": "right", "action": "idle" }
+      ],
+      "stickers": [{ "word": "Sixty", "emoji": "💸" }, { "word": "stood", "emoji": "🧍" }]
+    },
+    {
+      "id": "gym",
+      "text": "\"It's my gym,\" he said. Nobody believed him. Dad hates gyms.",
+      "setting": "room", "light": "day", "focus": "dad",
+      "actors": [
+        { "who": "dad", "x": 420, "mood": "smug", "face": "right", "action": "bow", "at": "gym" },
+        { "who": "mom", "x": 820, "mood": "shock", "face": "left", "action": "jump", "at": "hates" }
+      ],
+      "stickers": [{ "word": "gyms", "emoji": "🏋️" }]
+    },
+    {
+      "id": "reveal",
+      "text": "Then I found the schedule. Bus 40 was the last bus home from my sister's night school.",
+      "setting": "city", "light": "night", "focus": "sis",
+      "actors": [
+        { "who": "sis", "x": 540, "mood": "sad", "face": "right", "hold": "📚", "action": "enter", "at": "sister's" }
+      ],
+      "flash": "schedule",
+      "stickers": [{ "word": "school", "emoji": "🏫" }]
+    },
+    {
+      "id": "end",
+      "text": "She thought she rode home alone. Dad stood behind her, every single night.",
+      "setting": "city", "light": "gold", "focus": "dad", "catchphrase": "before",
+      "actors": [
+        { "who": "sis", "x": 360, "mood": "happy", "face": "right", "hold": "📚" },
+        { "who": "dad", "x": 760, "mood": "happy", "face": "left", "action": "enter", "at": "behind" }
+      ],
+      "burst": { "at": "behind", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

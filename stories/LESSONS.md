@@ -52,3 +52,16 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 21. Story confusion complaint (11-2x): keep one hero, one goal, one problem; twist explainable in one sentence.
 22. Monetization needs 1,000 subs + 10M Shorts views in 90 days (or 500 subs + 3M); channel is at 83 subs, ~87k views: reach per Short must break the ~1,000 ceiling, which needs 70%+ stayed.
 23. ElevenLabs is out of quota (4 credits): Kokoro voice is used automatically; vidIQ credits 1.
+
+## OWNER DECISION 2026-12-06: EMOTIONAL TWIST STORIES
+
+40 comedy Shorts in a row (Nov 20 to Dec 6) all stopped at 900-1,200 YouTube views,
+whatever changed (opening, layout, length, stayed 43-69%). Shares stayed near zero.
+This week's TRENDS.md winners are emotional: the poor father mouse at 11.7M, "Behind
+every family" at 1M, "She waited 13 years" at 900k. Our own best Short is still the
+emotional snowman one (1,779 views).
+
+From 2026-12-07, every Short is an emotional twist story (see the top section of
+STORY_GUIDE.md; the model is stories/model-bus-dad.json). The narrator is jessica:
+Kokoro af_heart, now at full quality (fp32), the warmest free voice. Judge the change
+against the comedy Shorts by stayed %, likes per view and shares.

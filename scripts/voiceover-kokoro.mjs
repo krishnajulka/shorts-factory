@@ -25,7 +25,7 @@ const main = async () => {
   const root = join(dirname(fileURLToPath(import.meta.url)), "..");
   const story = JSON.parse(readFileSync(join(root, process.argv[2]), "utf8"));
   const voice = VOICES[story.narrator] ?? VOICES.brian;
-  const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: "q8", device: "cpu" });
+  const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: "fp32", device: "cpu" });
   const outDir = join(root, "public/voice", story.id);
   mkdirSync(outDir, { recursive: true });
 
