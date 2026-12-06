@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-06-subscriptions",
+  "title": "Subscriptions Move In",
+  "youtube": {
+    "title": "In my town, every subscription you forget moves in with you 📺😂",
+    "description": "In my town, every subscription you forget moves in with you. I forgot nineteen. #shorts #story #funny #fyp",
+    "tags": ["shorts", "story", "storytime", "subscriptions", "money", "adult life", "funny", "animation"]
+  },
+  "logline": "In a town where every forgotten subscription moves in with you, the narrator ends up with nineteen roommates, cancels them all, gets lonely and rejoins the gym, which moves right back in.",
+  "comment": "How many subscriptions would be on your couch? 📺",
+  "hook": "FORGOTTEN SUBSCRIPTIONS MOVE IN 📺",
+  "narrator": "brian",
+  "voice": "Microsoft David Desktop",
+  "rate": 0,
+  "music": "playful",
+  "bottom": "parkour",
+  "keywords": ["subscription", "gym", "streaming", "meal", "newsletter", "cancelled", "lonely", "nineteen"],
+  "cast": {
+    "me": { "species": "bean", "color": "#4dabf7", "name": "Me" },
+    "gym": { "species": "bean", "color": "#ff922b", "name": "Gym" },
+    "stream": { "species": "bean", "color": "#9775fa", "name": "Streaming" },
+    "meal": { "species": "bean", "color": "#51cf66", "name": "Meal Kit" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, every subscription you forget moves in with you. I forgot nineteen.",
+      "setting": "room", "light": "day", "focus": "me", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "me", "x": 360, "mood": "shock", "face": "right", "action": "jump", "at": "subscription" },
+        { "who": "gym", "x": 800, "mood": "smug", "face": "left", "action": "enter", "at": "moves", "hold": "🏋️" }
+      ],
+      "stickers": [{ "word": "nineteen", "emoji": "1️⃣9️⃣" }]
+    },
+    {
+      "id": "gym",
+      "text": "The gym arrived first, in shorts. It sat on my couch, sighing at snacks.",
+      "setting": "room", "light": "day", "focus": "gym", "speaker": "me",
+      "actors": [
+        { "who": "me", "x": 300, "mood": "shock", "face": "right", "hold": "🍪" },
+        { "who": "gym", "x": 780, "mood": "sad", "face": "left", "action": "bow", "at": "sighing", "hold": "🏋️" }
+      ],
+      "stickers": [{ "word": "snacks", "emoji": "🍪" }]
+    },
+    {
+      "id": "stream",
+      "text": "Streaming asked, \"Still watching?\" Music hummed in my shower. Cloud storage brought boxes.",
+      "setting": "room", "light": "dusk", "focus": "stream", "speaker": "me",
+      "actors": [
+        { "who": "me", "x": 280, "mood": "shock", "face": "right" },
+        { "who": "stream", "x": 800, "mood": "smug", "face": "left", "action": "shake", "at": "Still", "hold": "📺" }
+      ],
+      "stickers": [{ "word": "boxes", "emoji": "📦" }]
+    },
+    {
+      "id": "meal",
+      "text": "The meal kit whispered \"Cook me\" from my fridge. The newsletter read aloud in the hall.",
+      "setting": "room", "light": "night", "focus": "meal", "speaker": "me",
+      "actors": [
+        { "who": "me", "x": 280, "mood": "sad", "face": "right" },
+        { "who": "meal", "x": 800, "mood": "happy", "face": "left", "action": "jump", "at": "whispered", "hold": "🥕" }
+      ],
+      "stickers": [{ "word": "newsletter", "emoji": "📰" }]
+    },
+    {
+      "id": "tally",
+      "text": "By Friday, nineteen subscriptions shared my one bedroom, and not one paid rent.",
+      "setting": "room", "light": "danger", "focus": "me", "speaker": "me",
+      "crowd": { "who": "stream", "count": 19, "mood": "smug", "until": "rent" },
+      "actors": [
+        { "who": "me", "x": 540, "mood": "angry", "face": "right", "action": "shake", "at": "rent" }
+      ],
+      "stickers": [{ "word": "rent", "emoji": "🏠" }]
+    },
+    {
+      "id": "cancel",
+      "text": "So I cancelled them all. They hugged me and left. By Saturday, the silence was unbearable.",
+      "setting": "room", "light": "dusk", "focus": "me", "speaker": "me",
+      "actors": [
+        { "who": "me", "x": 540, "mood": "sad", "face": "right", "action": "faint", "at": "silence" },
+        { "who": "gym", "x": 860, "mood": "happy", "face": "left", "action": "exit", "at": "left" }
+      ],
+      "stickers": [{ "word": "cancelled", "emoji": "❌" }]
+    },
+    {
+      "id": "end",
+      "text": "So I rejoined the gym. It moved back in. We still haven't gone.",
+      "setting": "room", "light": "night", "focus": "me", "speaker": "me", "catchphrase": "before",
+      "actors": [
+        { "who": "me", "x": 300, "mood": "smug", "face": "right", "action": "jump", "at": "rejoined" },
+        { "who": "gym", "x": 780, "mood": "smug", "face": "left", "action": "enter", "at": "moved", "hold": "🏋️" }
+      ],
+      "burst": { "at": "moved", "emoji": "🏋️" },
+      "stickers": [{ "word": "gone", "emoji": "🛋️" }]
+    }
+  ]
+}
