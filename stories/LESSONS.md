@@ -1,7 +1,7 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-06 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-06 (4 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
@@ -10,8 +10,9 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 1b. **Open (2026-12-05-forgotten, 12 PM IST, YouTube FULL SCREEN): What-if quest montage with a social-pain trait (everyone forgets you the second you leave; paycheck stake, husband beat, "Pay to the order of: Who?" ending).** Judge at 24 h on "stayed" % vs What-if mean ~49% and like rate vs quest floor ~0.8%. Hypothesis (1 Short): a one-word callback gag ("Who?") repeated every scene lifts like rate. Also first FULL SCREEN vs split data point once 2 days old.
 2. **Open (2026-12-06-last-word, 8 AM IST, YouTube FULL SCREEN): My-town quest montage, marriage/adult stake (Rita wins every argument via "last word wins", loses the dishwasher fight to her husband's snore).** 33 s, Kokoro (Liam), 8 scenes, no loop. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs quest floor ~0.8% and reply-all 0.76%. If it stays under 1% likes, switch quest montages to pure money-pain angles. Hypothesis (1 Short): a couples/home punchline ending (not a job) lifts likes.
 3. **Open (2026-12-06-subscriptions, 12 PM IST): My-town dilemma-style rule world, money-pain premise ("every subscription you forget moves in with you", 19 roommates, ending: cancels all, gets lonely, rejoins the gym, which moves back in).** 35 s, Kokoro (Brian), 7 scenes, no loop, YouTube layout per the alternation. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs the money-pain bar (1.6-1.8%). Hypothesis (1 Short): a rule whose consequence is VISIBLE (roommates on the couch) plus a callback gag (gym) beats a spoken-only rule.
-4. **Next Short (4 PM IST, odd/even per date; previous was a dilemma-type): quest montage with a fresh money/adult angle.**
-   Data so far (stayed % not ready for 12-05/12-06): energy-battery 14 likes / 996 views (1.4%), forgotten (full) 10 / 1,055 (0.95%), last-word pending.
+4. **Open (2026-12-06-paid-to-wait, 4 PM IST, YouTube split): My-town quest montage with a money-pain "paid to wait" rule (hold music, clinic, cable guy; rent paid in quarters; ending "Take your time").** 30 s, Kokoro (Brian), 7 scenes, no loop. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs quest floor ~0.8-0.95%. Hypothesis (1 Short): a rule that turns a universal adult annoyance (waiting) into money beats a trait-only quest.
+5. **Next Short (8 AM IST 12-07, odd day = What if; previous was a quest): dilemma/second-person with a VISIBLE gimmick and money or couples pain.**
+   Data so far (9-12 h old, stayed % not ready): last-word (full, my-town) 922 views / 10 likes (1.1%), subscriptions (split, my-town) 625 / 12 (1.9% at 3 h, best like rate of the week), energy-battery 14 / 996, forgotten (full) 10 / 1,057.
 
 **Closed:** reply-all (quest montage, office email, 12-04) = 919 views / 7 likes (0.76%) at ~23 h: hypothesis "universal workplace pain lifts the quest like rate" did NOT hold; as-pictured (dilemma, warm beat, 12-03) = 978 / 6 (0.6%): warm beat did not repeat balance-voice's 1.6%, so that win was the premise (public money shame). never-sleeps (quest, 12-03) = 1,116 / 9 (0.8%), not dead.
 
