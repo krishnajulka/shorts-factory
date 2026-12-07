@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-07-three-plates",
+  "title": "Grandpa Lou's Three Plates",
+  "youtube": {
+    "title": "What if Grandpa Lou cooked three dinners but ate one? 🍲🥹",
+    "description": "Send this to someone who feeds people without ever making a fuss. #shorts #story #grandpa #kindness",
+    "tags": ["shorts", "story", "grandpa", "kindness", "wholesome", "animation", "storytime", "emotional"]
+  },
+  "logline": "Every night Grandpa Lou cooks three dinners, eats one and carries two away, while neighbour Gary mocks him, until Gary follows and sees Lou leaving them for a mum who skips meals to pay rent.",
+  "comment": "Who in your life does this? 🥹",
+  "hook": "WHO GETS LOU'S DINNERS? 🍲",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["dinners", "plates", "door", "soup", "dumplings", "note", "rent", "spotless"],
+  "cast": {
+    "lou": { "species": "bean", "color": "#ffa94d", "name": "Lou" },
+    "gary": { "species": "bean", "color": "#74c0fc", "name": "Gary" },
+    "mia": { "species": "bean", "color": "#ffd43b", "name": "Mia" },
+    "pot": { "emoji": "🍲" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if Grandpa Lou cooked three dinners but ate one? Every single night.",
+      "setting": "room", "light": "dusk", "focus": "lou", "catchphrase": "after",
+      "actors": [
+        { "who": "lou", "x": 440, "mood": "happy", "face": "right", "hold": "🍲", "action": "jump", "at": "cooked" },
+        { "who": "pot", "x": 800, "size": 1.5, "action": "enter", "at": "three" }
+      ],
+      "stickers": [{ "word": "three", "emoji": "3️⃣" }]
+    },
+    {
+      "id": "plates",
+      "text": "At six sharp, he ate one plate. The other two went out the door, still warm.",
+      "setting": "room", "light": "dusk", "focus": "lou",
+      "actors": [
+        { "who": "lou", "x": 260, "toX": 900, "mood": "happy", "face": "right", "hold": "🍽️", "action": "run", "at": "went" }
+      ],
+      "effects": ["speed"],
+      "stickers": [{ "word": "warm", "emoji": "♨️" }]
+    },
+    {
+      "id": "mock",
+      "text": "Neighbour Gary snorted, \"Feeding an army, Lou?\" Lou just smiled and kept cooking.",
+      "setting": "room", "light": "day", "focus": "gary",
+      "actors": [
+        { "who": "gary", "x": 320, "mood": "smug", "face": "right", "action": "shake", "at": "snorted" },
+        { "who": "lou", "x": 780, "mood": "happy", "face": "left", "hold": "🍲" }
+      ],
+      "stickers": [{ "word": "army", "emoji": "🪖" }]
+    },
+    {
+      "id": "tally",
+      "text": "Soup Monday. Lasagna Tuesday. Dumplings Friday. Every plate came back spotless.",
+      "setting": "room", "light": "day", "focus": "lou",
+      "actors": [
+        { "who": "lou", "x": 540, "mood": "happy", "face": "right", "hold": "🥟", "action": "bow", "at": "Friday" }
+      ],
+      "stickers": [{ "word": "Soup", "emoji": "🥣" }, { "word": "Dumplings", "emoji": "🥟" }],
+      "effects": ["bounce"]
+    },
+    {
+      "id": "doubt",
+      "text": "Gary got curious. Tonight he followed Lou down the hallway.",
+      "setting": "city", "light": "night", "focus": "gary",
+      "actors": [
+        { "who": "gary", "x": 380, "mood": "shock", "face": "right", "action": "jump", "at": "followed" },
+        { "who": "lou", "x": 780, "toX": 920, "mood": "happy", "face": "right", "hold": "🍽️", "action": "run", "at": "hallway" }
+      ],
+      "stickers": [{ "word": "followed", "emoji": "🕵️" }]
+    },
+    {
+      "id": "reveal",
+      "text": "Lou knocked, left both plates, and hurried away. A girl whispered, \"Mum, dinner!\"",
+      "setting": "room", "light": "night", "focus": "mia",
+      "actors": [
+        { "who": "lou", "x": 800, "mood": "happy", "face": "left", "action": "exit", "at": "hurried" },
+        { "who": "mia", "x": 300, "mood": "happy", "face": "right", "hold": "🍲", "action": "jump", "at": "dinner" }
+      ],
+      "flash": "dinner",
+      "stickers": [{ "word": "knocked", "emoji": "🚪" }]
+    },
+    {
+      "id": "why",
+      "text": "Her mum had skipped meals for a month to pay rent. Lou's note: \"Made too much.\"",
+      "setting": "room", "light": "dusk", "focus": "gary",
+      "actors": [
+        { "who": "gary", "x": 280, "mood": "sad", "face": "right", "action": "idle" },
+        { "who": "mia", "x": 800, "mood": "happy", "face": "left", "hold": "📝" }
+      ],
+      "stickers": [{ "word": "rent", "emoji": "🏠" }]
+    },
+    {
+      "id": "end",
+      "text": "He never made too much. Not once.",
+      "setting": "room", "light": "gold", "focus": "lou", "catchphrase": "before",
+      "actors": [
+        { "who": "lou", "x": 560, "mood": "happy", "face": "right", "hold": "🍲", "action": "bow", "at": "never" },
+        { "who": "mia", "x": 280, "mood": "happy", "face": "right", "action": "jump", "at": "once" }
+      ],
+      "burst": { "at": "once", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

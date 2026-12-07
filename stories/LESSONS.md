@@ -1,13 +1,13 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-07 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-07 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-07-lunch-ghost, 8 AM IST, YouTube split, What-if): FIRST emotional twist Short.** Coworker Raj drives 20 miles each lunch break to wave at his daughter at school recess (promise); mocker Karen; reveal in scenes 6-8; last line 8 words; Kokoro Jessica, 32.7 s, 8 scenes. Judge at 24 h on "stayed" % vs the comedy What-if mean ~49% and the 70% breakout line, likes per view vs the comedy ~1.0% and shares/comments (comedy ~0). Hypothesis (1 Short): a hidden act of love lifts likes and comments even if views stay ~1,000.
-2. **Next Short (12 PM IST, even day = In my town): second emotional twist, different hero (grandparent, neighbour or pet) and hidden reason (waiting or protecting).** Compare with #1 to separate the emotional format from the opening form.
+1. **Open (2026-12-07-lunch-ghost, 8 AM IST, split, What-if): first emotional twist Short.** At ~3.5 h: 605 views, 4 likes, stayed % not ready. Judge at 24 h on stayed % vs comedy What-if mean ~49%, likes/view vs ~1.0%, shares/comments. Hypothesis (1 Short).
+2. **Open (2026-12-07-three-plates, 12 PM IST, What-if, YouTube layout per auto-alternation): second emotional twist, different hero (grandparent) and reason (hidden kindness, a neighbour's skipped meals).** Compare with #1 to see whether a non-parent hero and a kindness reveal change likes/shares; both are What-if so the opening form is held constant. Next Short (4 PM, also odd day) should use a pet or partner hero and "waiting" or "remembering".
 
 **Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (energy-battery 997 / 47% stayed, forgotten 1,061, last-word 959, subscriptions 967, paid-to-wait 883): the ~1,000 ceiling held, no visible-gimmick or callback-gag win. reply-all, as-pictured, never-sleeps closed earlier. Comedy is retired by owner decision.
 
