@@ -35,3 +35,4 @@ checks this list so a story is never posted twice.
 - 2026-12-06 — 2026-12-06-subscriptions — https://www.instagram.com/reel/DgmQnczBP2E/ (full screen)
 - 2026-12-07 — 2026-12-07-lunch-ghost — https://www.instagram.com/reel/Dgob1vrMnug/ (full screen)
 - 2026-12-07 — 2026-12-07-three-plates — https://www.instagram.com/reel/Dgo2LvBpbU6/ (full screen)
+- 2026-12-07 — 2026-12-07-porch-light — https://www.instagram.com/reel/DgpS_zys48R/ (full screen)

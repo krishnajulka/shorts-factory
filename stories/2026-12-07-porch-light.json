@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-07-porch-light",
+  "title": "Ana's Porch Light",
+  "youtube": {
+    "title": "What if Ana left her porch light on until three every night? 💡🥹",
+    "description": "Send this to someone who always leaves the light on for you. #shorts #story #love #family",
+    "tags": ["shorts", "story", "love", "marriage", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Ana leaves her porch light on until 3 AM every night and the neighbour mocks the power bill, until her trucker husband pulls in and says her light is the last mile of his night drive home.",
+  "comment": "Who in your life always leaves the light on for you? 🥹",
+  "hook": "WHY IS HER LIGHT ON? 💡",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["light", "porch", "three", "waiting", "truck", "husband", "last", "home"],
+  "cast": {
+    "ana": { "species": "bean", "color": "#ffa94d", "name": "Ana" },
+    "gus": { "species": "bean", "color": "#74c0fc", "name": "Gus" },
+    "sam": { "species": "bean", "color": "#69db7c", "name": "Sam" },
+    "bulb": { "emoji": "💡" },
+    "truck": { "emoji": "🚚" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if Ana left her porch light on until three every night?",
+      "setting": "city", "light": "night", "focus": "ana", "catchphrase": "after",
+      "actors": [
+        { "who": "ana", "x": 400, "mood": "happy", "face": "right", "action": "jump", "at": "light" },
+        { "who": "bulb", "x": 760, "size": 1.8, "action": "grow", "at": "porch" }
+      ],
+      "stickers": [{ "word": "light", "emoji": "💡" }]
+    },
+    {
+      "id": "wait",
+      "text": "Every night she sat by the window with cold tea, watching the empty street.",
+      "setting": "room", "light": "night", "focus": "ana",
+      "actors": [
+        { "who": "ana", "x": 540, "mood": "happy", "face": "right", "hold": "🍵", "action": "idle" }
+      ],
+      "stickers": [{ "word": "street", "emoji": "🌙" }]
+    },
+    {
+      "id": "mock",
+      "text": "Her neighbour Gus laughed. \"Ana, the electric bill! Waiting for a ghost?\"",
+      "setting": "city", "light": "dusk", "focus": "gus",
+      "actors": [
+        { "who": "gus", "x": 300, "mood": "smug", "face": "right", "action": "shake", "at": "laughed" },
+        { "who": "ana", "x": 780, "mood": "happy", "face": "left", "hold": "🍵" }
+      ],
+      "stickers": [{ "word": "ghost", "emoji": "👻" }]
+    },
+    {
+      "id": "tally",
+      "text": "Ninety nights. A hundred forty dollars of power. Ana never once switched it off.",
+      "setting": "room", "light": "night", "focus": "ana",
+      "actors": [
+        { "who": "ana", "x": 540, "mood": "happy", "face": "right", "action": "bow", "at": "never" }
+      ],
+      "stickers": [{ "word": "dollars", "emoji": "💸" }, { "word": "Ninety", "emoji": "🌙" }]
+    },
+    {
+      "id": "sensor",
+      "text": "Gus even offered a motion sensor. \"Save money!\" Ana smiled. \"Not yet.\"",
+      "setting": "city", "light": "dusk", "focus": "gus",
+      "actors": [
+        { "who": "gus", "x": 320, "mood": "shock", "face": "right", "hold": "📦", "action": "jump", "at": "sensor" },
+        { "who": "ana", "x": 780, "mood": "happy", "face": "left", "action": "shake", "at": "Not" }
+      ],
+      "stickers": [{ "word": "money", "emoji": "💰" }]
+    },
+    {
+      "id": "arrive",
+      "text": "At three, headlights. A truck rolled in, and out climbed Sam, her husband.",
+      "setting": "city", "light": "night", "focus": "sam",
+      "actors": [
+        { "who": "truck", "x": 1000, "toX": 700, "size": 1.8, "action": "enter", "at": "headlights" },
+        { "who": "sam", "x": 380, "mood": "happy", "face": "right", "action": "enter", "at": "Sam" },
+        { "who": "ana", "x": 160, "mood": "happy", "face": "right" }
+      ],
+      "flash": "headlights",
+      "stickers": [{ "word": "husband", "emoji": "❤️" }]
+    },
+    {
+      "id": "reveal",
+      "text": "He drives nights. He told Gus, \"Eleven hours of dark road. Her light is my last mile.\"",
+      "setting": "city", "light": "night", "focus": "sam",
+      "actors": [
+        { "who": "sam", "x": 380, "mood": "happy", "face": "right", "action": "bow", "at": "light" },
+        { "who": "gus", "x": 800, "mood": "sad", "face": "left", "action": "shake", "at": "told" }
+      ],
+      "stickers": [{ "word": "dark", "emoji": "🛣️" }, { "word": "light", "emoji": "💡" }]
+    },
+    {
+      "id": "end",
+      "text": "Home is wherever someone leaves the light on.",
+      "setting": "city", "light": "gold", "focus": "ana", "catchphrase": "before",
+      "actors": [
+        { "who": "ana", "x": 420, "mood": "happy", "face": "right" },
+        { "who": "sam", "x": 680, "mood": "happy", "face": "left", "action": "enter", "at": "Home" }
+      ],
+      "burst": { "at": "light", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

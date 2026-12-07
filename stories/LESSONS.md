@@ -1,13 +1,13 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-07 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-07 (4 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-07-lunch-ghost, 8 AM IST, split, What-if): first emotional twist Short.** At ~3.5 h: 605 views, 4 likes, stayed % not ready. Judge at 24 h on stayed % vs comedy What-if mean ~49%, likes/view vs ~1.0%, shares/comments. Hypothesis (1 Short).
-2. **Open (2026-12-07-three-plates, 12 PM IST, What-if, YouTube layout per auto-alternation): second emotional twist, different hero (grandparent) and reason (hidden kindness, a neighbour's skipped meals).** Compare with #1 to see whether a non-parent hero and a kindness reveal change likes/shares; both are What-if so the opening form is held constant. Next Short (4 PM, also odd day) should use a pet or partner hero and "waiting" or "remembering".
+1. **Open (2026-12-07-lunch-ghost, split) and (2026-12-07-three-plates, full screen): first two emotional twists.** At ~7 h: 666 and 706 views, 3 and 8 likes (comedy Shorts were ~1,000 at 24 h; stayed % not ready). Judge at 24 h on stayed % vs comedy What-if mean ~49%, likes/view vs ~1.0%, shares/comments. Hypothesis (2 Shorts).
+2. **Open (2026-12-07-porch-light, 4 PM IST, full screen, What-if): third emotional twist, partner hero + "waiting" reveal (trucker husband).** Tests whether a romantic/partner heart beats parent (lunch-ghost) and neighbour kindness (three-plates). Next Short (even day, 12-08, "In my town") should use a pet hero or "remembering"/"protecting" and not repeat a porch/plates/lunch prop.
 
 **Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (energy-battery 997 / 47% stayed, forgotten 1,061, last-word 959, subscriptions 967, paid-to-wait 883): the ~1,000 ceiling held, no visible-gimmick or callback-gag win. reply-all, as-pictured, never-sleeps closed earlier. Comedy is retired by owner decision.
 
