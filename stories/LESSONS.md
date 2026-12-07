@@ -1,20 +1,15 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-06 (4 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-07 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-05-energy-battery, 8 AM IST): "What if" dilemma, tired-adult premise with a VISIBLE gimmick.** Everyone's energy is a battery emoji worn above the head (you at 4%, mother-in-law at 101%, baby at 100%); ending = baby's full battery vs "Low power mode". 33 s, Kokoro (Jessica), 6 scenes, no loop. Judge at 24 h on "stayed" % (What-if average is ~48-49%) and like rate vs the dilemma bar (balance-voice 1.6%, vanishing-salary 1.8%) and the quest floor (~0.8%). Hypothesis (1 Short): a premise you can SEE in one frame (a number or icon on every character) holds viewers better than a spoken-only premise.
-1b. **Open (2026-12-05-forgotten, 12 PM IST, YouTube FULL SCREEN): What-if quest montage with a social-pain trait (everyone forgets you the second you leave; paycheck stake, husband beat, "Pay to the order of: Who?" ending).** Judge at 24 h on "stayed" % vs What-if mean ~49% and like rate vs quest floor ~0.8%. Hypothesis (1 Short): a one-word callback gag ("Who?") repeated every scene lifts like rate. Also first FULL SCREEN vs split data point once 2 days old.
-2. **Open (2026-12-06-last-word, 8 AM IST, YouTube FULL SCREEN): My-town quest montage, marriage/adult stake (Rita wins every argument via "last word wins", loses the dishwasher fight to her husband's snore).** 33 s, Kokoro (Liam), 8 scenes, no loop. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs quest floor ~0.8% and reply-all 0.76%. If it stays under 1% likes, switch quest montages to pure money-pain angles. Hypothesis (1 Short): a couples/home punchline ending (not a job) lifts likes.
-3. **Open (2026-12-06-subscriptions, 12 PM IST): My-town dilemma-style rule world, money-pain premise ("every subscription you forget moves in with you", 19 roommates, ending: cancels all, gets lonely, rejoins the gym, which moves back in).** 35 s, Kokoro (Brian), 7 scenes, no loop, YouTube layout per the alternation. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs the money-pain bar (1.6-1.8%). Hypothesis (1 Short): a rule whose consequence is VISIBLE (roommates on the couch) plus a callback gag (gym) beats a spoken-only rule.
-4. **Open (2026-12-06-paid-to-wait, 4 PM IST, YouTube split): My-town quest montage with a money-pain "paid to wait" rule (hold music, clinic, cable guy; rent paid in quarters; ending "Take your time").** 30 s, Kokoro (Brian), 7 scenes, no loop. Judge at 24 h on "stayed" % vs My-town mean ~66% and like rate vs quest floor ~0.8-0.95%. Hypothesis (1 Short): a rule that turns a universal adult annoyance (waiting) into money beats a trait-only quest.
-5. **Next Short (8 AM IST 12-07, odd day = What if; previous was a quest): dilemma/second-person with a VISIBLE gimmick and money or couples pain.**
-   Data so far (9-12 h old, stayed % not ready): last-word (full, my-town) 922 views / 10 likes (1.1%), subscriptions (split, my-town) 625 / 12 (1.9% at 3 h, best like rate of the week), energy-battery 14 / 996, forgotten (full) 10 / 1,057.
+1. **Open (2026-12-07-lunch-ghost, 8 AM IST, YouTube split, What-if): FIRST emotional twist Short.** Coworker Raj drives 20 miles each lunch break to wave at his daughter at school recess (promise); mocker Karen; reveal in scenes 6-8; last line 8 words; Kokoro Jessica, 32.7 s, 8 scenes. Judge at 24 h on "stayed" % vs the comedy What-if mean ~49% and the 70% breakout line, likes per view vs the comedy ~1.0% and shares/comments (comedy ~0). Hypothesis (1 Short): a hidden act of love lifts likes and comments even if views stay ~1,000.
+2. **Next Short (12 PM IST, even day = In my town): second emotional twist, different hero (grandparent, neighbour or pet) and hidden reason (waiting or protecting).** Compare with #1 to separate the emotional format from the opening form.
 
-**Closed:** reply-all (quest montage, office email, 12-04) = 919 views / 7 likes (0.76%) at ~23 h: hypothesis "universal workplace pain lifts the quest like rate" did NOT hold; as-pictured (dilemma, warm beat, 12-03) = 978 / 6 (0.6%): warm beat did not repeat balance-voice's 1.6%, so that win was the premise (public money shame). never-sleeps (quest, 12-03) = 1,116 / 9 (0.8%), not dead.
+**Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (energy-battery 997 / 47% stayed, forgotten 1,061, last-word 959, subscriptions 967, paid-to-wait 883): the ~1,000 ceiling held, no visible-gimmick or callback-gag win. reply-all, as-pictured, never-sleeps closed earlier. Comedy is retired by owner decision.
 
 ## Scoreboard numbers (STATS.md 2026-12-05, 111 videos, 83 subs, 87.5k views)
 
@@ -29,7 +24,7 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Instagram (skip rate scoreboard)
 
-10. **IG_STATS.md was last refreshed 2026-11-30** (vidIQ credits: 1 left, resets 2026-12-25; analytics cost 5). Last read: endless-call 22.7% skip / 54.2% watched, autocorrect-true 23% skip / 48% watched / 33 likes (best Reel). Instagram best types: second-person dilemmas; worst: versus and quest traits (skip 31-43%).
+10. **IG_STATS.md was last refreshed 2026-11-30** (vidIQ credits: 1 left, resets 2026-12-25; analytics cost 5; skipped again 12-07). Last read: endless-call 22.7% skip / 54.2% watched, autocorrect-true 23% skip / 48% watched / 33 likes (best Reel). Instagram best types: second-person dilemmas; worst: versus and quest traits (skip 31-43%).
 
 ## Trends (TRENDS.md 2026-12-05)
 
