@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-08-friday-proposal",
+  "title": "Friday Proposal",
+  "youtube": {
+    "title": "In my town, Joe proposes to his wife every Friday 💍🥹",
+    "description": "Send this to someone who loves like Joe. #shorts #story #love #family",
+    "tags": ["shorts", "story", "love", "marriage", "family", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Joe proposes to his wife Ellie on the same bench every Friday, and the town laughs. The narrator learns Ellie forgets him each week, so Joe makes her fall in love again.",
+  "comment": "Who in your life loves like Joe? 🥹",
+  "hook": "JOE PROPOSES EVERY FRIDAY 💍",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["proposes", "friday", "ring", "bench", "goat", "forgets", "love", "yes"],
+  "cast": {
+    "me": { "species": "bean", "color": "#9775fa", "name": "Me" },
+    "joe": { "species": "bean", "color": "#4dabf7", "name": "Joe" },
+    "ellie": { "species": "bean", "color": "#f783ac", "name": "Ellie" },
+    "dunn": { "species": "bean", "color": "#adb5bd", "name": "Mr. Dunn" },
+    "goat": { "emoji": "🐐" },
+    "ring": { "emoji": "💍" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, Joe proposes to his wife every Friday. Same bench, same ring.",
+      "setting": "city", "light": "day", "focus": "joe", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "joe", "x": 380, "mood": "happy", "face": "right", "hold": "💍", "action": "jump", "at": "proposes" },
+        { "who": "ellie", "x": 760, "mood": "shock", "face": "left", "action": "shake", "at": "wife" }
+      ],
+      "stickers": [{ "word": "ring", "emoji": "💍" }]
+    },
+    {
+      "id": "count",
+      "text": "Fifty-two proposals a year. Ellie says yes every time, and cries like it's the first.",
+      "setting": "city", "light": "day", "focus": "ellie", "speaker": "me",
+      "actors": [
+        { "who": "joe", "x": 380, "mood": "happy", "face": "right", "hold": "💍" },
+        { "who": "ellie", "x": 760, "mood": "happy", "face": "left", "action": "jump", "at": "yes" }
+      ],
+      "stickers": [{ "word": "Fifty-two", "emoji": "5️⃣" }, { "word": "cries", "emoji": "😭" }]
+    },
+    {
+      "id": "mock",
+      "text": "Old Mr. Dunn laughed, \"Joe, she's your wife already!\" Joe just smiled, and hired a violin.",
+      "setting": "city", "light": "day", "focus": "dunn", "speaker": "me",
+      "actors": [
+        { "who": "dunn", "x": 300, "mood": "smug", "face": "right", "action": "shake", "at": "laughed" },
+        { "who": "joe", "x": 780, "mood": "happy", "face": "left", "hold": "💍" }
+      ],
+      "stickers": [{ "word": "laughed", "emoji": "🤣" }, { "word": "violin", "emoji": "🎻" }]
+    },
+    {
+      "id": "goat",
+      "text": "Then balloons, a mariachi band, and a goat in a bowtie. She said yes to the goat too.",
+      "setting": "city", "light": "day", "focus": "ellie", "speaker": "me",
+      "actors": [
+        { "who": "goat", "x": 860, "toX": 620, "size": 1.3, "action": "enter", "at": "goat" },
+        { "who": "ellie", "x": 320, "mood": "happy", "face": "right", "action": "jump", "at": "yes" }
+      ],
+      "effects": ["confetti"],
+      "stickers": [{ "word": "balloons", "emoji": "🎈" }, { "word": "bowtie", "emoji": "🎀" }]
+    },
+    {
+      "id": "listen",
+      "text": "Last Friday, I sat close and listened. Before he asked, Ellie whispered, \"Excuse me, do I know you?\"",
+      "setting": "city", "light": "dusk", "focus": "ellie", "speaker": "me",
+      "actors": [
+        { "who": "ellie", "x": 740, "mood": "sad", "face": "left", "action": "idle" },
+        { "who": "joe", "x": 360, "mood": "happy", "face": "right", "hold": "💍" }
+      ],
+      "stickers": [{ "word": "whispered", "emoji": "🤫" }]
+    },
+    {
+      "id": "reveal",
+      "text": "Every Friday, Ellie forgets him. So every Friday, Joe kneels, and she falls for him again.",
+      "setting": "city", "light": "dusk", "focus": "joe", "speaker": "me",
+      "actors": [
+        { "who": "joe", "x": 400, "mood": "happy", "face": "right", "hold": "💍", "action": "bow", "at": "kneels" },
+        { "who": "ellie", "x": 760, "mood": "happy", "face": "left", "action": "jump", "at": "again" }
+      ],
+      "flash": "forgets",
+      "stickers": [{ "word": "falls", "emoji": "🥹" }]
+    },
+    {
+      "id": "end",
+      "text": "Fifty-two first loves a year. He'd take a thousand.",
+      "setting": "city", "light": "gold", "focus": "joe", "speaker": "me", "catchphrase": "before",
+      "actors": [
+        { "who": "joe", "x": 400, "mood": "happy", "face": "right", "hold": "💍" },
+        { "who": "ellie", "x": 740, "mood": "happy", "face": "left", "action": "jump", "at": "thousand" }
+      ],
+      "burst": { "at": "thousand", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
