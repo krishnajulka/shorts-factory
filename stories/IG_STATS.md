@@ -1,6 +1,6 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-05: NOT refreshed (vidIQ credits 1, analytics cost 5; Instagram stats: skipped, no vidIQ credits). Last real read 2026-11-30. 2 followers. First 25-35 s Reel: endless-call (2026-11-30). Latest Reel: energy-battery (2026-12-05), no data yet.
+Updated 2026-12-08: NOT refreshed (Instagram stats: skipped, no vidIQ credits; balance 1, resets 2026-12-25). Last real read 2026-11-30.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|

@@ -1,15 +1,17 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-07 (4 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-08 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-07-lunch-ghost, split) and (2026-12-07-three-plates, full screen): first two emotional twists.** At ~7 h: 666 and 706 views, 3 and 8 likes (comedy Shorts were ~1,000 at 24 h; stayed % not ready). Judge at 24 h on stayed % vs comedy What-if mean ~49%, likes/view vs ~1.0%, shares/comments. Hypothesis (2 Shorts).
-2. **Open (2026-12-07-porch-light, 4 PM IST, full screen, What-if): third emotional twist, partner hero + "waiting" reveal (trucker husband).** Tests whether a romantic/partner heart beats parent (lunch-ghost) and neighbour kindness (three-plates). Next Short (even day, 12-08, "In my town") should use a pet hero or "remembering"/"protecting" and not repeat a porch/plates/lunch prop.
+1. **Open (2026-12-08-nineteen-fails, 8 AM IST, full screen, In my town): emotional twist #4, mum hero + "holding on to time together" reveal, first emotional "In my town" opening.** Judge at 24 h on stayed % vs the other emotional twists and vs comedy "In my town" (62-69% stayed in November), likes/view, comments. Hypothesis (1 Short).
+2. **Next Short (odd day 12-09, "What if"): use a pet hero or a "remembering"/"protecting" reveal;** avoid porch/plates/lunch/driving-lesson/cone props. Keep a mocker with a quoted line of 8 words or fewer and a last line of 8 words or fewer.
 
-**Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (energy-battery 997 / 47% stayed, forgotten 1,061, last-word 959, subscriptions 967, paid-to-wait 883): the ~1,000 ceiling held, no visible-gimmick or callback-gag win. reply-all, as-pictured, never-sleeps closed earlier. Comedy is retired by owner decision.
+**Emotional twist data so far (STATS.md 2026-12-08; stayed % not ready for any of them):** lunch-ghost 879 views / 3 likes (split), three-plates 1,086 / 8 (full), porch-light 903 / 8 (full) at ~20-24 h: the same ~900-1,100 ceiling as comedy, and likes per view (~0.3-0.9%) are NOT above comedy. Too early to call (stayed % pending; 3 Shorts = hypothesis). Re-judge on stayed % at the next run.
+
+**Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (the ~1,000 ceiling held). Comedy is retired by owner decision.
 
 ## Scoreboard numbers (STATS.md 2026-12-05, 111 videos, 83 subs, 87.5k views)
 
