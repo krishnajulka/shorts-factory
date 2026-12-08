@@ -37,3 +37,4 @@ checks this list so a story is never posted twice.
 - 2026-12-07 — 2026-12-07-three-plates — https://www.instagram.com/reel/Dgo2LvBpbU6/ (full screen)
 - 2026-12-07 — 2026-12-07-porch-light — https://www.instagram.com/reel/DgpS_zys48R/ (full screen)
 - 2026-12-08 — 2026-12-08-nineteen-fails — https://www.instagram.com/reel/DgrBuWUpcbB/ (full screen)
+- 2026-12-08 — 2026-12-08-doorstep-cat — https://www.instagram.com/reel/DgrbWktTVeK/ (full screen)

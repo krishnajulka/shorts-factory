@@ -1,13 +1,14 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-08 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-08 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-08-nineteen-fails, 8 AM IST, full screen, In my town): emotional twist #4, mum hero + "holding on to time together" reveal, first emotional "In my town" opening.** Judge at 24 h on stayed % vs the other emotional twists and vs comedy "In my town" (62-69% stayed in November), likes/view, comments. Hypothesis (1 Short).
-2. **Next Short (odd day 12-09, "What if"): use a pet hero or a "remembering"/"protecting" reveal;** avoid porch/plates/lunch/driving-lesson/cone props. Keep a mocker with a quoted line of 8 words or fewer and a last line of 8 words or fewer.
+1. **Open (2026-12-08-doorstep-cat, 12 PM IST, full screen, In my town): emotional twist #5, pet hero + loneliness/companionship reveal.** Judge at 24 h on stayed % and likes/view vs nineteen-fails (mum, my-town, 492 views in 3.4 h = fastest start of the emotional Shorts, hypothesis, 1 Short) and vs the 3 What-if emotional Shorts. Hypothesis: "In my town" + family-time/loneliness reveals start faster.
+2. **Next Short (odd day 12-09, "What if"): a partner/coworker "remembering" or "protecting" reveal;** avoid porch/plates/lunch/driving-lesson/doorstep-cat props. Mocker line 8 words or fewer, last line 8 words or fewer.
+3. Open (nineteen-fails, 8 AM IST) is still pending its 24 h read.
 
 **Emotional twist data so far (STATS.md 2026-12-08; stayed % not ready for any of them):** lunch-ghost 879 views / 3 likes (split), three-plates 1,086 / 8 (full), porch-light 903 / 8 (full) at ~20-24 h: the same ~900-1,100 ceiling as comedy, and likes per view (~0.3-0.9%) are NOT above comedy. Too early to call (stayed % pending; 3 Shorts = hypothesis). Re-judge on stayed % at the next run.
 

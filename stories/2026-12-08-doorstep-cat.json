@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-08-doorstep-cat",
+  "title": "Doorstep Cat",
+  "youtube": {
+    "title": "In my town, Pepper the cat sleeps on the neighbour's doorstep 🐱🥹",
+    "description": "Send this to someone who keeps an eye on a lonely neighbour. #shorts #story #cat #family",
+    "tags": ["shorts", "story", "cat", "neighbour", "family", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Pepper the cat leaves her family every night to sleep on grumpy Mr. Hale's doorstep. The narrator follows her and learns Mr. Hale lives alone, and Pepper is the only one who visits.",
+  "comment": "Who checks in on someone lonely in your life? 🥹",
+  "hook": "WHY DOES PEPPER LEAVE? 🐱",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["cat", "doorstep", "neighbour", "grumpy", "tuna", "whispered", "alone", "company"],
+  "cast": {
+    "me": { "species": "bean", "color": "#9775fa", "name": "Me" },
+    "pepper": { "species": "cat", "color": "#868e96", "name": "Pepper" },
+    "hale": { "species": "bean", "color": "#adb5bd", "name": "Mr. Hale" },
+    "dad": { "species": "bean", "color": "#4dabf7", "name": "Dad" },
+    "bed": { "emoji": "🛏️" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, Pepper the cat sleeps on the neighbour's doorstep.",
+      "setting": "city", "light": "night", "focus": "pepper", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "pepper", "x": 300, "toX": 760, "mood": "happy", "face": "right", "action": "run", "at": "sleeps" },
+        { "who": "me", "x": 880, "mood": "shock", "face": "left", "action": "shake", "at": "doorstep" }
+      ],
+      "stickers": [{ "word": "doorstep", "emoji": "🚪" }]
+    },
+    {
+      "id": "grump",
+      "text": "Mr. Hale is eighty-one, grumpy, and hates cats. She arrives at nine sharp anyway.",
+      "setting": "city", "light": "night", "focus": "hale", "speaker": "me",
+      "actors": [
+        { "who": "hale", "x": 760, "mood": "angry", "face": "left", "action": "shake", "at": "hates" },
+        { "who": "pepper", "x": 300, "toX": 520, "mood": "happy", "face": "right", "action": "run", "at": "arrives" }
+      ],
+      "stickers": [{ "word": "hates", "emoji": "😾" }, { "word": "nine", "emoji": "🕘" }]
+    },
+    {
+      "id": "mock",
+      "text": "Dad grumbled, \"Traitor. We buy the same tuna.\" I bought her a heated bed.",
+      "setting": "room", "light": "dusk", "focus": "dad", "speaker": "me",
+      "actors": [
+        { "who": "dad", "x": 320, "mood": "smug", "face": "right", "action": "shake", "at": "Traitor" },
+        { "who": "bed", "x": 780, "size": 1.4, "action": "enter", "at": "heated" }
+      ],
+      "stickers": [{ "word": "tuna", "emoji": "🐟" }, { "word": "heated", "emoji": "🔥" }]
+    },
+    {
+      "id": "ignore",
+      "text": "She sniffed it once, then walked out. Three toys later, same doormat.",
+      "setting": "room", "light": "dusk", "focus": "pepper", "speaker": "me",
+      "actors": [
+        { "who": "pepper", "x": 400, "toX": 1000, "mood": "smug", "face": "right", "action": "run", "at": "walked" },
+        { "who": "me", "x": 260, "mood": "sad", "face": "right", "action": "faint", "at": "toys" }
+      ],
+      "stickers": [{ "word": "toys", "emoji": "🧸" }]
+    },
+    {
+      "id": "follow",
+      "text": "At midnight, in the rain, I marched over to drag her home.",
+      "setting": "city", "light": "night", "focus": "me", "speaker": "me",
+      "actors": [
+        { "who": "me", "x": 200, "toX": 700, "mood": "angry", "face": "right", "action": "run", "at": "marched" },
+        { "who": "pepper", "x": 860, "mood": "happy", "face": "left", "action": "idle" }
+      ],
+      "effects": ["rain"],
+      "stickers": [{ "word": "rain", "emoji": "🌧️" }]
+    },
+    {
+      "id": "reveal",
+      "text": "The door opened. Mr. Hale whispered, \"Evening, Pepper.\" The first words he'd said all day.",
+      "setting": "city", "light": "dusk", "focus": "hale", "speaker": "me",
+      "actors": [
+        { "who": "hale", "x": 700, "mood": "happy", "face": "left", "action": "enter", "at": "opened" },
+        { "who": "pepper", "x": 360, "mood": "happy", "face": "right", "action": "jump", "at": "whispered" }
+      ],
+      "flash": "whispered",
+      "stickers": [{ "word": "first", "emoji": "1️⃣" }]
+    },
+    {
+      "id": "alone",
+      "text": "His kids live overseas. Nobody had knocked on his door in two years.",
+      "setting": "room", "light": "dusk", "focus": "hale", "speaker": "me",
+      "actors": [
+        { "who": "hale", "x": 540, "mood": "sad", "face": "right", "action": "idle" }
+      ],
+      "stickers": [{ "word": "knocked", "emoji": "🚪" }, { "word": "years", "emoji": "⏳" }]
+    },
+    {
+      "id": "end",
+      "text": "Pepper wasn't leaving us. She was his company.",
+      "setting": "room", "light": "gold", "focus": "pepper", "speaker": "me", "catchphrase": "before",
+      "actors": [
+        { "who": "hale", "x": 700, "mood": "happy", "face": "left", "action": "idle" },
+        { "who": "pepper", "x": 380, "mood": "happy", "face": "right", "action": "jump", "at": "company" }
+      ],
+      "burst": { "at": "company", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
