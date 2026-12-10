@@ -1,10 +1,12 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-10 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-11 (1 AM IST run; no IG stats, no vidIQ credits); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
+
+00. **2026-12-11 six-minutes (What if, YouTube layout per script, kind coworker + protecting a stranger's child) = FIRST connected-loop Short (opens/closes chain, validator-enforced).** Judge at 24 h on stayed % vs the emotional Shorts 12-07..12-10 (stayed 38-53%, views 955-1,202). Win = stayed 58%+ or views above 1,250. Stats at 12-11 01:00 IST: friday-proposal 1,202 views / 11 likes (best emotional so far), table-for-five 1,045 / 15 likes (1.4%), empty-spot 955 / 17 likes after 14 h (1.8%, best like rate on the channel; hypothesis: object/protecting reveals drive likes), late-books 855 / 10.
 
 0. **2026-12-10 4 PM IST: empty-spot (In my town, YouTube split, dad + protecting daughter's bakery) = emotional #9.** Judge at 24 h vs table-for-five. Note: table-for-five had 703 views but 21 likes (3.0%) at ~3.5 h, the best like rate of any emotional Short: family-across-distance / reveal-by-object may be the like driver (hypothesis, 1 Short).
 
