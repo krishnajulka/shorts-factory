@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-10-table-for-five",
+  "title": "Table for Five",
+  "youtube": {
+    "title": "In my town, Mrs. Reyes sets the table for five every Sunday 🍽️🥹",
+    "description": "Send this to someone who lives far from the people they love. #shorts #story #family #mom",
+    "tags": ["shorts", "story", "family", "mom", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Mrs. Reyes lives alone but sets the table for five every Sunday and her neighbour mocks her. At six, four phones light up: her kids in four countries eat with her.",
+  "comment": "Who sits at your Sunday table, even from far away? 🥹",
+  "hook": "TABLE FOR FIVE, ALONE? 🍽️",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["table", "five", "plates", "rice", "phones", "countries", "dinner", "sunday"],
+  "cast": {
+    "me": { "species": "bean", "color": "#4dabf7", "name": "Me" },
+    "nena": { "species": "bean", "color": "#f783ac", "name": "Mrs. Reyes" },
+    "pak": { "species": "bean", "color": "#868e96", "name": "Mr. Pak" },
+    "plate": { "emoji": "🍽️" },
+    "phone": { "emoji": "📱" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, Mrs. Reyes sets the table for five every Sunday. She lives alone.",
+      "setting": "room", "light": "dusk", "focus": "nena", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "nena", "x": 700, "mood": "happy", "face": "left", "hold": "🍽️", "action": "jump", "at": "five" },
+        { "who": "me", "x": 260, "mood": "shock", "face": "right" }
+      ],
+      "stickers": [{ "word": "five", "emoji": "5️⃣" }]
+    },
+    {
+      "id": "plates",
+      "text": "Five plates. Five glasses. Rice for ten. Every Sunday at six, sharp.",
+      "setting": "room", "light": "dusk", "focus": "nena",
+      "actors": [
+        { "who": "nena", "x": 300, "toX": 780, "mood": "happy", "face": "right", "action": "run", "at": "Rice" },
+        { "who": "plate", "x": 780, "size": 1.4, "action": "enter", "at": "plates" }
+      ],
+      "effects": ["speed"],
+      "stickers": [{ "word": "Rice", "emoji": "🍚" }, { "word": "six", "emoji": "🕕" }]
+    },
+    {
+      "id": "mock",
+      "text": "Mr. Pak leaned over the fence. \"Nobody's coming, Nena. They live in three countries!\"",
+      "setting": "city", "light": "dusk", "focus": "pak",
+      "actors": [
+        { "who": "pak", "x": 320, "mood": "smug", "face": "right", "action": "shake", "at": "Nobody's" },
+        { "who": "nena", "x": 780, "mood": "happy", "face": "left" }
+      ],
+      "stickers": [{ "word": "countries", "emoji": "🌍" }]
+    },
+    {
+      "id": "count",
+      "text": "She just smiled and lit a candle. He counted forty-one Sundays. Not one guest.",
+      "setting": "room", "light": "night", "focus": "nena",
+      "actors": [
+        { "who": "nena", "x": 540, "mood": "happy", "face": "right", "hold": "🕯️", "action": "bow", "at": "candle" },
+        { "who": "pak", "x": 880, "mood": "smug", "face": "left", "action": "idle" }
+      ],
+      "stickers": [{ "word": "forty-one", "emoji": "📅" }]
+    },
+    {
+      "id": "lit",
+      "text": "Then at six o'clock sharp, four phones lit up against four plates.",
+      "setting": "room", "light": "night", "focus": "nena",
+      "actors": [
+        { "who": "nena", "x": 540, "mood": "happy", "face": "right", "action": "jump", "at": "phones" },
+        { "who": "phone", "x": 200, "size": 1.3, "action": "enter", "at": "phones" },
+        { "who": "phone", "x": 880, "size": 1.3, "action": "enter", "at": "plates" }
+      ],
+      "flash": "lit",
+      "stickers": [{ "word": "phones", "emoji": "📱" }]
+    },
+    {
+      "id": "kids",
+      "text": "Dubai. Toronto. Manila. Sydney. Her kids, passing the rice through the screens.",
+      "setting": "room", "light": "gold", "focus": "nena",
+      "actors": [
+        { "who": "nena", "x": 540, "mood": "happy", "face": "right", "hold": "🍚", "action": "grow", "at": "kids" },
+        { "who": "phone", "x": 220, "size": 1.3 },
+        { "who": "phone", "x": 860, "size": 1.3 }
+      ],
+      "burst": { "at": "Sydney", "emoji": "📱" },
+      "effects": ["rays"]
+    },
+    {
+      "id": "hat",
+      "text": "Mr. Pak took off his hat. She whispered, \"Eat first, anak.\"",
+      "setting": "room", "light": "gold", "focus": "pak",
+      "actors": [
+        { "who": "pak", "x": 300, "mood": "sad", "face": "right", "hold": "🎩", "action": "bow", "at": "hat" },
+        { "who": "nena", "x": 780, "mood": "happy", "face": "left" }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "Four time zones. One dinner table.",
+      "setting": "room", "light": "gold", "focus": "nena", "catchphrase": "before",
+      "actors": [
+        { "who": "nena", "x": 540, "mood": "happy", "face": "right", "hold": "🍽️" }
+      ],
+      "burst": { "at": "table", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

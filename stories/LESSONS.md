@@ -1,13 +1,13 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-10 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-10 (12 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-10-late-books, 8 AM IST, In my town): emotional twist #7, grandpa hero + hidden money sacrifice (late fees fund a kids' story hour).** First emotional Short whose reveal is a *visible object* (the jar) and whose proof is money lost (hundred thirty dollars, one coat all winter). Judge at 24 h on stayed % and likes/view vs the other emotional Shorts (stayed 38-53%).
-2. **Next (odd day 12-11, "What if"):** a coworker/stranger/dad hero with a *protecting* or *saving-for* reveal; avoid library, porch, plates, lunch, driving lesson, doorstep cat and Friday proposal. Mocker line 8 words or fewer, last line 8 words or fewer.
+1. **Open (2026-12-10-late-books, 8 AM IST, In my town) and (2026-12-10-table-for-five, 12 PM IST, In my town, YouTube full): emotional twist #7 and #8.** late-books = money sacrifice, reveal object (jar); table-for-five = diaspora family dinner, reveal object (four phones on four plates, relatable to our Philippines/Malaysia/UK audience). Judge both at 24 h on stayed % and likes/view vs the other emotional Shorts (stayed 38-53%). late-books at ~3 h: 661 views, 10 likes.
+2. **Next (odd day 12-11, "What if"):** a coworker/stranger/dad hero with a *protecting* reveal; avoid library, porch, plates, lunch, driving lesson, doorstep cat, Friday proposal, Sunday table. Mocker line 8 words or fewer, last line 8 words or fewer.
 3. **Owner note (length, hypothesis):** all emotional Shorts still land at ~960-1,150 views; trend winners are 29-180 s (median 72 s) and 1.5-2.8% likes. If the next 3 days stay under 1,200 views, ask the owner for a 45 s emotional test.
 
 **Emotional twist data so far (STATS.md 2026-12-10, 24 h+):** lunch-ghost 1,000 views / 38% stayed / 7 likes; three-plates 1,147 / 53% / 9; porch-light 992 / 49% / 10; nineteen-fails 1,063 / 51% / 12; friday-proposal 1,120 views / 11 likes (stayed pending); doorstep-cat 961 / 12 likes (stayed pending). Mean stayed of the 4 with data = 48% vs comedy ~50% (45-69%). Likes per view 0.7-1.1%, not above comedy. Verdict (6 Shorts, hypothesis): emotional twist has NOT broken the ~1,000-1,150 ceiling and has not improved stayed %; In my town emotional (51%) vs What if emotional (38-53%, mean 47%) = small edge. FULL SCREEN vs split among emotional: porch-light 49% / nineteen-fails 51% full vs lunch-ghost 38% split: too few to call.

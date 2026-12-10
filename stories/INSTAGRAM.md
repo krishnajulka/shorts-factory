@@ -40,3 +40,4 @@ checks this list so a story is never posted twice.
 - 2026-12-08 — 2026-12-08-doorstep-cat — https://www.instagram.com/reel/DgrbWktTVeK/ (full screen)
 - 2026-12-08 — 2026-12-08-friday-proposal — https://www.instagram.com/reel/Dgr4w89o8OX/ (full screen)
 - 2026-12-10 — 2026-12-10-late-books — https://www.instagram.com/reel/DgwIzjeuePo/ (full screen)
+- 2026-12-10 — 2026-12-10-table-for-five — https://www.instagram.com/reel/DgwksoUxLYw/ (full screen)
