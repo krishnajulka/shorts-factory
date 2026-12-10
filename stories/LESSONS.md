@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+0. **2026-12-10 4 PM IST: empty-spot (In my town, YouTube split, dad + protecting daughter's bakery) = emotional #9.** Judge at 24 h vs table-for-five. Note: table-for-five had 703 views but 21 likes (3.0%) at ~3.5 h, the best like rate of any emotional Short: family-across-distance / reveal-by-object may be the like driver (hypothesis, 1 Short).
+
 1. **Open (2026-12-10-late-books, 8 AM IST, In my town) and (2026-12-10-table-for-five, 12 PM IST, In my town, YouTube full): emotional twist #7 and #8.** late-books = money sacrifice, reveal object (jar); table-for-five = diaspora family dinner, reveal object (four phones on four plates, relatable to our Philippines/Malaysia/UK audience). Judge both at 24 h on stayed % and likes/view vs the other emotional Shorts (stayed 38-53%). late-books at ~3 h: 661 views, 10 likes.
 2. **Next (odd day 12-11, "What if"):** a coworker/stranger/dad hero with a *protecting* reveal; avoid library, porch, plates, lunch, driving lesson, doorstep cat, Friday proposal, Sunday table. Mocker line 8 words or fewer, last line 8 words or fewer.
 3. **Owner note (length, hypothesis):** all emotional Shorts still land at ~960-1,150 views; trend winners are 29-180 s (median 72 s) and 1.5-2.8% likes. If the next 3 days stay under 1,200 views, ask the owner for a 45 s emotional test.

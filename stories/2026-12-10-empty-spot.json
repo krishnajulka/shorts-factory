@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-10-empty-spot",
+  "title": "The Empty Spot",
+  "youtube": {
+    "title": "In my town, Mr. Silva rents a parking spot with no car 🅿️🥹",
+    "description": "Send this to someone who helps you without ever telling you. #shorts #story #dad #family",
+    "tags": ["shorts", "story", "dad", "family", "wholesome", "animation", "storytime"]
+  },
+  "logline": "Mr. Silva pays for a parking spot but owns no car, and the town mocks him. He rented it so his daughter's new bakery customers would always have somewhere to park.",
+  "comment": "Who in your life helps you without telling you? 🥹",
+  "hook": "A PARKING SPOT, NO CAR 🅿️",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["parking", "spot", "car", "bakery", "daughter", "customers", "walks", "dollars"],
+  "cast": {
+    "me": { "species": "bean", "color": "#4dabf7", "name": "Me" },
+    "silva": { "species": "bean", "color": "#ffa94d", "name": "Mr. Silva" },
+    "cop": { "species": "bean", "color": "#868e96", "name": "Officer" },
+    "mei": { "species": "bean", "color": "#f783ac", "name": "Mei" },
+    "spot": { "emoji": "🅿️" },
+    "car": { "emoji": "🚗" },
+    "bread": { "emoji": "🥐" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In my town, Mr. Silva rents a parking spot with no car. He walks everywhere.",
+      "setting": "city", "light": "day", "focus": "silva", "speaker": "me", "catchphrase": "after",
+      "actors": [
+        { "who": "silva", "x": 640, "mood": "happy", "face": "left", "action": "jump", "at": "spot" },
+        { "who": "spot", "x": 820, "size": 1.5, "action": "enter", "at": "parking" },
+        { "who": "me", "x": 240, "mood": "shock", "face": "right" }
+      ],
+      "stickers": [{ "word": "car", "emoji": "🚫" }]
+    },
+    {
+      "id": "rent",
+      "text": "Forty dollars a month for a reserved space. He never parked there once.",
+      "setting": "city", "light": "day", "focus": "silva",
+      "actors": [
+        { "who": "silva", "x": 200, "toX": 760, "mood": "happy", "face": "right", "action": "run", "at": "never" },
+        { "who": "spot", "x": 800, "size": 1.4 }
+      ],
+      "effects": ["speed"],
+      "stickers": [{ "word": "Forty", "emoji": "💸" }]
+    },
+    {
+      "id": "mock",
+      "text": "The officer laughed. \"Sir, where's your car?\" \"Coming,\" said Mr. Silva. It never came.",
+      "setting": "city", "light": "day", "focus": "cop",
+      "actors": [
+        { "who": "cop", "x": 320, "mood": "smug", "face": "right", "action": "shake", "at": "laughed" },
+        { "who": "silva", "x": 780, "mood": "happy", "face": "left" }
+      ],
+      "stickers": [{ "word": "car", "emoji": "🚗" }]
+    },
+    {
+      "id": "tally",
+      "text": "Sixty months. Twenty-four hundred dollars. Neighbours called it \"Silva's Folly.\"",
+      "setting": "room", "light": "dusk", "focus": "silva",
+      "actors": [
+        { "who": "silva", "x": 540, "mood": "happy", "face": "right", "action": "idle" }
+      ],
+      "stickers": [{ "word": "Sixty", "emoji": "📆" }, { "word": "Folly", "emoji": "🤡" }]
+    },
+    {
+      "id": "follow",
+      "text": "One rainy morning, I followed him. He stopped outside a tiny bakery and guarded the empty spot.",
+      "setting": "city", "light": "dusk", "focus": "silva", "effects": ["rain"],
+      "actors": [
+        { "who": "silva", "x": 300, "toX": 700, "mood": "happy", "face": "right", "action": "run", "at": "followed" },
+        { "who": "me", "x": 180, "mood": "shock", "face": "right" }
+      ],
+      "stickers": [{ "word": "bakery", "emoji": "🥐" }]
+    },
+    {
+      "id": "reveal",
+      "text": "Mei's Bakery. His daughter's. Her first month, customers circled the block and left.",
+      "setting": "city", "light": "night", "focus": "mei",
+      "actors": [
+        { "who": "mei", "x": 540, "mood": "sad", "face": "right", "hold": "🥐", "action": "enter", "at": "bakery" }
+      ],
+      "flash": "daughter's",
+      "stickers": [{ "word": "left", "emoji": "🚗" }]
+    },
+    {
+      "id": "why",
+      "text": "So he rented the space, and gave it to her customers. He never told her.",
+      "setting": "city", "light": "day", "focus": "silva",
+      "actors": [
+        { "who": "car", "x": 780, "size": 1.5, "action": "enter", "at": "gave" },
+        { "who": "silva", "x": 320, "mood": "happy", "face": "right", "hold": "🅿️" }
+      ],
+      "stickers": [{ "word": "rented", "emoji": "🅿️" }]
+    },
+    {
+      "id": "end",
+      "text": "Customers park. Dad walks. She thinks it's luck.",
+      "setting": "city", "light": "gold", "focus": "mei", "catchphrase": "before",
+      "actors": [
+        { "who": "mei", "x": 320, "mood": "happy", "face": "right", "hold": "🥐" },
+        { "who": "silva", "x": 780, "mood": "happy", "face": "left", "action": "enter", "at": "walks" }
+      ],
+      "burst": { "at": "luck", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
