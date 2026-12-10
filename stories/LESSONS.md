@@ -75,3 +75,7 @@ never reaches a natural place to swipe. Only the last line closes the final loop
 is never a replay of the opening. Written into each scene as "opens", and as "closes" on
 the last scene; the validator enforces it for stories from 2026-12-11. Judge it by
 "stayed" % and average % watched on the Shorts from 2026-12-11.
+- 2026-12-10, owner correction: loops must form ONE connected chain. Each line answers the
+  previous question (with its key word), the next question grows out of that answer, and
+  the ending lands back on the opening's question. Unconnected new loops confused viewers.
+  The validator now checks the chain.

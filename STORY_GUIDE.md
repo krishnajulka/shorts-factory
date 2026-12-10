@@ -62,23 +62,35 @@ spring" (1,779 views). People share what makes them feel something.
 A Short loses viewers at every "natural stopping point", the moment a question gets
 fully answered. So the story never gives one until the last line:
 
-- **Every line answers the question the previous line raised AND opens a new
-  "wait, what?" question.** The viewer is always holding one open loop.
-- **Only the last scene closes the final loop.** It is the emotional reveal, and it
-  answers the very first question. It is NOT a replay loop: the owner's no-loop rule
-  still stands, so never repeat or echo the opening.
-- **The validator enforces it (stories from 2026-12-11).** Every scene except the last
-  needs `"opens"`: the new question that scene leaves in the viewer's head, ending in
-  "?", and each one different. The last scene needs `"closes"`: the answer it finally
-  gives. If you can't write a fresh `opens` for a line, that line is a stopping point:
-  rewrite it or cut it.
+- **ONE chain, never scattered questions (owner, 2026-12-10).** The old Shorts opened
+  new loops that had nothing to do with the earlier ones, and that confused viewers
+  instead of hooking them. Now every line does two things:
+  1. It **answers the exact question the previous line left open**, picking up its
+     key word: ticket → ticket, seat → seat, girl → girl.
+  2. It opens the next question **out of that answer**, never out of nowhere.
+  Each answer digs one level deeper into the same mystery the opening started.
+- **The ending connects back to the start.** The last line answers the opening's
+  question, the one the very first line raised, with the same key object or person.
+  The viewer feels the whole video click shut. It is a callback that lands, never a
+  replay of the opening words and never a brand-new thread.
+- **Test:** read only the `opens` questions in order. They should read like one person
+  asking "and then?", one step deeper each time. If a question could be cut without
+  the next one losing its meaning, the chain is broken: rewrite it.
+- **The validator enforces it (stories from 2026-12-11; `node scripts/make.mjs
+  <story> --check` validates only, with no voice or render):**
+  - Every scene except the last needs `"opens"`: the new question, ending in "?", each
+    one different.
+  - The NEXT line must share a key word with that question, so it really answers it.
+  - The last scene needs `"closes"`, and it must share a key word with scene 1's text.
 - **Example chain** (stories/model-bus-dad.json):
-  - "Dad bought a bus ticket every night, and never left?" → *why pay and go nowhere?*
-  - "He rode the 40 there and straight back." → *why that bus, every night?*
-  - "Mom called it a midlife crisis." → *is it, or is it something else?*
-  - "He never sat down, just stood by the back door." → *why there?*
-  - "Bus 40 was the last bus home from my sister's night school." → *so who was he with?*
-  - "Dad stood behind her, every single night." (closes: he was never letting her ride alone)
+  - "What if Dad bought a bus **ticket** every night, and never left?" → *where did that ticket take him?*
+  - "The **ticket** took him nowhere. Bus 40, one **loop**, back by ten." → *why ride a loop every night?*
+  - "Mom called the nightly **ride** his midlife crisis: 'He's riding away from us.'" → *was he riding away?*
+  - "But Dad never rode **away**. He stood at the back door, watching one seat." → *whose seat?*
+  - "Dad watched the **seat** of a girl in a yellow hoodie." → *who was the girl?*
+  - "The **girl** was my sister, riding home alone from night school." → *did my sister ever find out?*
+  - "My **sister** never knew. Dad just made sure she never rode alone." The closing
+    answer, "his **ticket** bought her a safe ride home", lands back on the opening's ticket.
 
 **Hook bank: "wait, what?" openers** (adapt to today's form, "What if...?" or "In my
 town, ..."; one strange fact, the reason hidden):

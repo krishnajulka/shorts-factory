@@ -98,6 +98,16 @@ const validate = (story) => {
     const last = scenes.at(-1) ?? {};
     need(typeof last.closes === "string" && last.closes.trim().length >= 8, `the last scene needs "closes": the answer it finally gives (8+ characters)`);
     need(last.opens === undefined, `the last scene closes the final loop: no "opens" on it`);
+    // Owner, 2026-12-10: the loops must CONNECT. Each new question grows out of the
+    // line before, so the next line must answer it (shares a key word with it), and the
+    // ending must land back on the opening question (shares a key word with scene 1).
+    const STOP = new Set("about after again also because been before being could does doing every from have just like made make more never only over really same some still that their them then there these they this those very want what when where which while whole will with would your into once even here".split(" "));
+    const keys = (t) => new Set((String(t).toLowerCase().match(/[a-z']{4,}/g) ?? []).filter((w) => !STOP.has(w)).map((w) => w.replace(/'s$/, "").slice(0, 4)));
+    const shares = (a, b) => { const kb = keys(b); return [...keys(a)].some((k) => kb.has(k)); };
+    scenes.slice(0, -1).forEach((s, i) =>
+      need(!opens[i] || shares(opens[i], scenes[i + 1]?.text), `scene "${s.id}" opens "${opens[i]}" but the next line ("${scenes[i + 1]?.text}") doesn't answer it: the next line must pick up that exact question (share its key word), or the loops stop connecting`),
+    );
+    need(!last.closes || shares(`${last.closes} ${last.text}`, scenes[0]?.text), `the ending doesn't land back on the opening: the last line must answer scene 1's question (share its key word, e.g. the same object or person), not open something new`);
   }
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);
@@ -152,6 +162,7 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(`✓ ${spec.id} is valid`);
+if (process.argv.includes("--check")) process.exit(0); // validate only: no voice, no render
 
 // Voice chain so a Short always gets made: ElevenLabs (when a key is set and
 // it has credits) → Kokoro, a free natural-sounding voice → Piper, a free
