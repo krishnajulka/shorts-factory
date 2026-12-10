@@ -57,6 +57,42 @@ spring" (1,779 views). People share what makes them feel something.
    keep a job", and second-person comedy dilemmas. Humour is now the seasoning;
    the heart is the meal.
 
+## OWNER DECISION 2026-12-10: OPEN AND CLOSE LOOPS (every line)
+
+A Short loses viewers at every "natural stopping point", the moment a question gets
+fully answered. So the story never gives one until the last line:
+
+- **Every line answers the question the previous line raised AND opens a new
+  "wait, what?" question.** The viewer is always holding one open loop.
+- **Only the last scene closes the final loop.** It is the emotional reveal, and it
+  answers the very first question. It is NOT a replay loop: the owner's no-loop rule
+  still stands, so never repeat or echo the opening.
+- **The validator enforces it (stories from 2026-12-11).** Every scene except the last
+  needs `"opens"`: the new question that scene leaves in the viewer's head, ending in
+  "?", and each one different. The last scene needs `"closes"`: the answer it finally
+  gives. If you can't write a fresh `opens` for a line, that line is a stopping point:
+  rewrite it or cut it.
+- **Example chain** (stories/model-bus-dad.json):
+  - "Dad bought a bus ticket every night, and never left?" → *why pay and go nowhere?*
+  - "He rode the 40 there and straight back." → *why that bus, every night?*
+  - "Mom called it a midlife crisis." → *is it, or is it something else?*
+  - "He never sat down, just stood by the back door." → *why there?*
+  - "Bus 40 was the last bus home from my sister's night school." → *so who was he with?*
+  - "Dad stood behind her, every single night." (closes: he was never letting her ride alone)
+
+**Hook bank: "wait, what?" openers** (adapt to today's form, "What if...?" or "In my
+town, ..."; one strange fact, the reason hidden):
+- ... bought a ticket every day and never used it
+- ... set an alarm for 3 AM for eleven years
+- ... kept one empty chair at every dinner
+- ... paid a stranger's bill every Friday and never said why
+- ... walked the dog past the same house, four times a day
+- ... learned a new language at seventy and spoke it to no one
+- ... saved every receipt for twenty years
+- ... called the wrong number on purpose, every Sunday
+- ... left the porch light on for a house that was empty
+- ... was late to work every single day, by exactly six minutes
+
 ## Owner rules, 2026-11-29 (override anything below that disagrees)
 
 **Rule zero, permanent (owner): make the swipe-away rate as low as possible.** Every

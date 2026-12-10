@@ -85,6 +85,20 @@ const validate = (story) => {
   const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
   const openingWords = firstSentence.toLowerCase().replace(/^(what if|in my town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
   need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
+  // Owner decision 2026-12-10: open and close curiosity loops. Every scene but the
+  // last answers the previous question and opens a new "wait, what?" one, written in
+  // "opens"; the last scene closes the final loop ("closes"). Enforced from 2026-12-11.
+  if (String(story.id ?? "") >= "2026-12-11" || String(story.id ?? "").startsWith("model-")) {
+    const scenes = story.scenes ?? [];
+    const opens = scenes.slice(0, -1).map((s) => (typeof s.opens === "string" ? s.opens.trim() : ""));
+    scenes.slice(0, -1).forEach((s, i) =>
+      need(opens[i].length >= 8 && opens[i].length <= 120 && opens[i].endsWith("?"), `scene "${s.id}": "opens" must be the new question this line leaves the viewer with (8-120 characters, ends with "?")`),
+    );
+    need(new Set(opens.map((q) => q.toLowerCase())).size === opens.length, `every scene's "opens" question must be different: each line opens a NEW loop`);
+    const last = scenes.at(-1) ?? {};
+    need(typeof last.closes === "string" && last.closes.trim().length >= 8, `the last scene needs "closes": the answer it finally gives (8+ characters)`);
+    need(last.opens === undefined, `the last scene closes the final loop: no "opens" on it`);
+  }
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);
   need(phraseScenes.length <= 2, `catchphrase is on ${phraseScenes.length} scenes; use it at most twice (the first scene and the last)`);

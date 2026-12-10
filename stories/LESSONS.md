@@ -67,3 +67,11 @@ From 2026-12-07, every Short is an emotional twist story (see the top section of
 STORY_GUIDE.md; the model is stories/model-bus-dad.json). The narrator is jessica:
 Kokoro af_heart, now at full quality (fp32), the warmest free voice. Judge the change
 against the comedy Shorts by stayed %, likes per view and shares.
+
+## OWNER DECISION 2026-12-10: OPEN AND CLOSE LOOPS
+
+Every line answers the last question and opens a new "wait, what?" one, so the viewer
+never reaches a natural place to swipe. Only the last line closes the final loop, and it
+is never a replay of the opening. Written into each scene as "opens", and as "closes" on
+the last scene; the validator enforces it for stories from 2026-12-11. Judge it by
+"stayed" % and average % watched on the Shorts from 2026-12-11.
