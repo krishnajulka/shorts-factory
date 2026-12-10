@@ -1,19 +1,18 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-08 (4 PM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-10 (8 AM IST run); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
-1. **Open (2026-12-08-friday-proposal, 4 PM IST, split, In my town): emotional twist #6, partner hero + remembering reveal.** Judge at 24 h on stayed % and likes/view against the other emotional Shorts. Note: ~34 s with the catchphrase is the top of the 25-35 s window.
-1. **Open (2026-12-08-doorstep-cat, 12 PM IST, full screen, In my town): emotional twist #5, pet hero + loneliness/companionship reveal.** Judge at 24 h on stayed % and likes/view vs nineteen-fails (mum, my-town, 492 views in 3.4 h = fastest start of the emotional Shorts, hypothesis, 1 Short) and vs the 3 What-if emotional Shorts. Hypothesis: "In my town" + family-time/loneliness reveals start faster.
-2. **Next Short (odd day 12-09, "What if"): a partner/coworker "remembering" or "protecting" reveal;** avoid porch/plates/lunch/driving-lesson/doorstep-cat props. Mocker line 8 words or fewer, last line 8 words or fewer.
-3. Open (nineteen-fails, 8 AM IST) is still pending its 24 h read.
+1. **Open (2026-12-10-late-books, 8 AM IST, In my town): emotional twist #7, grandpa hero + hidden money sacrifice (late fees fund a kids' story hour).** First emotional Short whose reveal is a *visible object* (the jar) and whose proof is money lost (hundred thirty dollars, one coat all winter). Judge at 24 h on stayed % and likes/view vs the other emotional Shorts (stayed 38-53%).
+2. **Next (odd day 12-11, "What if"):** a coworker/stranger/dad hero with a *protecting* or *saving-for* reveal; avoid library, porch, plates, lunch, driving lesson, doorstep cat and Friday proposal. Mocker line 8 words or fewer, last line 8 words or fewer.
+3. **Owner note (length, hypothesis):** all emotional Shorts still land at ~960-1,150 views; trend winners are 29-180 s (median 72 s) and 1.5-2.8% likes. If the next 3 days stay under 1,200 views, ask the owner for a 45 s emotional test.
 
-**Emotional twist data so far (STATS.md 2026-12-08; stayed % not ready for any of them):** lunch-ghost 879 views / 3 likes (split), three-plates 1,086 / 8 (full), porch-light 903 / 8 (full) at ~20-24 h: the same ~900-1,100 ceiling as comedy, and likes per view (~0.3-0.9%) are NOT above comedy. Too early to call (stayed % pending; 3 Shorts = hypothesis). Re-judge on stayed % at the next run.
+**Emotional twist data so far (STATS.md 2026-12-10, 24 h+):** lunch-ghost 1,000 views / 38% stayed / 7 likes; three-plates 1,147 / 53% / 9; porch-light 992 / 49% / 10; nineteen-fails 1,063 / 51% / 12; friday-proposal 1,120 views / 11 likes (stayed pending); doorstep-cat 961 / 12 likes (stayed pending). Mean stayed of the 4 with data = 48% vs comedy ~50% (45-69%). Likes per view 0.7-1.1%, not above comedy. Verdict (6 Shorts, hypothesis): emotional twist has NOT broken the ~1,000-1,150 ceiling and has not improved stayed %; In my town emotional (51%) vs What if emotional (38-53%, mean 47%) = small edge. FULL SCREEN vs split among emotional: porch-light 49% / nineteen-fails 51% full vs lunch-ghost 38% split: too few to call.
 
-**Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views (the ~1,000 ceiling held). Comedy is retired by owner decision.
+**Closed (24 h+ data, 2026-12-07):** all five comedy tests from 12-05/06 ended at 883-1,061 views. Comedy is retired by owner decision.
 
 ## Scoreboard numbers (STATS.md 2026-12-05, 111 videos, 83 subs, 87.5k views)
 
@@ -30,7 +29,9 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 10. **IG_STATS.md was last refreshed 2026-11-30** (vidIQ credits: 1 left, resets 2026-12-25; analytics cost 5; skipped again 12-07). Last read: endless-call 22.7% skip / 54.2% watched, autocorrect-true 23% skip / 48% watched / 33 likes (best Reel). Instagram best types: second-person dilemmas; worst: versus and quest traits (skip 31-43%).
 
-## Trends (TRENDS.md 2026-12-05)
+## Trends (TRENDS.md 2026-12-10)
+
+10b. This week top (2026-12-10): "The Saddest story of LITTLE BROTHER" 3.5M in 29 s, "A Little Act of Kindness Changed Everything ❤️🐱" 3.5M (54 s, 1.2% likes), "Death came to take her life, and fell in love with Grandma" 6.4M (31 s, 1.5%), "Papa Ne Bete Se Sirf 1 Rupaya Manga… Lekin Kyun?" 2.5M (167 s, 2.8% likes: a *why-did-he-ask* mystery title with a hidden-love answer). Structure to copy: a one-line "why?" mystery title about a small odd request, emotional answer. 29-31 s hits exist, so our length is not the blocker; their titles name feelings (saddest, kindness) outright.
 
 11. Top of the week is long cartoon/POV stories (60-180 s, Hindi/Tamil/Indonesian, "Poor father mouse..." 11.4M). Short English hits: "Dans cette ville on vit dans la bouche d'un crocodile géant" 140 s 2.8% likes ("In this town..." = the My-town structure works elsewhere), "The Baker Who Burned His Best Bread" 75 s 2.8% likes, "Desi Aunties Turned Train Into Kitchen" 36 s 1.7%. Copy structures only: a one-line place/rule title, ordinary-job character, a sting.
 
