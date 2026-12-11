@@ -57,6 +57,20 @@ spring" (1,779 views). People share what makes them feel something.
    keep a job", and second-person comedy dilemmas. Humour is now the seasoning;
    the heart is the meal.
 
+## OWNER DECISION 2026-12-11: SHOW IT HAPPEN, SMOOTHLY (no vibrating)
+
+Whatever a line says happens on screen as a real, smooth action at the moment it is
+said. Viewers complained that characters just vibrated again and again.
+- Someone falls → `"action": "trip"` (forward) or `"slip"` (backward, e.g. off a
+  skateboard), with `at` on "fell". They hit the ground with dust, lie a beat, get up.
+  Fainting or collapsing → `"faint"`.
+- Someone cries → `"cry"` (tears). Agrees → `"nod"`. Looks back or turns away → `"turn"`.
+  Arrives or leaves → `"enter"` / `"exit"`, or walk with `toX`. Celebrates → one `"jump"`.
+- `"shake"` is ONLY a single "no" head-shake, at most one per scene. Never use it as
+  "something is happening". A calm character with the right mood beats a vibrating one.
+- The validator enforces it for stories from 2026-12-12: a line about falling needs
+  trip/slip/faint/fall, a line about crying needs cry, and at most one shake per scene.
+
 ## OWNER DECISION 2026-12-10: OPEN AND CLOSE LOOPS (every line)
 
 A Short loses viewers at every "natural stopping point", the moment a question gets
@@ -411,7 +425,7 @@ Actor:
 | `x` / `toX` | 0-1080 position; walks to `toX` by `at` or scene end |
 | `size`, `lift`, `face`, `hold`, `hat` | size 0.7-1.9; px above ground; `left`/`right`; held / worn emoji |
 | `mood` | `happy` `sad` `angry` `shock` (sweat drop) `smug` |
-| `action` | `idle` `run` `jump` (crouch, stretch, squash) `bow` `shake` `spin` `grow` `enter` `exit` `float` `faint` `fall` (drops off the ground on `at`, e.g. into the river) `swing` (playground swing with ropes) |
+| `action` | `idle` `run` `jump` (one hop: crouch, stretch, squash) `bow` `shake` (one "no" head-shake that settles) `nod` (a gentle yes) `turn` (turns to face the other way) `cry` (sad face, tears roll down) `trip` (stumbles forward, falls flat with a dust puff, lies a beat, gets up) `slip` (feet fly out, lands on the back with dust, gets up) `spin` `grow` `enter` `exit` `float` `faint` (dizzy wobble, then topples onto the back and stays down) `fall` (drops off the ground on `at`, e.g. into the river) `swing` (playground swing with ropes) |
 | `at` | word that triggers the action |
 | `changes` | `[{ "at": word, "mood"?, "hold"?, "hat"? }]`, mood changes make the character jiggle |
 

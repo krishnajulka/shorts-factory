@@ -18,7 +18,12 @@ export type Action =
   | "float"
   | "faint"
   | "fall" // drops off the ground (into water/a hole) on the cue word
-  | "swing"; // swings back and forth on ropes like a playground swing
+  | "swing" // swings back and forth on ropes like a playground swing
+  | "trip" // stumbles forward on the cue word, falls flat on the face with a dust puff, then gets back up
+  | "slip" // feet fly out on the cue word, lands on the back with a dust puff, then gets back up
+  | "nod" // a gentle yes-nod on the cue word
+  | "turn" // turns around to face the other way on the cue word
+  | "cry"; // sad face with tears rolling down from the cue word on
 export type Effect = "rays" | "rain" | "speed" | "vignette" | "confetti" | "shake" | "snow" | "bounce";
 export type Sfx =
   | "vineBoom"

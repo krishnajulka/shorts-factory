@@ -24,7 +24,7 @@ const SPECIES = ["pigeon", "cat", "frog", "bean"];
 const SETTINGS = ["city", "forest", "space", "room", "beach", "bridge", "collapse"];
 const LIGHTS = ["day", "dusk", "night", "danger", "gold"];
 const MOODS = ["happy", "sad", "angry", "shock", "smug"];
-const ACTIONS = ["idle", "run", "jump", "bow", "shake", "spin", "grow", "enter", "exit", "float", "faint", "fall", "swing"];
+const ACTIONS = ["idle", "run", "jump", "bow", "shake", "spin", "grow", "enter", "exit", "float", "faint", "fall", "swing", "trip", "slip", "nod", "turn", "cry"];
 const EFFECTS = ["rays", "rain", "speed", "vignette", "confetti", "shake", "snow", "bounce"];
 // New stories use the clean pastel loops (older neon ones still render for old stories).
 const BOTTOMS = ["parkour", "growball", "sandcut", "jarfill"]; // parkour = default (gameplay look of viral split-screens); stack/dominoes/obby retired 2026-11-24 (overused)
@@ -85,6 +85,20 @@ const validate = (story) => {
   const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
   const openingWords = firstSentence.toLowerCase().replace(/^(what if|in my town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
   need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
+  // Owner decision 2026-12-11: show what the line says as a real, smooth action,
+  // never a vibrating character. A line about falling needs a body that falls; a
+  // line about crying needs tears. "shake" is only for a "no" head-shake.
+  if (String(story.id ?? "") >= "2026-12-12") {
+    for (const s of story.scenes ?? []) {
+      const acts = (s.actors ?? []).map((a) => a.action);
+      const said = String(s.text ?? "").toLowerCase();
+      if (/\b(fell|falls|falling|fall|tripped|trips|slipped|slips|tumbled|crashed)\b/.test(said))
+        need(acts.some((a) => ["trip", "slip", "faint", "fall"].includes(a)), `scene "${s.id}" says someone falls: give that actor "action": "trip" (forward), "slip" (backward) or "faint", with "at" on the falling word`);
+      if (/\b(cried|cries|crying|cry|tears|wept|sobbed)\b/.test(said))
+        need(acts.includes("cry"), `scene "${s.id}" mentions crying: give that actor "action": "cry" with "at" on that word`);
+      need(acts.filter((a) => a === "shake").length <= 1, `scene "${s.id}" has more than one "shake": shake is only a single "no" head-shake; use nod, turn, jump or a mood change instead`);
+    }
+  }
   // Owner decision 2026-12-10: open and close curiosity loops. Every scene but the
   // last answers the previous question and opens a new "wait, what?" one, written in
   // "opens"; the last scene closes the final loop ("closes"). Enforced from 2026-12-11.

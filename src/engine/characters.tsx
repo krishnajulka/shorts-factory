@@ -232,7 +232,30 @@ type Props = {
   plain?: boolean; // skip outline/blink/breathing (cheap, for big crowds)
   talk?: number; // 0..1 mouth openness while this character is speaking
   squash?: number; // -1 (squashed flat) .. 1 (stretched tall), pivoting at the feet
+  tears?: boolean; // tears rolling down from the eyes
 };
+
+// Where the front eye sits, per species, for tears.
+const EYE: Record<string, Anchor> = { bean: { x: 30, y: -160 }, cat: { x: 84, y: -160 }, pigeon: { x: 78, y: -162 }, frog: { x: 48, y: -134 }, emoji: { x: 40, y: -120 } };
+
+const Tears: React.FC<{ at: Anchor; frame: number }> = ({ at, frame }) => (
+  <g>
+    {[0, 1].map((k) => {
+      const p = ((frame + k * 22) % 44) / 44;
+      return (
+        <path
+          key={k}
+          d="M0,-14 C7,-4 11,3 11,8 A11,11 0 1 1 -11,8 C-11,3 -7,-4 0,-14 Z"
+          fill="#7fd3ff"
+          stroke="#15121c"
+          strokeWidth={3}
+          transform={`translate(${at.x + (k ? -48 : 6)} ${at.y + p * 110})`}
+          opacity={1 - p * 0.8}
+        />
+      );
+    })}
+  </g>
+);
 
 const BLINK_EVERY = 104; // frames (~3.5 s)
 const BLINK_FRAMES = 5;
@@ -266,7 +289,7 @@ const Emote: React.FC<{ mood: Mood; at: Anchor; frame: number }> = ({ mood, at, 
   return null;
 };
 
-export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = false, mood = "happy", hold, hat, rot = 0, step, groundY, plain, talk = 0, squash = 0 }) => {
+export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = false, mood = "happy", hold, hat, rot = 0, step, groundY, plain, talk = 0, squash = 0, tears = false }) => {
   const frame = useCurrentFrame();
   // Each character gets its own blink/breath phase so a group never moves in sync.
   const phase = Math.abs(Math.round(x * 7.3)) % BLINK_EVERY;
@@ -302,6 +325,7 @@ export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = 
           </g>
         ) : null}
         {!plain ? <Emote mood={mood} at={drawn.hatAt} frame={frame} /> : null}
+        {tears ? <Tears at={EYE["emoji" in character ? "emoji" : character.species]} frame={frame} /> : null}
         {hat ? (
           <g transform={`translate(${drawn.hatAt.x} ${drawn.hatAt.y + 4})`}>
             {hat === "crown" ? <Crown /> : <g transform="translate(0 -30)"><Item item={hat} size={90} /></g>}

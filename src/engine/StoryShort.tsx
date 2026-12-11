@@ -109,7 +109,8 @@ const StoryStage: React.FC<{ scene: RenderScene; cast: Record<string, Character>
   const lift = (full ? 60 : 150) * open;
   const cy = Math.min(Math.max(STAGE_H / 2 + (fy - lift - STAGE_H / 2) * f, minY + halfH), maxY - halfH);
   const shake =
-    (scene.effects?.includes("shake") || scene.effects?.includes("speed") ? Math.sin(frame * 2.1) * 6 : 0) +
+    // "shake": one camera jolt at the scene start that settles (not a constant vibration).
+    (scene.effects?.includes("shake") ? Math.sin(t * 22) * 12 * Math.exp(-t * 4) : 0) +
     (index === 0 ? Math.sin(frame * 3.3) * 14 * Math.max(0, 1 - frame / OPEN_FRAMES) : 0) +
     // A gentle handheld sway so even a calm shot is never perfectly still.
     Math.sin(t * 1.7 + index) * 3;

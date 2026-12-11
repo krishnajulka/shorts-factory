@@ -30,6 +30,8 @@ type ActorState = {
   hat: string | null;
   step?: number;
   squash: number;
+  dust?: number; // seconds since the body hit the ground (dust puff)
+  tears?: boolean;
 };
 
 // Mouth openness 0..1 at time t: syllable-ish flaps across the word being said.
@@ -65,6 +67,39 @@ const jiggle = (since: number, amount: number) => (since < 0 || since > 0.6 ? 0 
 const SWING_L = 380;
 const SWING_PIVOT_Y = FEET_Y - 520;
 
+// A fall that reads as a real fall: a stumble, gravity (slow then fast), a
+// landing squash with dust, a beat lying there, then getting back up.
+const tumble = (since: number, forward: boolean, s: number) => {
+  const dir = forward ? 1 : -1;
+  const LAND = forward ? 0.55 : 0.4;
+  const UP = 1.6;
+  const STOOD = 2.3;
+  if (since < 0) return null;
+  let rot: number;
+  let lift = 0;
+  if (since < LAND) {
+    // forward: a little stumble then topple; backward: feet fly up in a quick arc
+    rot = forward
+      ? interpolate(since, [0, 0.14, LAND], [0, 14, 90], { ...clamp, easing: Easing.in(Easing.quad) })
+      : interpolate(since, [0, LAND], [0, 90], { ...clamp, easing: Easing.in(Easing.cubic) });
+    lift = forward ? interpolate(since, [0, 0.12, 0.3], [0, 22, 0], clamp) : interpolate(since, [0, 0.16, LAND], [0, 70, 0], clamp);
+  } else if (since < UP) {
+    rot = 90;
+  } else {
+    rot = interpolate(since, [UP, STOOD], [90, 0], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  }
+  // Lying down: lift by half the body's thickness so it rests on the ground.
+  const lying = rot / 90;
+  return {
+    rot: rot * dir,
+    y: -lift - lying * 72 * s,
+    x: forward ? interpolate(since, [0, LAND], [0, 70], { ...clamp, easing: Easing.out(Easing.quad) }) : interpolate(since, [0, LAND], [0, -30], clamp),
+    squash: jiggle(since - LAND, -0.55) + jiggle(since - STOOD, 0.3),
+    dust: since >= LAND ? since - LAND : undefined,
+    down: since < STOOD - 0.2,
+  };
+};
+
 const actorState = (spec: ActorSpec, character: Character, t: number, end: number, words: TimedWord[]): ActorState => {
   const c = cue(words, spec.at);
   const trigger = c ?? 0;
@@ -88,6 +123,7 @@ const actorState = (spec: ActorSpec, character: Character, t: number, end: numbe
   let rot = Math.sin(t * 4 + spec.x) * 2;
   let step: number | undefined = moving ? t * 3.5 : undefined;
   let squash = 0;
+  let dust: number | undefined;
   for (const ch of spec.changes ?? []) {
     const at = cue(words, ch.at);
     if (ch.mood && at !== null) squash += jiggle(t - at, 0.45);
@@ -100,17 +136,46 @@ const actorState = (spec: ActorSpec, character: Character, t: number, end: numbe
       y -= Math.abs(Math.sin(t * 13)) * 26;
       break;
     case "jump":
-      y -= c === null ? Math.abs(Math.sin(t * 5)) * 120 : interpolate(since, [0, 0.22, 0.5], [0, 170, 0], clamp);
+      // One hop on the cue word (or just after the scene starts), never endless bouncing.
+      y -= interpolate(since - (c === null ? 0.25 : 0), [0, 0.22, 0.5], [0, 170, 0], clamp);
       // Crouch before take-off, stretch in the air, squash on landing.
-      if (c !== null) squash += since < 0 && since > -0.12 ? -0.5 : since >= 0 && since < 0.22 ? 0.55 * (1 - since / 0.22) : jiggle(since - 0.5, -0.7);
+      if (c !== null || since > 0) squash += since < 0 && since > -0.12 ? -0.5 : since >= 0 && since < 0.22 ? 0.55 * (1 - since / 0.22) : jiggle(since - 0.5, -0.7);
       break;
     case "bow":
       rot = interpolate(since, [0, 0.3], [0, 35], { ...clamp, easing: pop });
       break;
-    case "shake":
-      x += Math.sin(t * 60) * 7;
-      rot = Math.sin(t * 45) * 5;
+    case "shake": {
+      // A head-shake ("no, no") on the cue word that settles in under a second.
+      const st = since - (c === null ? 0.2 : 0);
+      if (st > 0 && st < 0.9) rot = Math.sin(st * 16) * 7 * Math.exp(-st * 3);
       break;
+    }
+    case "nod": {
+      const st = since - (c === null ? 0.2 : 0);
+      if (st > 0 && st < 1) rot = Math.abs(Math.sin(st * 9)) * 9 * Math.exp(-st * 2.5);
+      break;
+    }
+    case "turn":
+      // Turn around on the cue word with a little squash, like a cartoon turn.
+      if (since >= 0) squash += jiggle(since, 0.4);
+      break;
+    case "cry":
+      if (since >= 0) mood = "sad";
+      break;
+    case "trip":
+    case "slip": {
+      const f = tumble(since, spec.action === "trip", s);
+      if (f) {
+        rot = f.rot;
+        y += f.y;
+        x += f.x * dir;
+        squash += f.squash;
+        dust = f.dust;
+        if (f.down) mood = "shock";
+        step = undefined;
+      }
+      break;
+    }
     case "spin":
       rot = interpolate(since, [0, 0.5], [0, 360], clamp);
       break;
@@ -149,16 +214,23 @@ const actorState = (spec: ActorSpec, character: Character, t: number, end: numbe
       break;
     }
     case "faint":
-      rot = interpolate(since, [0, 0.3], [0, -90], { ...clamp, easing: Easing.in(Easing.quad) });
-      squash += jiggle(since - 0.3, -0.5);
-      if (since > 0) mood = "shock";
+      // A dizzy wobble, then a slow-to-fast topple onto the back that stays down.
+      if (since > 0) {
+        mood = "shock";
+        const fall = interpolate(since, [0.25, 0.75], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
+        rot = Math.sin(since * 14) * 6 * (1 - fall) * Math.min(1, since * 6) - fall * 90;
+        y -= fall * 72 * s;
+        squash += jiggle(since - 0.75, -0.5);
+        if (since >= 0.75) dust = since - 0.75;
+      }
       break;
     default:
       break;
   }
   if (spec.action === "spin" && since < 0) rot = 0;
 
-  return { spec, character, x, y, s, rot, flip: spec.face === "left", mood, hold, hat, step, squash };
+  const turned = spec.action === "turn" && since >= 0;
+  return { spec, character, x, y, s, rot, flip: (spec.face === "left") !== turned, mood, hold, hat, step, squash, dust, tears: spec.action === "cry" && since >= 0 };
 };
 
 const Rays: React.FC<{ color: string; spin: number; opacity: number }> = ({ color, spin, opacity }) => (
@@ -293,6 +365,18 @@ export const SceneView: React.FC<{ scene: RenderScene; cast: Record<string, Char
             <rect x={a.x - 70} y={a.y - 10} width={140} height={16} rx={6} fill="#8b5a2b" stroke="none" />
           </g>
         ))}
+      {actors.map((a, i) =>
+        a.dust !== undefined && a.dust < 0.7 ? (
+          <g key={`dust${i}`} opacity={interpolate(a.dust, [0, 0.7], [0.85, 0], clamp)}>
+            {new Array(7).fill(0).map((_, k) => {
+              const d = a.dust ?? 0;
+              const side = k % 2 ? 1 : -1;
+              const spread = (60 + k * 22) * a.s * Easing.out(Easing.quad)(Math.min(1, d / 0.5));
+              return <circle key={k} cx={a.x + side * spread} cy={FEET_Y - 10 - k * 4 - d * 40} r={(22 + k * 3) * a.s * (0.6 + d)} fill="#d8cbb3" />;
+            })}
+          </g>
+        ) : null,
+      )}
       {actors.map((a, i) => (
         <CharacterView
           key={i}
@@ -307,6 +391,7 @@ export const SceneView: React.FC<{ scene: RenderScene; cast: Record<string, Char
           rot={a.rot}
           step={a.step}
           squash={a.squash}
+          tears={a.tears}
           talk={talk(a.spec.who)}
           groundY={FEET_Y - (a.spec.lift ?? 0)}
         />
