@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-11-cracked-step",
+  "title": "The Cracked Step",
+  "youtube": {
+    "title": "In our town, nobody may fix the cracked step 🧱🥹",
+    "description": "Send this to someone who always makes sure you find your way home. #shorts #story #kindness #home",
+    "tags": ["shorts", "story", "kindness", "home", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman tells how his town refuses to fix one cracked step, until he sees old Mr. Hollis, the mailman before him who lost his sight, tap it every morning because that crack is how he knows he is home.",
+  "comment": "Who always helped you find your way home? 🥹",
+  "hook": "NOBODY MAY FIX THIS STEP 🧱",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["step", "crack", "cracked", "workmen", "ankle", "home", "cane", "mailman"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "hollis": { "species": "bean", "color": "#adb5bd", "name": "Mr. Hollis" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "workmen": { "emoji": "👷" },
+    "step": { "emoji": "🧱" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, nobody may fix the cracked step on Elm Street.",
+      "opens": "Why won't the town fix that step?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 300, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️", "action": "jump", "at": "town" },
+        { "who": "step", "x": 780, "size": 1.3, "action": "enter", "at": "step" }
+      ],
+      "stickers": [{ "word": "cracked", "emoji": "⚡" }]
+    },
+    {
+      "id": "workmen",
+      "text": "Workmen came twice, and the town sent them home. I'm Milo, the mailman.",
+      "opens": "Was the town being foolish?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "workmen", "x": 200, "toX": 80, "size": 1.1, "action": "exit", "at": "home" },
+        { "who": "milo", "x": 560, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "Milo" }
+      ],
+      "stickers": [{ "word": "twice", "emoji": "2️⃣" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Foolish! Someone will break an ankle on that step.\"",
+      "opens": "Did someone break an ankle?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 760, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "Foolish" },
+        { "who": "milo", "x": 330, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "ankle", "emoji": "🦶" }]
+    },
+    {
+      "id": "morning",
+      "text": "Nobody broke an ankle. But every morning at six, old Mr. Hollis stopped at that step.",
+      "opens": "What did Mr. Hollis do at the step?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "hollis",
+      "speaker": "milo",
+      "actors": [
+        { "who": "hollis", "x": 140, "toX": 600, "mood": "happy", "face": "right", "hat": "🧢", "hold": "🦯" },
+        { "who": "step", "x": 800, "size": 1.3 },
+        { "who": "milo", "x": 960, "size": 0.8, "mood": "shock", "face": "left", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "six", "emoji": "⏰" }]
+    },
+    {
+      "id": "tap",
+      "text": "Mr. Hollis tapped the step with his cane, and whispered, \"Home.\"",
+      "opens": "How could a cracked step mean home?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "hollis",
+      "actors": [
+        { "who": "hollis", "x": 520, "mood": "happy", "face": "right", "hat": "🧢", "hold": "🦯", "action": "bow", "at": "tapped" },
+        { "who": "step", "x": 780, "size": 1.3, "action": "grow", "at": "whispered" }
+      ],
+      "stickers": [{ "word": "Home", "emoji": "🏠" }]
+    },
+    {
+      "id": "mailman",
+      "text": "He was the mailman before me. When his eyes failed, that crack told him he was home.",
+      "opens": "Did the town know about the crack?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "hollis",
+      "speaker": "milo",
+      "actors": [
+        { "who": "hollis", "x": 330, "mood": "sad", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "crack" },
+        { "who": "step", "x": 760, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "mailman", "emoji": "📮" }]
+    },
+    {
+      "id": "knew",
+      "text": "The whole town knew. The baker said nothing, and took off his hat.",
+      "opens": "What did the town do for Mr. Hollis?",
+      "setting": "city",
+      "light": "night",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 700, "mood": "sad", "face": "left", "hat": "👨‍🍳", "action": "bow", "at": "hat" },
+        { "who": "milo", "x": 320, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "effects": ["vignette"],
+      "stickers": [{ "word": "knew", "emoji": "🤫" }]
+    },
+    {
+      "id": "end",
+      "text": "We keep that step cracked, so Mr. Hollis always finds home. One crack, never lost.",
+      "closes": "The town keeps the cracked step unfixed so Mr. Hollis can always find his way home.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "hollis",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "hollis", "x": 300, "mood": "happy", "face": "right", "hat": "🧢", "hold": "🦯", "action": "nod", "at": "home" },
+        { "who": "milo", "x": 560, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "step", "x": 820, "size": 1.3 }
+      ],
+      "flash": "home",
+      "burst": { "at": "lost", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
