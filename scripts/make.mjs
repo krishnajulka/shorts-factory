@@ -88,7 +88,7 @@ const validate = (story) => {
   // Owner decision 2026-12-11: show what the line says as a real, smooth action,
   // never a vibrating character. A line about falling needs a body that falls; a
   // line about crying needs tears. "shake" is only for a "no" head-shake.
-  if (String(story.id ?? "") >= "2026-12-12") {
+  if (String(story.id ?? "") >= "2026-12-11" && !["2026-12-11-six-minutes", "2026-12-11-skateboard-mum"].includes(story.id)) {
     for (const s of story.scenes ?? []) {
       const acts = (s.actors ?? []).map((a) => a.action);
       const said = String(s.text ?? "").toLowerCase();

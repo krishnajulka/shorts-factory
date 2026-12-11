@@ -68,7 +68,7 @@ said. Viewers complained that characters just vibrated again and again.
   Arrives or leaves → `"enter"` / `"exit"`, or walk with `toX`. Celebrates → one `"jump"`.
 - `"shake"` is ONLY a single "no" head-shake, at most one per scene. Never use it as
   "something is happening". A calm character with the right mood beats a vibrating one.
-- The validator enforces it for stories from 2026-12-12: a line about falling needs
+- The validator enforces it for stories from 2026-12-11 (after the first two that day): a line about falling needs
   trip/slip/faint/fall, a line about crying needs cry, and at most one shake per scene.
 
 ## OWNER DECISION 2026-12-10: OPEN AND CLOSE LOOPS (every line)
