@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-11-sunday-letters",
+  "title": "The Sunday Letters",
+  "youtube": {
+    "title": "In our town, everyone writes old Mr. Abel a letter every Sunday ✉️🥹",
+    "description": "Send this to someone who still checks their mailbox for you. #shorts #story #kindness #letters",
+    "tags": ["shorts", "story", "kindness", "letters", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman delivers sixty letters every Sunday to one old man nobody understands, until he learns the whole town started writing after Mr. Abel's wife's Sunday letters stopped, so his mailbox would never be empty.",
+  "comment": "Who would you write a Sunday letter to? 🥹",
+  "hook": "A TOWN WRITES ONE MAN ✉️",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["letter", "letters", "sunday", "mailbox", "wife", "king", "write", "town"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "abel": { "species": "bean", "color": "#adb5bd", "name": "Mr. Abel" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "The King" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "mailbox": { "emoji": "📮" },
+    "chair": { "emoji": "🪑" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, everyone writes old Mr. Abel a letter every Sunday.",
+      "opens": "Why does one old man get sixty letters?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 300, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️", "action": "jump", "at": "town" },
+        { "who": "mailbox", "x": 800, "size": 1.3, "action": "enter", "at": "Abel" }
+      ],
+      "stickers": [{ "word": "letter", "emoji": "✉️" }]
+    },
+    {
+      "id": "milo",
+      "text": "I'm Milo, the mailman. Every Sunday I carry sixty letters to his tiny house.",
+      "opens": "Does Mr. Abel ever write back?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 150, "toX": 560, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "abel", "x": 880, "mood": "happy", "face": "left" }
+      ],
+      "stickers": [{ "word": "sixty", "emoji": "6️⃣0️⃣" }]
+    },
+    {
+      "id": "mock",
+      "text": "He never does. The baker scoffed, \"Sixty stamps, and he won't write back?\"",
+      "opens": "What does he do with those letters?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 760, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "back" },
+        { "who": "milo", "x": 330, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "stamps", "emoji": "📮" }]
+    },
+    {
+      "id": "peek",
+      "text": "One Sunday I peeked inside. He read all sixty letters aloud, to his wife's empty chair.",
+      "opens": "What happened to his wife?",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "abel",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 120, "size": 0.8, "mood": "shock", "face": "right", "hat": "🧢", "action": "turn", "at": "peeked" },
+        { "who": "abel", "x": 560, "mood": "sad", "face": "right", "hold": "✉️", "action": "nod", "at": "aloud" },
+        { "who": "chair", "x": 850, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "wife's", "emoji": "💌" }]
+    },
+    {
+      "id": "nora",
+      "text": "His wife Nora wrote him every Sunday for fifty years. Last spring, her letters stopped.",
+      "opens": "What did Mr. Abel do when the letters stopped?",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "abel",
+      "actors": [
+        { "who": "abel", "x": 480, "mood": "happy", "face": "right", "hold": "💌",
+          "changes": [{ "at": "stopped", "mood": "sad", "hold": null }] },
+        { "who": "chair", "x": 850, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "fifty", "emoji": "5️⃣0️⃣" }]
+    },
+    {
+      "id": "wait",
+      "text": "He stood at his mailbox every Sunday, waiting for letters that never came.",
+      "opens": "Who couldn't bear to watch him wait?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "abel",
+      "actors": [
+        { "who": "abel", "x": 380, "mood": "sad", "face": "right" },
+        { "who": "mailbox", "x": 780, "size": 1.4 },
+        { "who": "milo", "x": 980, "toX": 940, "size": 0.8, "mood": "sad", "face": "left", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "mailbox", "emoji": "📮" }]
+    },
+    {
+      "id": "king",
+      "text": "The king couldn't bear to watch him wait. So he asked every house to write.",
+      "opens": "Does Mr. Abel know who writes?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "king",
+      "speaker": "milo",
+      "actors": [
+        { "who": "king", "x": 700, "mood": "happy", "face": "left", "hat": "crown", "hold": "✉️", "action": "bow", "at": "write" },
+        { "who": "milo", "x": 260, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "house" }
+      ],
+      "flash": "king",
+      "stickers": [{ "word": "house", "emoji": "🏠" }]
+    },
+    {
+      "id": "end",
+      "text": "He never asks who writes. He just knows Sunday's mailbox is full.",
+      "closes": "The whole town writes Mr. Abel a letter every Sunday so his mailbox is never empty after his wife's letters stopped.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "abel",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "abel", "x": 420, "mood": "happy", "face": "right", "hold": "✉️", "action": "nod", "at": "full" },
+        { "who": "milo", "x": 760, "mood": "happy", "face": "left", "hat": "🧢", "hold": "✉️" },
+        { "who": "mailbox", "x": 960, "size": 1.2 }
+      ],
+      "burst": { "at": "full", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

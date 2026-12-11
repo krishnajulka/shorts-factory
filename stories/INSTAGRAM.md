@@ -44,3 +44,4 @@ checks this list so a story is never posted twice.
 - 2026-12-10 — 2026-12-10-empty-spot — https://www.instagram.com/reel/DgxB5mZhetR/ (full screen)
 - 2026-12-11 — 2026-12-11-six-minutes — https://www.instagram.com/reel/Dgx8zXShxBQ/ (full screen)
 - 2026-12-11 — 2026-12-11-skateboard-mum — https://www.instagram.com/reel/DgytT9NCmFp/ (full screen)
+- 2026-12-11 — 2026-12-11-sunday-letters — https://www.instagram.com/reel/DgzIkYxz647/ (full screen)
