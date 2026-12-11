@@ -46,3 +46,4 @@ checks this list so a story is never posted twice.
 - 2026-12-11 — 2026-12-11-skateboard-mum — https://www.instagram.com/reel/DgytT9NCmFp/ (full screen)
 - 2026-12-11 — 2026-12-11-sunday-letters — https://www.instagram.com/reel/DgzIkYxz647/ (full screen)
 - 2026-12-11 — 2026-12-11-cracked-step — https://www.instagram.com/reel/DgzlqO7BIF-/ (full screen)
+- 2026-12-11 — 2026-12-11-last-pie — https://www.instagram.com/reel/Dg0AfurBKsy/ (full screen)

@@ -1,0 +1,344 @@
+{
+  "id": "2026-12-11-last-pie",
+  "title": "The Last Pie",
+  "youtube": {
+    "title": "In our town, nobody buys the last pie at the bakery 🥧🥹",
+    "description": "Send this to someone who gives you a reason to walk out the door. #shorts #story #kindness #community",
+    "tags": [
+      "shorts",
+      "story",
+      "kindness",
+      "community",
+      "wholesome",
+      "animation",
+      "storytime",
+      "town"
+    ]
+  },
+  "logline": "Milo the mailman tells how his whole town leaves the last pie at the bakery unsold, until he learns old Mr. Ford, a widower who never leaves his house, buys it every evening, and the town saves it so he always has a reason to walk outside.",
+  "comment": "Who gives you a reason to leave the house? 🥹",
+  "hook": "NOBODY BUYS THE LAST PIE 🥧",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": [
+    "pie",
+    "bakery",
+    "ford",
+    "curtains",
+    "evening",
+    "town",
+    "mailman",
+    "outside"
+  ],
+  "cast": {
+    "milo": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Milo"
+    },
+    "ford": {
+      "species": "bean",
+      "color": "#adb5bd",
+      "name": "Mr. Ford"
+    },
+    "neighbour": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "Neighbour"
+    },
+    "traveller": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "Traveller"
+    },
+    "pie": {
+      "emoji": "🥧"
+    },
+    "house": {
+      "emoji": "🏠"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, nobody buys the last pie at the bakery.",
+      "opens": "Why is that last pie always untouched?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        {
+          "who": "milo",
+          "x": 300,
+          "mood": "shock",
+          "face": "right",
+          "hat": "🧢",
+          "hold": "✉️",
+          "action": "jump",
+          "at": "buys"
+        },
+        {
+          "who": "pie",
+          "x": 780,
+          "size": 1.3,
+          "action": "enter",
+          "at": "pie"
+        }
+      ],
+      "stickers": [
+        {
+          "word": "pie",
+          "emoji": "🥧"
+        }
+      ]
+    },
+    {
+      "id": "whisper",
+      "text": "The last pie sits alone. I'm Milo, the mailman. I reached, and someone whispered, \"Not that one.\"",
+      "opens": "Who was saving that pie?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        {
+          "who": "milo",
+          "x": 260,
+          "mood": "happy",
+          "face": "right",
+          "hat": "🧢",
+          "hold": "✉️",
+          "action": "turn",
+          "at": "reached"
+        },
+        {
+          "who": "neighbour",
+          "x": 760,
+          "mood": "sad",
+          "face": "left",
+          "action": "shake",
+          "at": "Not"
+        },
+        {
+          "who": "pie",
+          "x": 520,
+          "size": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "word": "mailman",
+          "emoji": "✉️"
+        }
+      ]
+    },
+    {
+      "id": "ford",
+      "text": "The town was saving it for Mr. Ford, who buys it at six, half price.",
+      "opens": "Why would the town keep saving it?",
+      "setting": "city",
+      "light": "night",
+      "focus": "ford",
+      "actors": [
+        {
+          "who": "ford",
+          "x": 900,
+          "toX": 560,
+          "mood": "happy",
+          "face": "left",
+          "action": "enter",
+          "at": "buys"
+        },
+        {
+          "who": "pie",
+          "x": 260,
+          "size": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "word": "half",
+          "emoji": "💰"
+        }
+      ]
+    },
+    {
+      "id": "mock",
+      "text": "A traveller laughed, \"Just give him the pie!\" The town sighed, \"Then he'd stop coming.\"",
+      "opens": "Why would Mr. Ford stop coming?",
+      "setting": "city",
+      "light": "night",
+      "focus": "traveller",
+      "actors": [
+        {
+          "who": "traveller",
+          "x": 230,
+          "mood": "smug",
+          "face": "right",
+          "action": "nod",
+          "at": "give"
+        },
+        {
+          "who": "neighbour",
+          "x": 780,
+          "mood": "sad",
+          "face": "left",
+          "action": "shake",
+          "at": "stop"
+        },
+        {
+          "who": "pie",
+          "x": 520,
+          "size": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "word": "laughed",
+          "emoji": "😆"
+        }
+      ]
+    },
+    {
+      "id": "curtains",
+      "text": "I deliver his mail. Mr. Ford's curtains stay shut all day, except at six.",
+      "opens": "What happened behind those curtains?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        {
+          "who": "milo",
+          "x": 240,
+          "mood": "happy",
+          "face": "right",
+          "hat": "🧢",
+          "hold": "✉️",
+          "action": "turn",
+          "at": "deliver"
+        },
+        {
+          "who": "house",
+          "x": 760,
+          "size": 1.4,
+          "action": "grow",
+          "at": "shut"
+        }
+      ],
+      "stickers": [
+        {
+          "word": "curtains",
+          "emoji": "🪟"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": "Behind those curtains, he lost his wife. That pie is all he walks out for.",
+      "opens": "Did Mr. Ford ever guess?",
+      "setting": "city",
+      "light": "night",
+      "focus": "ford",
+      "actors": [
+        {
+          "who": "ford",
+          "x": 420,
+          "mood": "sad",
+          "face": "right",
+          "action": "cry",
+          "at": "lost"
+        },
+        {
+          "who": "pie",
+          "x": 800,
+          "size": 1,
+          "action": "enter",
+          "at": "pie"
+        }
+      ],
+      "effects": [
+        "vignette"
+      ],
+      "stickers": [
+        {
+          "word": "wife",
+          "emoji": "💔"
+        }
+      ]
+    },
+    {
+      "id": "luck",
+      "text": "Mr. Ford thinks it's luck. Every evening, a neighbour checks the pie is still there.",
+      "opens": "So why does a pie matter so much?",
+      "setting": "city",
+      "light": "night",
+      "focus": "neighbour",
+      "actors": [
+        {
+          "who": "neighbour",
+          "x": 300,
+          "toX": 480,
+          "mood": "happy",
+          "face": "right",
+          "action": "nod",
+          "at": "checks"
+        },
+        {
+          "who": "pie",
+          "x": 800,
+          "size": 1
+        }
+      ],
+      "stickers": [
+        {
+          "word": "luck",
+          "emoji": "🍀"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "It isn't dinner. That pie matters: it's his reason to walk outside.",
+      "closes": "Nobody buys the last pie because it is Mr. Ford's reason to walk outside every evening.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "ford",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        {
+          "who": "milo",
+          "x": 260,
+          "mood": "happy",
+          "face": "right",
+          "hat": "🧢",
+          "hold": "✉️",
+          "action": "nod",
+          "at": "reason"
+        },
+        {
+          "who": "ford",
+          "x": 720,
+          "mood": "happy",
+          "face": "left",
+          "action": "nod",
+          "at": "outside"
+        }
+      ],
+      "flash": "outside",
+      "burst": {
+        "at": "reason",
+        "emoji": "❤️"
+      },
+      "effects": [
+        "rays"
+      ]
+    }
+  ]
+}
