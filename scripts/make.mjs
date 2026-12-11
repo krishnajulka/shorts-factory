@@ -69,10 +69,29 @@ const validate = (story) => {
   // rule-world openings, which kept the most YouTube viewers (60-69% stayed vs 46-51%
   // for "What if"). Odd day of the month = "What if ...?", even day = "In my town, ...".
   const isWhatIf = /^what if\b/i.test(firstSentence) && firstSentence.endsWith("?");
-  const isMyTown = /^in my town\b/i.test(firstSentence);
-  need(isWhatIf || isMyTown, `the first sentence must be a "What if ...?" question or start "In my town, ..." (has "${firstSentence}")`);
+  const isMyTown = /^in (my|our) town\b/i.test(firstSentence);
+  need(isWhatIf || isMyTown, `the first sentence must be a "What if ...?" question or start "In our town, ..." (has "${firstSentence}")`);
   const day = Number(String(story.id ?? "").slice(8, 10));
-  if (String(story.id ?? "") >= "2026-12-05" && day) {
+  // Owner decision 2026-12-11: the "In our town" series. Every Short opens on a strange
+  // town rule ("In our town, no one ... because ...") and is told by the channel's one
+  // main character, Milo the mailman, in first person. Applies after the first two
+  // Shorts of 2026-12-11 and replaces the day alternation.
+  const PUBLISHED_BEFORE_SERIES = ["2026-12-11-six-minutes", "2026-12-11-skateboard-mum"];
+  const ourTown = /^20/.test(String(story.id ?? "")) && String(story.id) >= "2026-12-11" && !PUBLISHED_BEFORE_SERIES.includes(story.id);
+  if (ourTown) {
+    need(/^in our town,/i.test(firstSentence), `open with "In our town, ..." and the town's strange rule (has "${firstSentence}")`);
+    const milo = story.cast?.milo;
+    need(milo && milo.species === "bean" && milo.color === "#69db7c" && milo.name === "Milo", `the cast needs the main character exactly as "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" }`);
+    need(story.narrator === "liam", `Milo narrates, so use his voice: "narrator": "liam"`);
+    need(story.scenes?.[0]?.speaker === "milo", `scene 1 needs "speaker": "milo" (Milo narrates every Short)`);
+    for (const s of story.scenes ?? []) {
+      need(s.speaker === undefined || s.speaker === "milo", `scene "${s.id}": the narrator is always Milo ("speaker": "milo")`);
+      const m = (s.actors ?? []).find((a) => a.who === "milo");
+      if (m) need(m.hat === "🧢", `scene "${s.id}": Milo always wears his mail cap ("hat": "🧢")`);
+    }
+    need((story.scenes ?? []).filter((s) => (s.actors ?? []).some((a) => a.who === "milo")).length >= 3, "Milo should be on screen in at least 3 scenes: we watch the town through his eyes");
+  }
+  if (String(story.id ?? "") >= "2026-12-05" && day && !ourTown) {
     need(
       day % 2 === 1 ? isWhatIf : isMyTown,
       day % 2 === 1
@@ -83,7 +102,7 @@ const validate = (story) => {
   // Owner decision 2026-11-29: no loop ending; the last line is the final punchline,
   // never a repeat of the opening.
   const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
-  const openingWords = firstSentence.toLowerCase().replace(/^(what if|in my town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
+  const openingWords = firstSentence.toLowerCase().replace(/^(what if|in (my|our) town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
   need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
   // Owner decision 2026-12-11: show what the line says as a real, smooth action,
   // never a vibrating character. A line about falling needs a body that falls; a

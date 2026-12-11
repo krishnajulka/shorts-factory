@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-11-open-doors",
+  "title": "The King's Open Door Law",
+  "youtube": {
+    "title": "In our town, nobody locks their door at night 🚪🥹",
+    "description": "Send this to someone who always leaves the door open for you. #shorts #story #king #kindness",
+    "tags": ["shorts", "story", "king", "kindness", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman tells how the new king banned locking doors at night and the whole town called him mad, until Milo catches the king at midnight checking every door and leaving blankets, because forty winters ago one unlocked door saved him as a freezing little boy.",
+  "comment": "Who left the door open for you when you needed it? 🥹",
+  "hook": "NO LOCKED DOORS. KING'S LAW 🚪",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["door", "king", "lock", "thieves", "midnight", "blanket", "boy", "open"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "The King" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "boy": { "species": "bean", "color": "#9775fa", "name": "Little Boy" },
+    "door": { "emoji": "🚪" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, nobody locks their door at night. The new king made it law.",
+      "opens": "Why would the new king ban locked doors?",
+      "setting": "city",
+      "light": "night",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 330, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "door", "x": 780, "size": 1.2, "action": "enter", "at": "door" }
+      ],
+      "stickers": [{ "word": "law", "emoji": "📜" }]
+    },
+    {
+      "id": "fine",
+      "text": "Lock your door, and you pay ten gold coins. I'm Milo, the mailman. Even I grumbled.",
+      "opens": "Had the new king lost his mind?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 200, "toX": 520, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️",
+          "changes": [{ "at": "grumbled", "mood": "angry" }] }
+      ],
+      "stickers": [{ "word": "coins", "emoji": "🪙" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"The king has lost his mind. Thieves will love this.\"",
+      "opens": "Did the thieves come?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 760, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "mind" },
+        { "who": "milo", "x": 330, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "thieves" }
+      ],
+      "stickers": [{ "word": "thieves", "emoji": "🦹" }]
+    },
+    {
+      "id": "midnight",
+      "text": "No thieves came. But at midnight, I saw the king himself, checking every door.",
+      "opens": "Why was the king checking every door at midnight?",
+      "setting": "city",
+      "light": "night",
+      "focus": "king",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 160, "size": 0.9, "mood": "shock", "face": "right", "hat": "🧢", "action": "turn", "at": "saw" },
+        { "who": "king", "x": 980, "toX": 640, "mood": "happy", "face": "left", "hat": "crown", "at": "door" }
+      ],
+      "stickers": [{ "word": "midnight", "emoji": "🌙" }],
+      "effects": ["vignette"]
+    },
+    {
+      "id": "blanket",
+      "text": "At every door, he whispered, \"Still open,\" and left a folded blanket on the step.",
+      "opens": "Why would a king leave blankets at the doors?",
+      "setting": "city",
+      "light": "night",
+      "focus": "king",
+      "actors": [
+        { "who": "king", "x": 460, "mood": "happy", "face": "right", "hat": "crown", "hold": "🧣", "action": "bow", "at": "left",
+          "changes": [{ "at": "step", "hold": null }] },
+        { "who": "door", "x": 800, "size": 1.2 }
+      ],
+      "stickers": [{ "word": "blanket", "emoji": "🧣" }]
+    },
+    {
+      "id": "winter",
+      "text": "Forty winters ago, a little boy was freezing outside, until one door opened.",
+      "opens": "Who was that little boy?",
+      "setting": "city",
+      "light": "night",
+      "focus": "boy",
+      "actors": [
+        { "who": "boy", "x": 380, "size": 0.6, "mood": "sad", "face": "right", "action": "cry", "at": "freezing",
+          "changes": [{ "at": "opened", "mood": "happy" }] },
+        { "who": "door", "x": 760, "size": 1.2, "action": "grow", "at": "opened" }
+      ],
+      "effects": ["snow"],
+      "stickers": [{ "word": "forty", "emoji": "❄️" }]
+    },
+    {
+      "id": "end",
+      "text": "That little boy became our king. Now no child here is ever locked out.",
+      "closes": "The king banned locked doors because one unlocked door saved him when he was a freezing little boy.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "king",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "milo", "x": 260, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "cry", "at": "locked" },
+        { "who": "king", "x": 720, "mood": "happy", "face": "left", "hat": "crown", "action": "nod", "at": "king" }
+      ],
+      "flash": "king",
+      "burst": { "at": "child", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}

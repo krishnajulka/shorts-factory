@@ -15,6 +15,39 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-11: THE "IN OUR TOWN" SERIES, TOLD BY MILO (overrides everything below)
+
+**Model story: `stories/2026-12-11-open-doors.json`. Read it before writing.**
+
+The owner wants one main character the audience follows in every Short, and premises that
+feel real and logical, not "Mum falls off a skateboard every day".
+
+1. **Milo is the main character of every Short.** Milo is the town's mailman: he delivers to
+   every house, so he is the one who notices strange things and finds out why. The story is
+   told in first person ("I"), from his eyes. Cast key and look never change:
+   `"milo": { "species": "bean", "color": "#69db7c", "name": "Milo" }`, always
+   `"hat": "🧢"`, usually `"hold": "✉️"`. Set `"speaker": "milo"` on every scene where Milo
+   narrates (always scene 1). He is on screen in at least 3 scenes. Introduce him in scene 2
+   in a few words ("I'm Milo, the mailman."). He is curious, kind and a little nosy, never the
+   hero of the twist: he discovers it.
+2. **Every Short opens "In our town, ..." with one strange town rule or habit**, stated as a
+   fact, the reason hidden: "In our town, nobody locks their door at night." / "In our town,
+   no one speaks after nine." / "In our town, nobody says yap anymore, because of the new
+   king." The rule can come from the king (the town has a king, a recurring character), a
+   neighbour, a shop, or the whole town.
+3. **It must feel real and logical.** The strange rule is something a real town could do, and
+   the hidden reason is a believable one that fully explains it: kindness, memory, protecting
+   someone, a promise, a lesson from the past. Test: once the reason is revealed, would a
+   viewer say "oh, that makes sense" and not "that's silly"? No slapstick premises (nobody
+   falls every day, nothing magic), no coincidences doing the work.
+4. **Recurring town cast** (reuse them, so viewers get to know the town): the king
+   (`"species": "bean", "color": "#9775fa"`, `"hat": "crown"`), the baker (orange, the usual
+   mocker, `"hat": "👨‍🍳"`). New townsfolk are welcome; give each a name.
+5. Everything else still applies: the emotional twist in the last 1-2 scenes, the connected
+   open/close loops, real smooth actions, 80-115 words, music mystery. Milo's voice is `"narrator": "liam"` (a young man; never jessica now).
+6. The validator enforces 1-2 for stories from 2026-12-11 (after that day's first two).
+   This replaces the "What if"/"In my town" day alternation.
+
 ## OWNER DECISION 2026-12-06: EMOTIONAL TWIST STORIES (overrides everything below)
 
 **Why:** 40 comedy Shorts in a row (Nov 20 to Dec 6) all stopped at 900-1,200
