@@ -1,10 +1,12 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-11 (1 AM IST run; no IG stats, no vidIQ credits); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-11 (8 AM IST run; no IG stats, vidIQ 1 credit); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
+
+000. **2026-12-11 skateboard-mum (What if, YouTube layout per script, mum + helping a scared son get back on) = SECOND connected-loop Short, 8 scenes.** Tests a physical-comedy hero (mum falling, visible every beat) with a parent-child courage reveal vs the object/kindness reveals. Judge at 24 h with six-minutes (first loop Short; 0 views at 02:34 UTC, still unpublished-fresh). Win = stayed 58%+ or views above 1,250. Data 12-11 02:34 UTC: emotional Shorts stayed 47-53% (nineteen-fails 52, doorstep-cat 47, friday-proposal 48, three-plates 53); views 858-1,230; likes 1.0-1.7%. Every emotional Short still sits at the ~1,000 ceiling; the 24 h read on the two loop Shorts is the decision point. If both stay under 1,250, ask the owner for a 45 s test (trend median 56 s).
 
 00. **2026-12-11 six-minutes (What if, YouTube layout per script, kind coworker + protecting a stranger's child) = FIRST connected-loop Short (opens/closes chain, validator-enforced).** Judge at 24 h on stayed % vs the emotional Shorts 12-07..12-10 (stayed 38-53%, views 955-1,202). Win = stayed 58%+ or views above 1,250. Stats at 12-11 01:00 IST: friday-proposal 1,202 views / 11 likes (best emotional so far), table-for-five 1,045 / 15 likes (1.4%), empty-spot 955 / 17 likes after 14 h (1.8%, best like rate on the channel; hypothesis: object/protecting reveals drive likes), late-books 855 / 10.
 

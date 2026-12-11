@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-11-skateboard-mum",
+  "title": "Mum Falls Every Morning",
+  "youtube": {
+    "title": "What if Mum fell off a skateboard every single morning? 🛹🥹",
+    "description": "Send this to someone who would fall forty-two times for you. #shorts #story #mum #family",
+    "tags": ["shorts", "story", "mum", "family", "wholesome", "animation", "storytime", "parenting"]
+  },
+  "logline": "Mum falls off a skateboard every morning and the neighbour calls it a midlife crisis, until we see she only falls when her nine-year-old son, who quit skating after a scary fall, is watching from his window.",
+  "comment": "Who in your life would fall forty-two times for you? 🥹",
+  "hook": "MUM FALLS EVERY MORNING 🛹",
+  "narrator": "jessica",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["mum", "skateboard", "falling", "window", "leo", "dust", "fall", "back"],
+  "cast": {
+    "mum": { "species": "bean", "color": "#f783ac", "name": "Mum" },
+    "park": { "species": "bean", "color": "#868e96", "name": "Mr. Park" },
+    "leo": { "species": "bean", "color": "#ffd43b", "name": "Leo" },
+    "board": { "emoji": "🛹" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if Mum fell off a skateboard every single morning?",
+      "opens": "Why did Mum keep falling off that skateboard?",
+      "setting": "city",
+      "light": "day",
+      "focus": "mum",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "mum", "x": 300, "toX": 700, "mood": "shock", "face": "right", "hat": "⛑️", "action": "faint", "at": "fell" },
+        { "who": "board", "x": 900, "size": 1.3, "action": "enter", "at": "skateboard" }
+      ],
+      "stickers": [{ "word": "skateboard", "emoji": "🛹" }]
+    },
+    {
+      "id": "mock",
+      "text": "Mum kept falling, forty-one mornings straight. Mr. Park shouted, \"Midlife crisis!\"",
+      "opens": "Was Mum's falling really a midlife crisis?",
+      "setting": "city",
+      "light": "day",
+      "focus": "park",
+      "actors": [
+        { "who": "park", "x": 780, "mood": "smug", "face": "left", "action": "shake", "at": "crisis" },
+        { "who": "mum", "x": 320, "mood": "happy", "face": "right", "hat": "⛑️", "action": "faint", "at": "falling" }
+      ],
+      "stickers": [{ "word": "crisis", "emoji": "🤡" }]
+    },
+    {
+      "id": "window",
+      "text": "It was no crisis. Mum only ever fell when one upstairs window was open.",
+      "opens": "Who was watching from that window?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "mum",
+      "actors": [
+        { "who": "mum", "x": 540, "mood": "happy", "face": "right", "hat": "⛑️", "action": "jump", "at": "window" }
+      ],
+      "stickers": [{ "word": "window", "emoji": "🪟" }],
+      "effects": ["vignette"]
+    },
+    {
+      "id": "leo",
+      "text": "Behind the window sat Leo, nine, his own skateboard gathering dust.",
+      "opens": "Why was Leo's skateboard gathering dust?",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "leo",
+      "actors": [
+        { "who": "leo", "x": 420, "size": 0.85, "mood": "sad", "face": "right", "action": "enter", "at": "Leo" },
+        { "who": "board", "x": 820, "size": 1.2, "mood": "sad" }
+      ],
+      "flash": "Leo",
+      "stickers": [{ "word": "dust", "emoji": "🌫️" }]
+    },
+    {
+      "id": "fall",
+      "text": "His skateboard gathered dust since the fall that scared him off.",
+      "opens": "What was Mum trying to show Leo?",
+      "setting": "room",
+      "light": "dusk",
+      "focus": "leo",
+      "actors": [
+        { "who": "leo", "x": 540, "size": 0.85, "mood": "shock", "face": "right", "action": "shake", "at": "scared" }
+      ],
+      "stickers": [{ "word": "scared", "emoji": "😨" }]
+    },
+    {
+      "id": "see",
+      "text": "She wanted to show Leo that falling is fine. So she fell, laughed, and got back up.",
+      "opens": "Would Leo get back up too?",
+      "setting": "city",
+      "light": "day",
+      "focus": "mum",
+      "actors": [
+        { "who": "mum", "x": 300, "toX": 700, "mood": "happy", "face": "right", "hat": "⛑️", "action": "faint", "at": "fell" },
+        { "who": "leo", "x": 880, "size": 0.85, "mood": "sad", "face": "left" }
+      ],
+      "stickers": [{ "word": "laughed", "emoji": "😂" }]
+    },
+    {
+      "id": "up",
+      "text": "On morning forty-two, Leo got back up. Skateboard in hand, he wobbled down the driveway.",
+      "opens": "Who caught Leo at the bottom?",
+      "setting": "city",
+      "light": "day",
+      "focus": "leo",
+      "actors": [
+        { "who": "leo", "x": 220, "toX": 760, "size": 0.85, "mood": "shock", "face": "right", "hold": "🛹", "action": "run", "at": "wobbled" }
+      ],
+      "effects": ["speed"],
+      "stickers": [{ "word": "forty-two", "emoji": "4️⃣" }]
+    },
+    {
+      "id": "end",
+      "text": "Mum caught him. Forty-two falls, so Leo would get back on.",
+      "closes": "Mum fell forty-two times so Leo would get back on his skateboard.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "mum",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "mum", "x": 380, "mood": "happy", "face": "right", "hat": "⛑️" },
+        { "who": "leo", "x": 700, "size": 0.85, "mood": "happy", "face": "left", "hold": "🛹", "action": "enter", "at": "caught" }
+      ],
+      "burst": { "at": "falls", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
