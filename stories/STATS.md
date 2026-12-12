@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-12 06:35 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 94 · total channel views: 105482 · videos: 131.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-12 10:34 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 94 · total channel views: 105482 · videos: 132.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -16,14 +16,14 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1272 | 44% | 20 | 0 | 61% | 19s | 3 | 2026-10-27-spider-prank | jessica | breakout | 2026-10-27 02:48 | [He pranked his sister 30 days. She waited. 🕷️😂](https://youtube.com/shorts/0XgtY0D88cs) |
 | 1263 | 48% | 11 | 0 | 49% | 16s | 4 | 2026-10-26-parrot-whistle | callum | plinko | 2026-10-26 02:50 | [Every dog in town howls at HIS house at 2 AM 🐕🌙](https://youtube.com/shorts/73KGEtWYnDM) |
 | 1261 | 41% | 16 | 0 | 63% | 18s | 1 | 2026-10-26-vacuum-race | liam | race | 2026-10-26 06:49 | [His robot vacuum sneaks out every night 🤖🏁](https://youtube.com/shorts/i6Eq3vQ2cM4) |
-| 1252 | 49% | 11 | 1 | 67% | 23s | 1 | 2026-12-08-friday-proposal | jessica | parkour | 2026-12-08 11:22 | [In my town, Joe proposes to his wife every Friday 💍🥹](https://youtube.com/shorts/bjJB1W5Zk6w) |
+| 1253 | 49% | 11 | 1 | 67% | 23s | 1 | 2026-12-08-friday-proposal | jessica | parkour | 2026-12-08 11:22 | [In my town, Joe proposes to his wife every Friday 💍🥹](https://youtube.com/shorts/bjJB1W5Zk6w) |
 | 1194 | 57% | 9 | 1 | 53% | 18s | 1 | 2026-12-03-never-sleeps | liam | parkour | 2026-12-03 07:03 | [What if you never needed sleep? 😴😂](https://youtube.com/shorts/tGdPKO-t3tQ) |
 | 1190 | 54% | 10 | 1 | 67% | 23s | 2 | 2026-12-03-as-pictured | brian | parkour | 2026-12-03 11:15 | [What if everything you ordered online arrived exactly like the photo? 📦😂](https://youtube.com/shorts/fTLHx_WpNPw) |
 | 1183 | 45% | 13 | 2 | 61% | 17s | 4 | 2026-11-03-tiny-door | callum | stack | 2026-11-03 02:51 | [A tiny door grew in her wall. Day 5: it opened 🚪🐭](https://youtube.com/shorts/xtPj8yMYS5c) |
 | 1165 | 49% | 9 | 0 | 66% | 24s | 0 | 2026-10-30-five-minutes | jessica | dominoes | 2026-10-30 10:53 | [Dad said five more minutes. Kiki counted. ⏰😤](https://youtube.com/shorts/7DQdrsduFw8) |
 | 1163 | 53% | 9 | 2 | 56% | 17s | 2 | 2026-12-07-three-plates | jessica | parkour | 2026-12-07 07:01 | [What if Grandpa Lou cooked three dinners but ate one? 🍲🥹](https://youtube.com/shorts/ZxgnGqJA5b4) |
 | 1163 | 52% | 3 | 1 | 63% | 19s | 1 | 2026-11-30-endless-call | liam | parkour | 2026-11-30 03:27 | [What if your boss's five-minute call never ended? 💻😭](https://youtube.com/shorts/fVfFvc4JFvU) |
-| 1138 | — | 9 | 1 | — | — | — | 2026-12-11-cracked-step | liam | FULL SCREEN | 2026-12-11 11:09 | [In our town, nobody may fix the cracked step 🧱🥹](https://youtube.com/shorts/HOgNgI9ByTc) |
+| 1144 | — | 9 | 1 | — | — | — | 2026-12-11-cracked-step | liam | FULL SCREEN | 2026-12-11 11:09 | [In our town, nobody may fix the cracked step 🧱🥹](https://youtube.com/shorts/HOgNgI9ByTc) |
 | 1129 | 52% | 8 | 0 | 40% | 19s | 1 | 2026-10-30-scarecrow-nest | jessica | stack | 2026-10-30 06:59 | [The scarecrow had ONE job: scare crows 🐦🌾](https://youtube.com/shorts/N3qaQVc2pw8) |
 | 1126 | 58% | 14 | 3 | 57% | 30s | 0 | 2026-11-29-autocorrect-true | liam | parkour | 2026-11-29 03:15 | [Your phone makes everything you type come true, but autocorrect ruins it 📱😱](https://youtube.com/shorts/6zsDA9KV6r4) |
 | 1119 | 54% | 10 | 1 | 59% | 32s | 2 | 2026-11-26-too-honest | liam | parkour | 2026-11-26 02:58 | [He was too honest to keep a job 🤥😂](https://youtube.com/shorts/9OWUjawqHLM) |
@@ -35,7 +35,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1067 | 55% | 11 | 1 | 47% | 16s | 1 | 2026-12-05-forgotten | jessica | FULL SCREEN | 2026-12-05 07:00 | [What if everyone forgot you the second you left? 🫥😂](https://youtube.com/shorts/D145qEWQDk4) |
 | 1066 | 55% | 12 | 1 | 52% | 17s | 1 | 2026-12-06-last-word | liam | FULL SCREEN | 2026-12-06 03:10 | [In my town, whoever gets the last word wins 🗣️😂](https://youtube.com/shorts/dkOgEWHOKsM) |
 | 1065 | 57% | 15 | 1 | 276% | 93s | 0 | 2026-12-10-table-for-five | jessica | parkour | 2026-12-10 07:02 | [In my town, Mrs. Reyes sets the table for five every Sunday 🍽️🥹](https://youtube.com/shorts/toIjQsDyH0E) |
-| 1060 | 54% | 13 | 1 | 61% | 21s | 1 | 2026-12-10-late-books | jessica | FULL SCREEN | 2026-12-10 02:59 | [In my town, Mr. Tan returns library books one day late 📚🥹](https://youtube.com/shorts/jxJn8zNaD_g) |
+| 1064 | 54% | 13 | 1 | 61% | 21s | 1 | 2026-12-10-late-books | jessica | FULL SCREEN | 2026-12-10 02:59 | [In my town, Mr. Tan returns library books one day late 📚🥹](https://youtube.com/shorts/jxJn8zNaD_g) |
 | 1059 | 52% | 17 | 1 | 63% | 22s | 0 | 2026-12-03-balance-voice | jessica | parkour | 2026-12-03 03:14 | [What if a voice announced your bank balance at every checkout? 💳😭](https://youtube.com/shorts/-zhKOztxXYw) |
 | 1055 | 59% | 9 | 2 | 51% | 28s | 0 | 2026-11-26-pilot-faints | jessica | parkour | 2026-11-26 07:05 | [The pilot fainted, and you're the only gamer onboard ✈️😱](https://youtube.com/shorts/ex7BpYvenaQ) |
 | 1052 | 54% | 17 | 4 | 76% | 36s | 3 | 2026-11-25-genie-double | liam | parkour | 2026-11-25 10:57 | [You found a genie, but your worst enemy gets double 🧞😤](https://youtube.com/shorts/1_lZh2WVDoU) |
@@ -49,7 +49,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1037 | 44% | 10 | 1 | 42% | 15s | 1 | 2026-11-05-nine-lives | george | stack | 2026-11-05 02:53 | [A cat had 9 lives. A red dot wanted all of them 🐱🔴](https://youtube.com/shorts/PkzwUHKpmjY) |
 | 1036 | 34% | 11 | 1 | 66% | 18s | 0 | 2026-11-02-toll-booth | jessica | obby | 2026-11-02 06:52 | [Ben charged his sister a toll to walk 🪙😈 (Part 3)](https://youtube.com/shorts/jUo7wREt27g) |
 | 1034 | 50% | 12 | 2 | 56% | 19s | 1 | 2026-11-02-moon-mouse | george | stack | 2026-11-02 02:55 | [Every night, the moon gets smaller. Here's why 🌙🐭](https://youtube.com/shorts/iqEKdZh334o) |
-| 1029 | 46% | 12 | 2 | 56% | 17s | 0 | 2026-12-08-doorstep-cat | jessica | FULL SCREEN | 2026-12-08 07:05 | [In my town, Pepper the cat sleeps on the neighbour's doorstep 🐱🥹](https://youtube.com/shorts/tDjAYSE7aBI) |
+| 1030 | 46% | 12 | 2 | 56% | 17s | 0 | 2026-12-08-doorstep-cat | jessica | FULL SCREEN | 2026-12-08 07:05 | [In my town, Pepper the cat sleeps on the neighbour's doorstep 🐱🥹](https://youtube.com/shorts/tDjAYSE7aBI) |
 | 1028 | 45% | 12 | 1 | 63% | 21s | 3 | 2026-11-04-puppy-chores | george | stack | 2026-11-04 02:51 | [He did 5 days of chores to earn a puppy 🐶🧹](https://youtube.com/shorts/92dmzQBv6Ok) |
 | 1028 | 46% | 5 | 1 | 69% | 22s | 0 | 2026-11-03-rabbit-tower | liam | dominoes | 2026-11-03 00:52 | [A snail raced a rabbit up 100 floors 🐌🐇 (Part 3)](https://youtube.com/shorts/xzKwdmUnI0o) |
 | 1025 | 40% | 13 | 0 | 83% | 28s | 1 | 2026-10-26-photo-stranger | brian | spiral | 2026-10-26 10:49 | [Every photo she takes has a stranger. Closer each time 📸😨](https://youtube.com/shorts/IXPt38YADJI) |
@@ -58,7 +58,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1019 | 43% | 12 | 1 | 66% | 22s | 1 | 2026-12-02-no-secrets | jessica | parkour | 2026-12-02 11:04 | [What if you could not keep one secret? 🤐😂](https://youtube.com/shorts/xuhwjtcYyoI) |
 | 1019 | 52% | 13 | 1 | 63% | 32s | 3 | 2026-11-26-too-loud | brian | parkour | 2026-11-26 11:14 | [He was too loud to keep a job 📢😂](https://youtube.com/shorts/gEaa3uahsWU) |
 | 1016 | 56% | 9 | 1 | 71% | 24s | 1 | 2026-12-04-reply-all | liam | FULL SCREEN | 2026-12-04 02:59 | [What if you replied all to every email? 📧😂](https://youtube.com/shorts/GrKS9psMobs) |
-| 1012 | — | 17 | 2 | — | — | — | 2026-12-10-empty-spot | jessica | parkour | 2026-12-10 11:18 | [In my town, Mr. Silva rents a parking spot with no car 🅿️🥹](https://youtube.com/shorts/YP4tK8O9R4w) |
+| 1013 | — | 17 | 2 | — | — | — | 2026-12-10-empty-spot | jessica | parkour | 2026-12-10 11:18 | [In my town, Mr. Silva rents a parking spot with no car 🅿️🥹](https://youtube.com/shorts/YP4tK8O9R4w) |
 | 1011 | 69% | 13 | 3 | 48% | 28s | 1 | 2026-11-25-thanks-table | jessica | parkour | 2026-11-25 02:54 | [In my town, Thanksgiving dinner never ends early 🦃😬](https://youtube.com/shorts/QnLheRdCxaE) |
 | 1008 | 46% | 9 | 1 | 74% | 21s | 0 | 2026-11-18-goldfish-memory | liam | dominoes | 2026-11-18 06:43 | [Why goldfish seem to forget everything 🐠🍕](https://youtube.com/shorts/tYUVeiBAUQ4) |
 | 1006 | 42% | 12 | 1 | 60% | 18s | 3 | 2026-11-07-dog-shoes | liam | stack | 2026-11-07 10:51 | [Why your dog hides your shoes 🐶👟](https://youtube.com/shorts/U9TIGfpqz7s) |
@@ -78,6 +78,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 977 | 57% | 6 | 0 | 33% | 20s | 0 | 2026-10-25-lighthouse-looked-away | george | wheel | 2026-10-24 18:46 | [The lighthouse that turned AWAY from the sea 🗼🌊](https://youtube.com/shorts/sRxTZhzLgsc) |
 | 970 | 41% | 10 | 1 | 61% | 18s | 1 | 2026-11-12-floor-lava | jessica | stack | 2026-11-12 10:50 | [Ben yelled 'the floor is LAVA' at Mia 🌋😈 (Part 15)](https://youtube.com/shorts/sl2b1lT6Guo) |
 | 970 | 41% | 5 | 1 | 65% | 20s | 1 | 2026-11-05-simon-says | jessica | obby | 2026-11-05 06:53 | [Ben played Simon Says with his sister 🗣️😈 (Part 6)](https://youtube.com/shorts/WDcg9ZzixkQ) |
+| 964 | — | 5 | 1 | — | — | — | 2026-12-12-waving-hands | liam | parkour | 2026-12-12 02:49 | [In our town, nobody claps at the school concert 👋🥹](https://youtube.com/shorts/Y2NX-S0L1WU) |
 | 960 | 47% | 11 | 1 | 45% | 14s | 2 | 2026-11-08-toys-closer | callum | dominoes | 2026-11-08 06:52 | [Every night, Jo's toys crept closer to his bed 🧸😨](https://youtube.com/shorts/J8pZft59oas) |
 | 956 | 35% | 3 | 1 | 81% | 21s | 1 | 2026-11-04-beach-hole | jessica | soap | 2026-11-04 06:53 | [Ben dug a trap for his sister at the beach 🕳️😈 (Part 5)](https://youtube.com/shorts/V2z6QgjoYTc) |
 | 953 | 34% | 11 | 2 | 66% | 17s | 2 | 2026-11-08-diwali-lamps | jessica | obby | 2026-11-08 02:51 | [Ben blew out Mia's Diwali lamps 🪔😈 (Part 8)](https://youtube.com/shorts/mASfWXVvgsQ) |
@@ -87,7 +88,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 945 | 68% | 16 | 1 | 43% | 27s | 1 | 2026-11-24-lie-lighter | jessica | parkour | 2026-11-24 07:17 | [In my town, every lie makes you lighter 🎈🤥](https://youtube.com/shorts/LqKRsh8yW2Y) |
 | 941 | 39% | 6 | 1 | 74% | 24s | 1 | 2026-11-13-invisible-ben | jessica | dominoes | 2026-11-13 06:51 | [Ben said he was INVISIBLE. Mia believed him 👻😈 (Part 16)](https://youtube.com/shorts/0gxyVwhNVY8) |
 | 938 | 58% | 17 | 2 | 66% | 34s | 2 | 2026-11-25-too-fast | liam | parkour | 2026-11-25 06:59 | [He was too fast to keep a job ⚡😂](https://youtube.com/shorts/o0o5Z63sSvE) |
-| 936 | 51% | 10 | 0 | 45% | 24s | 3 | duck-doorstep | brian | spiral | 2026-10-24 17:20 | [Someone left a duck on her doorstep for 400 days 🦆](https://youtube.com/shorts/ssowpmlm8cA) |
+| 936 | 51% | 10 | 0 | 45% | 24s | 3 | duck-doorstep | brian | FULL SCREEN | 2026-10-24 17:20 | [Someone left a duck on her doorstep for 400 days 🦆](https://youtube.com/shorts/ssowpmlm8cA) |
 | 933 | 33% | 15 | 1 | 64% | 19s | 1 | 2026-11-07-wet-paint | jessica | dominoes | 2026-11-07 06:52 | [Ben put a fake WET PAINT sign on the sofa 🎨😈 (Part 7)](https://youtube.com/shorts/9077upeWUno) |
 | 923 | 47% | 14 | 0 | 49% | 18s | 2 | 2026-10-28-elevator-buttons | callum | spiral | 2026-10-28 10:51 | [His elevator grows ONE new button every night 🛗😨](https://youtube.com/shorts/oblZwk-IGWU) |
 | 921 | 33% | 4 | 1 | 52% | 16s | 0 | 2026-11-09-radio-ghost | jessica | dominoes | 2026-11-09 06:51 | [Ben whispered 'ghost' messages to scare Mia 👻📻 (Part 10)](https://youtube.com/shorts/HX9I560YYto) |
@@ -97,15 +98,15 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 901 | 50% | 7 | 1 | 50% | 16s | 1 | 2026-11-11-stair-creaks | callum | stack | 2026-11-11 10:49 | [Every night, something creaks closer to her room 🪜😨](https://youtube.com/shorts/KaWxREDLCk8) |
 | 900 | 31% | 6 | 1 | 47% | 15s | 2 | 2026-11-20-red-balloon | brian | dominoes | 2026-11-20 02:51 | [Every day, a red balloon floated closer to her 🎈😨](https://youtube.com/shorts/yW6QTGw185k) |
 | 895 | 33% | 10 | 1 | 64% | 18s | 1 | 2026-11-11-freeze-cookies | jessica | dominoes | 2026-11-11 06:50 | [Ben froze Mia and ate Grandma's cookies 🍪😈 (Part 13)](https://youtube.com/shorts/CeyoPrNWGD8) |
-| 889 | — | 11 | 1 | — | — | — | 2026-12-11-skateboard-mum | jessica | FULL SCREEN | 2026-12-11 02:47 | [What if Mum fell off a skateboard every single morning? 🛹🥹](https://youtube.com/shorts/lV0ETQ0c-pk) |
+| 890 | — | 14 | 1 | — | — | — | 2026-12-11-skateboard-mum | jessica | FULL SCREEN | 2026-12-11 02:47 | [What if Mum fell off a skateboard every single morning? 🛹🥹](https://youtube.com/shorts/lV0ETQ0c-pk) |
 | 889 | 42% | 9 | 1 | 55% | 14s | 1 | 2026-11-12-owl-squeak | liam | dominoes | 2026-11-12 06:52 | [Why owls turn their heads all the way around 🦉🐭](https://youtube.com/shorts/NpzcDNCJVCM) |
 | 887 | 44% | 7 | 1 | 45% | 15s | 1 | 2026-12-06-subscriptions | brian | FULL SCREEN | 2026-12-06 06:55 | [In my town, every subscription you forget moves in with you 📺😂](https://youtube.com/shorts/CCYM3sLQkBQ) |
 | 886 | 40% | 8 | 1 | 67% | 22s | 1 | 2026-11-20-fast-clock | jessica | stack | 2026-11-20 06:52 | [Ben set Mia's clock one hour FAST every day ⏰😈 (Part 21)](https://youtube.com/shorts/x9MsIsF7E6Y) |
 | 851 | 27% | 4 | 1 | 43% | 14s | 0 | 2026-11-10-whoopee-cushion | jessica | obby | 2026-11-10 02:52 | [Ben hid a toot cushion on Mia's chair 5 days 💨🪑 (Part 11)](https://youtube.com/shorts/7U5I1Vcb1wM) |
-| 837 | — | 8 | 1 | — | — | — | 2026-12-11-sunday-letters | liam | parkour | 2026-12-11 06:54 | [In our town, everyone writes old Mr. Abel a letter every Sunday ✉️🥹](https://youtube.com/shorts/OJf2MsIn8QA) |
+| 838 | — | 8 | 1 | — | — | — | 2026-12-11-sunday-letters | liam | parkour | 2026-12-11 06:54 | [In our town, everyone writes old Mr. Abel a letter every Sunday ✉️🥹](https://youtube.com/shorts/OJf2MsIn8QA) |
 | 789 | 45% | 5 | 1 | 46% | 27s | 1 | 2026-11-28-planner-improviser | george | parkour | 2026-11-28 07:28 | [Planner vs Improviser: who wins one day at the theme park? 🎢📋](https://youtube.com/shorts/UkQcFC6CHRc) |
-| 748 | — | 4 | 1 | — | — | — | 2026-12-12-waving-hands | liam | FULL SCREEN | 2026-12-12 02:49 | [In our town, nobody claps at the school concert 👋🥹](https://youtube.com/shorts/Y2NX-S0L1WU) |
 | 704 | 26% | 6 | 1 | 38% | 15s | 0 | 2026-11-01-robot-letter | george | soap | 2026-11-01 10:42 | [A tiny robot had 90% battery to deliver ONE letter 🤖✉️](https://youtube.com/shorts/vhcChf9fh-s) |
+| 698 | — | 9 | 1 | — | — | — | 2026-12-12-maple-street | liam | FULL SCREEN | 2026-12-12 07:35 | [In our town, nobody parks on Maple Street 🚚🥹](https://youtube.com/shorts/JBcAWZS-dck) |
 | 580 | 41% | 2 | 1 | 51% | 18s | 0 | 2026-11-09-rooster-sun | george | stack | 2026-11-09 10:53 | [Why roosters scream at the sun every morning 🐓☀️](https://youtube.com/shorts/-QoM6Fu03uM) |
 | 426 | 38% | 6 | 0 | 61% | 21s | 0 | 2026-10-28-last-pancake | liam | plinko | 2026-10-28 02:48 | [He relived the same Monday 41 times. The fix? 🥞⏰](https://youtube.com/shorts/DrDSaMhPCgU) |
 | 425 | 36% | 8 | 1 | 36% | 13s | 2 | 2026-11-07-tiny-rocket | george | obby | 2026-11-07 02:40 | [The tiny rocket was picked last on Diwali 🚀🪔](https://youtube.com/shorts/nwko6DfjkUY) |

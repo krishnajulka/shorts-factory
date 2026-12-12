@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-12-bottom-shelf",
+  "title": "The Bottom Shelf",
+  "youtube": {
+    "title": "In our town, the grocer's bottom shelf never runs empty 🍞🥹",
+    "description": "Send this to someone who once fed you when you had nothing. #shorts #story #kindness #community",
+    "tags": ["shorts", "story", "kindness", "community", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman tells how the grocer's bottom shelf, free for anyone who needs it, never runs empty, and follows the clue at dawn to find that the baker who mocked it fills it every morning, because that same shelf fed him as a boy.",
+  "comment": "Who fed you when you had nothing? Tell us 🥹",
+  "hook": "THE SHELF THAT NEVER EMPTIES 🍞",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["shelf", "grocer", "baker", "paying", "loaves", "bags", "winter", "fool"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "grocer": { "species": "bean", "color": "#4dabf7", "name": "The Grocer" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "boy": { "species": "bean", "color": "#ffa94d", "name": "Little Baker" },
+    "shelf": { "emoji": "🧺" },
+    "bread": { "emoji": "🍞" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, the grocer's bottom shelf never runs empty. It has no prices.",
+      "opens": "Who keeps filling a shelf with no prices?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 330, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "shelf", "x": 780, "size": 1.3, "action": "enter", "at": "shelf" }
+      ],
+      "stickers": [{ "word": "prices", "emoji": "🏷️" }]
+    },
+    {
+      "id": "grocer",
+      "text": "The grocer swears he never fills it. I'm Milo, the mailman, and I believed him.",
+      "opens": "Then who is paying for all that food?",
+      "setting": "city",
+      "light": "day",
+      "focus": "grocer",
+      "speaker": "milo",
+      "actors": [
+        { "who": "grocer", "x": 760, "mood": "happy", "face": "left", "action": "shake", "at": "never" },
+        { "who": "milo", "x": 220, "toX": 400, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "swears", "emoji": "🤞" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Some fool is paying for that. Free food ruins towns.\"",
+      "opens": "Who was the fool paying for that food?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 760, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "ruins" },
+        { "who": "milo", "x": 330, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "fool" }
+      ],
+      "stickers": [{ "word": "fool", "emoji": "🤡" }]
+    },
+    {
+      "id": "dawn",
+      "text": "So at five a.m., I hid behind my mail cart to catch the fool. Someone crept in with heavy bags.",
+      "opens": "Who crept in with those heavy bags?",
+      "setting": "city",
+      "light": "night",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 160, "size": 0.9, "mood": "shock", "face": "right", "hat": "🧢", "action": "turn", "at": "hid" },
+        { "who": "shelf", "x": 800, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "five", "emoji": "⏰" }],
+      "effects": ["vignette"]
+    },
+    {
+      "id": "baker",
+      "text": "It was the baker himself, stacking warm loaves and soup from his bags onto the shelf.",
+      "opens": "Why would the baker secretly feed the shelf he mocked?",
+      "setting": "city",
+      "light": "night",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 980, "toX": 640, "mood": "happy", "face": "left", "hat": "👨‍🍳", "hold": "🍞", "at": "himself" },
+        { "who": "shelf", "x": 820, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "loaves", "emoji": "🍞" }]
+    },
+    {
+      "id": "boy",
+      "text": "As a boy, his family had nothing, and that same shelf fed him all winter.",
+      "opens": "Did the baker ever tell anyone?",
+      "setting": "city",
+      "light": "night",
+      "focus": "boy",
+      "actors": [
+        { "who": "boy", "x": 400, "size": 0.6, "mood": "sad", "face": "right", "changes": [{ "at": "fed", "mood": "happy" }] },
+        { "who": "shelf", "x": 780, "size": 1.3 }
+      ],
+      "effects": ["snow"],
+      "stickers": [{ "word": "winter", "emoji": "❄️" }]
+    },
+    {
+      "id": "end",
+      "text": "He never told anyone. He pays that shelf back, one loaf at a time.",
+      "closes": "The baker pays the grocer's shelf back every morning because it fed him as a boy.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "baker",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "milo", "x": 260, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "told" },
+        { "who": "baker", "x": 720, "mood": "happy", "face": "left", "hat": "👨‍🍳", "hold": "🍞" }
+      ],
+      "flash": "loaf",
+      "burst": { "at": "pays", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
