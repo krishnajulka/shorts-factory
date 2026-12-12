@@ -87,6 +87,7 @@ export type StorySpec = {
   series?: { name: string; part: number }; // set for series episodes (see stories/SERIES.md)
   hook?: string; // required for new stories (validator); on-screen text for the first ~3s, e.g. "WHO IS KNOCKING? 🚪"
   hookCard?: boolean; // false = no hook banner (A/B test of the opening); default shows it
+  followCard?: string; // growth plan 2026-12-12: follow ask shown over the last ~1.6 s, e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"
   narrator?: "brian" | "george" | "jessica" | "liam" | "callum"; // ElevenLabs voice
   voice: string; // Windows fallback voice
   rate: number; // Windows fallback speed

@@ -15,6 +15,55 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-12: THE GROWTH PLAN (overrides everything below)
+
+**Why:** after 132 Shorts the channel converts viewers to subscribers at a normal rate
+(about 1.2 per 1,000 views), but every format stops near 1,000 views, because only about
+47% of viewers stay past the first second. 25 of 132 Shorts got under 100 views, and all
+16 that went out as the 4th or later upload of a day died. The owner asked to "make it all
+better" for reach. These rules apply to every story from **2026-12-13**, and the
+validator enforces 1, 2, 3 and 6 (`node scripts/make.mjs <story> --check`).
+
+1. **The mailman is Pip, and the town is Yapton.** Same look as before, new name (another
+   growing channel's strange-rule-town hero is also called Milo). Cast key `"pip"`, exactly
+   `"pip": { "species": "bean", "color": "#69db7c", "name": "Pip" }`, `"hat": "🧢"`,
+   `"speaker": "pip"`, narrator `liam`. Scene 2 introduces him: "I'm Pip, Yapton's
+   mailman." Everything else in the "In our town" section below stays (Pip in place of
+   Milo): the king, the baker, believable reasons, the emotional twist, connected loops.
+2. **Win the first second.** The opening "In our town, ..." rule must sound impossible or
+   wrong on first hearing (the viewer thinks "wait, what?"), while the hidden reason stays
+   believable. Our Shorts that kept the most viewers were all like this: thanks-table 69%,
+   lie-lighter 68%, sneeze-loop 63%, promise-rocks 62%. The `hook` card shows the rule
+   itself in 6 words or fewer (it must share a key word with the first sentence), and
+   something on screen moves while the rule is said (an actor `action` in scene 1 with no
+   `at`, or `at` on a word of the first sentence). The YouTube title is the rule as a
+   sentence: "In our town, nobody locks their door at night 🚪".
+3. **About 45 seconds: 135-160 words, 8-12 scenes** (test from 2026-12-13 to 2026-12-19).
+   Trending story Shorts run a median 83 s and the growing story channels' hits run
+   140-170 s; our table-for-five kept people 93 s on average. Use the extra time for one
+   more turn in the mystery, never for explaining. Judge on 2026-12-20 by "stayed" % and
+   avg seconds in STATS.md: if stayed holds (45%+) and avg seconds rise, try ~75 s next.
+4. **At most 3 Shorts a day on YouTube and 2 Reels a day on Instagram.** Spend the saved
+   time on the hook. `node scripts/youtube.mjs upload` enforces YouTube's cap by itself:
+   past 3 public Shorts in 24 hours (or within 4 hours of the last one) it uploads the
+   Short private and YouTube publishes it at the next free slot, so nothing is lost and
+   posting never stops; `node scripts/youtube.mjs slots` shows when the next one would go
+   out. For Instagram, run `node scripts/instagram.mjs slots` before
+   `vidiq_instagram_publish_reel`: exit 5 means today already has 2 Reels, so keep the
+   rendered Reel and post it the next day (oldest first).
+5. **Keep the series for a month.** No new format before 2027-01-12. Judge a change only
+   after 4 or more Shorts. Every Short is a new Yapton rule told by Pip, so viewers have a
+   reason to follow for the next one.
+6. **Ask for the follow, tied to the next story.** Every story has
+   `"followCard": "FOLLOW FOR TOMORROW'S STORY 🗣️"` (8-40 characters with FOLLOW); the
+   engine shows it over the last ~1.6 s. The upload script adds the follow line from
+   `shorts.config.json` to every YouTube description. On Instagram, end the caption with
+   "Follow @yappercoreig for tomorrow's Yapton story." Keep "Send this to someone who..."
+   as the description's first line and the story question as the comment.
+7. **Prefer original visuals.** YouTube has not paid for repetitive or template-looking
+   content since July 2026. It doesn't cut reach, but before applying to the Partner
+   Program, vary layouts, settings and props from Short to Short.
+
 ## OWNER DECISION 2026-12-11: THE "IN OUR TOWN" SERIES, TOLD BY MILO (overrides everything below)
 
 **Model story: `stories/2026-12-11-open-doors.json`. Read it before writing.**

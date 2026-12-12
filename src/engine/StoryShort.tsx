@@ -4,6 +4,7 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, CalculateMetadataFunction, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Bottom, BottomKind, CLEAN_BOTTOMS, bottomSounds } from "../satisfying";
 import { Captions, chunkStarts } from "./Captions";
+import { FollowCard } from "./FollowCard";
 import { ToonDefs } from "./characters";
 import { SceneView, focusPoint } from "./SceneView";
 import { MusicBed, RISER_SECONDS, SceneEffects, musicMood } from "./Soundtrack";
@@ -266,6 +267,7 @@ export const StoryShort: React.FC<{ story: RenderStory; full?: boolean }> = ({ s
         </Sequence>
       ))}
       {story.hook && story.hookCard !== false ? <HookCard text={story.hook} seconds={hookSeconds(items[0]?.scene)} /> : null}
+      {story.followCard ? <FollowCard text={story.followCard} fontFamily={captionFont} /> : null}
     </AbsoluteFill>
   );
 };

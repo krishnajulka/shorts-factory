@@ -3,6 +3,13 @@
 //   node scripts/youtube.mjs upload stories/<id>.json  upload out/shorts/<id>/<id>.mp4
 //   node scripts/youtube.mjs stats                   write every upload's numbers to stories/STATS.md
 //   node scripts/youtube.mjs comment stories/<id>.json  post the story's question under its Short
+//   node scripts/youtube.mjs slots                   when the next Short would go public (daily cap)
+// Daily cap (growth plan 2026-12-12): at most `maxPerDay` Shorts (default 2) go public in
+// any 24 hours, at least `minGapHours` (default 4) apart. Every Short that went out as the
+// 4th or later upload of a day got under 100 views (16 of 16). An upload past the cap is
+// not refused: it goes up private and YouTube publishes it by itself at the next free slot,
+// so posting never stops. Its question comment is posted on the next upload or stats run
+// after it goes public.
 // Credentials live outside the repo:
 //   ~/.youtube-client.json  OAuth client (Desktop app) downloaded from Google Cloud
 //   ~/.youtube-token.json   refresh token written by `auth`
@@ -48,7 +55,7 @@ const postComment = async (token, videoId, text) => {
 const config = () => {
   const path = join(root, "shorts.config.json");
   const yt = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")).youtube ?? {}) : {};
-  return { privacy: "private", categoryId: "24", madeForKids: false, ...yt };
+  return { privacy: "private", categoryId: "24", madeForKids: false, maxPerDay: 2, minGapHours: 4, followLine: "", seriesPlaylistId: "", ...yt };
 };
 
 const client = () => {
@@ -133,6 +140,102 @@ const layoutFor = (story) => {
   return ids % 2 === 0 ? "full" : "split";
 };
 
+// Like getJson, but never exits or throws: null on any failure, so the cap and the
+// pending comments can never stop an upload.
+const tryJson = async (url, token) => {
+  try {
+    const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+};
+
+// The ids of our latest uploads (newest first), or [] if YouTube can't be read.
+const latestUploads = async (token, count = 15) => {
+  const channel = await tryJson("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true", token);
+  const uploads = channel?.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
+  if (!uploads) return [];
+  const list = await tryJson(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=${count}&playlistId=${uploads}`, token);
+  return (list?.items ?? []).map((i) => i.contentDetails.videoId);
+};
+
+// Times (ms) when our latest uploads went or will go public: publishAt for a scheduled
+// private Short, publishedAt for a public one. Private videos without a schedule don't count.
+// If YouTube can't be read, this is [] and the Short goes out right away as before.
+const publicTimes = async (token) => {
+  const ids = await latestUploads(token);
+  if (!ids.length) return [];
+  const vids = await tryJson(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=${ids.join(",")}`, token);
+  return (vids?.items ?? [])
+    .map((v) => (v.status?.privacyStatus === "public" ? Date.parse(v.snippet.publishedAt) : v.status?.publishAt ? Date.parse(v.status.publishAt) : NaN))
+    .filter((t) => Number.isFinite(t))
+    .sort((a, b) => a - b);
+};
+
+// The earliest moment a new Short may go public without breaking the daily cap.
+// Returns null when it can go out right now.
+const nextSlot = (times, cfg, now = Date.now()) => {
+  const day = 24 * 3600e3;
+  const max = Math.max(1, Number(cfg.maxPerDay) || 2);
+  const gap = Math.max(0, Number(cfg.minGapHours) || 0) * 3600e3;
+  let at = now;
+  const last = times.at(-1);
+  if (last !== undefined) at = Math.max(at, last + gap);
+  // With the new Short, no 24-hour window may hold more than `max` of them.
+  if (times.length >= max) at = Math.max(at, times[times.length - max] + day);
+  return at - now < 120e3 ? null : new Date(Math.ceil(at / 60e3) * 60e3);
+};
+
+const slots = async () => {
+  const cfg = config();
+  const token = await accessToken();
+  const times = await publicTimes(token);
+  const next = nextSlot(times, cfg);
+  const recent = times.filter((t) => t > Date.now() - 24 * 3600e3).length;
+  console.log(`${recent} Short(s) public or scheduled in the last/next 24 h (cap ${cfg.maxPerDay}, ${cfg.minGapHours} h apart).`);
+  console.log(next ? `Next upload would be scheduled for ${next.toISOString().slice(0, 16).replace("T", " ")} UTC.` : "Next upload would go public right away.");
+};
+
+// Story questions for Shorts that were scheduled (YouTube takes no comment on a private
+// video): once such a Short is public and still has no comment, post its question.
+// Only Shorts published since the daily cap started, so old videos are never touched.
+const CAP_START = "2026-12-12T14:00:00Z";
+const postPendingComments = async (token) => {
+  try {
+    const ids = await latestUploads(token);
+    if (!ids.length) return;
+    const vids = await tryJson(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,statistics&id=${ids.join(",")}`, token);
+    if (!vids) return;
+    const stories = readdirSync(join(root, "stories"))
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => JSON.parse(readFileSync(join(root, "stories", f), "utf8")));
+    for (const v of vids.items ?? []) {
+      if (v.status?.privacyStatus !== "public" || v.snippet.publishedAt < CAP_START) continue;
+      if (Number(v.statistics?.commentCount ?? 0) > 0) continue;
+      // The count can lag behind: look at the comments themselves before posting.
+      const threads = await tryJson(`https://www.googleapis.com/youtube/v3/commentThreads?part=id&maxResults=5&videoId=${v.id}`, token);
+      if (!threads || (threads.items ?? []).length > 0) continue;
+      const story = stories.find((s) => s.youtube?.title?.slice(0, 100) === v.snippet.title);
+      if (story?.comment) await postComment(token, v.id, story.comment);
+    }
+  } catch (err) {
+    console.warn(`⚠ Couldn't check for pending comments: ${err.message}`);
+  }
+};
+
+// Adds a series episode to the series playlist, when one is set in shorts.config.json
+// ("youtube": { "seriesPlaylistId": "PL..." }). Never fails the caller.
+const addToPlaylist = async (token, playlistId, videoId) => {
+  const res = await fetch("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ snippet: { playlistId, resourceId: { kind: "youtube#video", videoId } } }),
+  });
+  if (res.ok) console.log("✓ Added to the series playlist");
+  else console.warn(`⚠ Not added to the series playlist (${res.status})`);
+};
+
 const upload = async (storyArg) => {
   const story = JSON.parse(readFileSync(join(root, storyArg), "utf8"));
   const outDir = join(root, "out/shorts", story.id);
@@ -151,17 +254,28 @@ const upload = async (storyArg) => {
 
   const cfg = config();
   const token = await accessToken();
+  await postPendingComments(token);
   const yt = story.youtube;
   const hashtags = yt.tags.map((t) => `#${t.replace(/\s+/g, "")}`).join(" ");
+  // The description's own hashtags stay at its end; the follow line goes above them.
+  const tagAt = yt.description.search(/\s#\w/);
+  const text = tagAt >= 0 ? yt.description.slice(0, tagAt).trim() : yt.description.trim();
+  const ownTags = tagAt >= 0 ? yt.description.slice(tagAt).trim() : "";
+  const follow = cfg.followLine && !text.includes(cfg.followLine) ? `\n\n${cfg.followLine}` : "";
+  // Daily cap: past it, the Short goes up private and YouTube publishes it at the next slot.
+  const slot = cfg.privacy === "public" ? nextSlot(await publicTimes(token), cfg) : null;
   const metadata = {
     snippet: {
       title: yt.title.slice(0, 100),
-      description: `${yt.description}\n\n${hashtags}`.slice(0, 5000),
+      description: `${text}${follow}\n\n${[ownTags, hashtags].filter(Boolean).join(" ")}`.slice(0, 5000),
       tags: yt.tags,
       categoryId: cfg.categoryId,
     },
-    status: { privacyStatus: cfg.privacy, selfDeclaredMadeForKids: cfg.madeForKids },
+    status: slot
+      ? { privacyStatus: "private", publishAt: slot.toISOString(), selfDeclaredMadeForKids: cfg.madeForKids }
+      : { privacyStatus: cfg.privacy, selfDeclaredMadeForKids: cfg.madeForKids },
   };
+  if (slot) console.log(`Daily cap reached (${cfg.maxPerDay} a day, ${cfg.minGapHours} h apart): scheduling it to go public at ${slot.toISOString().slice(0, 16).replace("T", " ")} UTC.`);
 
   // Resumable upload: create the session, then send the bytes.
   const size = statSync(video).size;
@@ -208,8 +322,8 @@ const upload = async (storyArg) => {
     }
   }
 
-  writeFileSync(record, JSON.stringify({ videoId: json.id, privacy: cfg.privacy, uploadedAt: new Date().toISOString() }, null, 2));
-  console.log(`✓ Uploaded (${cfg.privacy}): https://youtube.com/shorts/${json.id}`);
+  writeFileSync(record, JSON.stringify({ videoId: json.id, privacy: slot ? "scheduled" : cfg.privacy, publishAt: slot ? slot.toISOString() : undefined, uploadedAt: new Date().toISOString() }, null, 2));
+  console.log(`✓ Uploaded (${slot ? `scheduled for ${slot.toISOString().slice(0, 16).replace("T", " ")} UTC` : cfg.privacy}): https://youtube.com/shorts/${json.id}`);
   // Make sure YouTube actually received and processed the whole video.
   let state = null;
   for (let i = 0; i < 24; i++) {
@@ -220,7 +334,10 @@ const upload = async (storyArg) => {
   }
   if (state?.upload === "processed") console.log(`✓ YouTube processed it (${state.duration})`);
   else console.warn(`⚠ YouTube hasn't finished processing it after 4 minutes (status ${state?.upload}, length ${state?.duration}). Check the video before trusting this upload.`);
-  if (story.comment) await postComment(token, json.id, story.comment);
+  if (story.series && cfg.seriesPlaylistId) await addToPlaylist(token, cfg.seriesPlaylistId, json.id);
+  // A scheduled (private) Short takes no comment yet: the next upload or stats run posts it.
+  if (story.comment && !slot) await postComment(token, json.id, story.comment);
+  else if (story.comment) console.log("The question comment will be posted once it is public (next upload or stats run).");
 };
 
 // The resumable session's 308 "Range: bytes=0-N" header → next byte to send.
@@ -263,6 +380,7 @@ const getJson = async (url, token, { optional = false } = {}) => {
 // by title, so each run can learn what works.
 const stats = async () => {
   const token = await accessToken();
+  await postPendingComments(token);
   const channel = await getJson("https://www.googleapis.com/youtube/v3/channels?part=contentDetails,id,statistics&mine=true", token);
   const uploads = channel.items[0].contentDetails.relatedPlaylists.uploads;
   const ids = [];
@@ -379,9 +497,10 @@ try {
   else if (command === "auth") await auth();
   else if (command === "upload" && arg) await upload(arg);
   else if (command === "stats") await stats();
+  else if (command === "slots") await slots();
   else if (command === "comment" && arg) await comment(arg, process.argv[4]);
   else {
-    console.error("Usage: node scripts/youtube.mjs auth | upload stories/<id>.json | stats | trends | comment stories/<id>.json [\"question\"]");
+    console.error("Usage: node scripts/youtube.mjs auth | upload stories/<id>.json | stats | slots | trends | comment stories/<id>.json [\"question\"]");
     process.exit(1);
   }
 } catch (err) {

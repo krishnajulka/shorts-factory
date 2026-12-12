@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+0. **Growth plan, from 2026-12-13 (owner said yes 2026-12-12; top of STORY_GUIDE.md):** Pip of Yapton (renamed from Milo), ~45 s (135-160 words), a hook card that shows the rule, a follow card at the end, max 3 Shorts / 2 Reels a day. Judge on 2026-12-20 against the Milo episodes: stayed %, avg seconds, subs gained per 1,000 views (baseline ~1.2) and views per Short (baseline ~1,000).
+
 1. **2026-12-12 bottom-shelf (4 PM IST) = Milo episode #6 (liam, 7 scenes, ~31 s, Kokoro voice).** Rule-maker is a shopkeeper (grocer's free shelf), the MOCKER is secretly the giver (baker pays it back because the shelf fed him as a boy): tests a mocker-reveal twist vs the king/child/parent reveals of episodes 1-5. Judge all Milo episodes at 24 h: win = stayed 58%+ or views above 1,250.
 2. **Data 12-12 10:34 UTC (4 PM IST):** Milo episodes after 4-18 h: cracked-step (full) 1,144 views / 9 likes, waving-hands (split) 964 / 5, sunday-letters (split) 838 / 8, maple-street (full) 698 / 9 at ~3 h, last-pie 4 (posted 15:02 UTC, stalled, 4th upload that day: never post a 4th Short in a day). Stayed % still pending for every Milo episode, so no verdict on Milo vs emotional (38-57%) vs comedy (~50%) or full vs split yet; views track the old ~1,000-1,200 ceiling. Hypothesis (4 Shorts): the series is not worse and not better yet.
 3. **Next:** if bottom-shelf and maple-street both pass 58% stayed, double down on mocker/neighbour twists; if none of the Milo episodes beat 1,250 views by 12-14, ask the owner for a 45 s test (trend median 83 s).
@@ -21,7 +23,7 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 4. **Money-pain dilemma is the like-rate leader:** balance-voice 1.6%, vanishing-salary 1.8-1.9%; rent-per-minute 0.8%, as-pictured 0.6%, snitch-fridge ~1.2%: only the pure "public money shame / what you lose" premises beat 1.5%. Hypothesis (2 Shorts).
 5. **YouTube views hit a ~900-1,150 ceiling at ~24 h for every type**: even 69% stayed (thanks-table 1,011) did not escape the ~1,000-view test. A breakout needs 70%+ stayed AND more likes/shares; no format has yet produced it.
 6. **True stories, versus, and old kids/animal stories are the weakest** (bridge-break 60% stayed but ~950 views, molasses-wave 5 views; Ben vs Mia 27-44% stayed). Do not write them.
-7. **Never post a 4th Short in a day** (14:50 UTC uploads got 3-26 views).
+7. **Never post a 4th Short in a day** (14:50 UTC uploads got 3-26 views). From 2026-12-12 the upload script enforces it: at most 3 public in any 24 hours, 4 hours apart; extra Shorts are scheduled, not lost. Instagram: 2 Reels a day (`node scripts/instagram.mjs slots`).
 8. **Layout test (FULL SCREEN vs split YouTube, from 12-04):** first data point (hypothesis, 1 Short): reply-all (full screen, What-if) = 57% stayed vs What-if split mean ~49%; forgotten (full) and last-word (full, 12-06) pending. Instagram earlier: full screen held ~9.5 points less video than split (35.5% vs 45.0% watched), but the owner chose full screen for Instagram.
 9. **Avg % watched is highest on short Shorts** (cat-cup 84% at 26 s, saver-spender 93%): 25-35 s is right; the trending list (median 60 s, many 60-180 s Hindi/Indonesian/Tamil stories) is longer, so owner note: a 45 s test would need the owner's OK.
 

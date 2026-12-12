@@ -30,6 +30,12 @@ const EFFECTS = ["rays", "rain", "speed", "vignette", "confetti", "shake", "snow
 const BOTTOMS = ["parkour", "growball", "sandcut", "jarfill"]; // parkour = default (gameplay look of viral split-screens); stack/dominoes/obby retired 2026-11-24 (overused)
 const SFX = ["vineBoom", "recordScratch", "animeWow", "yippee", "bruh", "omgHellNah", "dramaticBoomer", "illuminatiConfirmed", "wilhelmScream", "spongebobFail", "loadingLag", "ohMyGodVine"];
 
+// Growth plan 2026-12-12 (owner: "make it all better"): stories from this id on are
+// ~45 s, told by Pip of Yapton, with a hook card that shows the rule and a follow card.
+const GROWTH_START = "2026-12-13";
+const GROWTH_WORDS = [135, 160];
+const isGrowthStory = (story) => /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= GROWTH_START;
+
 // Returns a list of human-readable problems; empty means the story is valid.
 const validate = (story) => {
   const errors = [];
@@ -58,11 +64,20 @@ const validate = (story) => {
   const firstScene = (story.scenes?.[0]?.text ?? "").split(/\s+/).filter(Boolean).length;
   need(firstScene <= 16, `scene 1 must be 16 words or fewer (has ${firstScene}) — cut to scene 2 within ~3 s so the opening never sits still`);
   need(story.hookCard === undefined || typeof story.hookCard === "boolean", "hookCard must be true or false");
+  need(story.followCard === undefined || typeof story.followCard === "string", "followCard must be text");
   const totalWords = (story.scenes ?? []).reduce((n, s) => n + (s.text ?? "").split(/\s+/).filter(Boolean).length, 0);
-  // Owner decision 2026-11-29: 45-60 s Shorts were swiped away (Instagram skip 38-43%,
-  // ~12 s watched). Short and tight: 25-35 s.
-  need(totalWords >= 80 && totalWords <= 115, `narration is ${totalWords} words; keep it 80-115 (about 25-35 seconds once pauses are squeezed)`);
-  need((story.scenes?.length ?? 0) <= 9, `${story.scenes?.length} scenes; use 6-9 for a 25-35 s Short`);
+  const growth = isGrowthStory(story);
+  if (growth) {
+    // Growth plan 2026-12-12 (owner said yes): every format stopped near 1,000 views at
+    // 25-35 s, trending story Shorts run a median 83 s, so test ~45 s first.
+    need(totalWords >= GROWTH_WORDS[0] && totalWords <= GROWTH_WORDS[1], `narration is ${totalWords} words; keep it ${GROWTH_WORDS[0]}-${GROWTH_WORDS[1]} (about 40-50 seconds once pauses are squeezed)`);
+    need((story.scenes?.length ?? 0) >= 8 && (story.scenes?.length ?? 0) <= 12, `${story.scenes?.length} scenes; use 8-12 for a ~45 s Short`);
+  } else {
+    // Owner decision 2026-11-29: 45-60 s Shorts were swiped away (Instagram skip 38-43%,
+    // ~12 s watched). Short and tight: 25-35 s.
+    need(totalWords >= 80 && totalWords <= 115, `narration is ${totalWords} words; keep it 80-115 (about 25-35 seconds once pauses are squeezed)`);
+    need((story.scenes?.length ?? 0) <= 9, `${story.scenes?.length} scenes; use 6-9 for a 25-35 s Short`);
+  }
   // Owner decision 2026-11-29: open on mystery, with "What if".
   const firstSentence = (story.scenes?.[0]?.text ?? "").match(/^[^.!?]*[.!?]?/)[0].trim();
   // Owner decision 2026-12-04: from 2026-12-05, alternate by day with "In my town, ..."
@@ -80,16 +95,33 @@ const validate = (story) => {
   const ourTown = /^20/.test(String(story.id ?? "")) && String(story.id) >= "2026-12-11" && !PUBLISHED_BEFORE_SERIES.includes(story.id);
   if (ourTown) {
     need(/^in our town,/i.test(firstSentence), `open with "In our town, ..." and the town's strange rule (has "${firstSentence}")`);
-    const milo = story.cast?.milo;
-    need(milo && milo.species === "bean" && milo.color === "#69db7c" && milo.name === "Milo", `the cast needs the main character exactly as "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" }`);
-    need(story.narrator === "liam", `Milo narrates, so use his voice: "narrator": "liam"`);
-    need(story.scenes?.[0]?.speaker === "milo", `scene 1 needs "speaker": "milo" (Milo narrates every Short)`);
+    // Growth plan 2026-12-12: the mailman is Pip of Yapton from 2026-12-13 (same look,
+    // new name: another growing channel's strange-rule-town lead is also called Milo).
+    const [key, name] = growth ? ["pip", "Pip"] : ["milo", "Milo"];
+    const hero = story.cast?.[key];
+    need(hero && hero.species === "bean" && hero.color === "#69db7c" && hero.name === name, `the cast needs the main character exactly as "${key}": { "species": "bean", "color": "#69db7c", "name": "${name}" }`);
+    if (growth) need(!story.cast?.milo, `the mailman is Pip now: rename cast "milo" to "pip" (name "Pip")`);
+    need(story.narrator === "liam", `${name} narrates, so use his voice: "narrator": "liam"`);
+    need(story.scenes?.[0]?.speaker === key, `scene 1 needs "speaker": "${key}" (${name} narrates every Short)`);
     for (const s of story.scenes ?? []) {
-      need(s.speaker === undefined || s.speaker === "milo", `scene "${s.id}": the narrator is always Milo ("speaker": "milo")`);
-      const m = (s.actors ?? []).find((a) => a.who === "milo");
-      if (m) need(m.hat === "🧢", `scene "${s.id}": Milo always wears his mail cap ("hat": "🧢")`);
+      need(s.speaker === undefined || s.speaker === key, `scene "${s.id}": the narrator is always ${name} ("speaker": "${key}")`);
+      const m = (s.actors ?? []).find((a) => a.who === key);
+      if (m) need(m.hat === "🧢", `scene "${s.id}": ${name} always wears his mail cap ("hat": "🧢")`);
     }
-    need((story.scenes ?? []).filter((s) => (s.actors ?? []).some((a) => a.who === "milo")).length >= 3, "Milo should be on screen in at least 3 scenes: we watch the town through his eyes");
+    need((story.scenes ?? []).filter((s) => (s.actors ?? []).some((a) => a.who === key)).length >= 3, `${name} should be on screen in at least 3 scenes: we watch the town through his eyes`);
+  }
+  if (growth) {
+    // Growth plan 2026-12-12: win the first second. The hook card shows the rule itself,
+    // something on screen moves while the rule is said, and the last 1.5 s asks for the
+    // follow, tied to the next story.
+    const keyWords = (t) => new Set((String(t).toLowerCase().match(/[a-z']{3,}/g) ?? []).filter((w) => !["our", "the", "and", "town", "every", "nobody", "everyone", "one"].includes(w)).map((w) => w.slice(0, 4)));
+    const ruleWords = keyWords(firstSentence);
+    need([...keyWords(story.hook)].some((w) => ruleWords.has(w)), `the hook card must show the rule from the first sentence (share its key word), e.g. "NO LOCKED DOORS 🚪" for "In our town, nobody locks their door"`);
+    const firstWords = new Set(firstSentence.split(/\s+/).map(clean));
+    const opener = story.scenes?.[0] ?? {};
+    const moves = (opener.actors ?? []).some((a) => (a.action && a.action !== "idle" && (!a.at || firstWords.has(clean(a.at)))) || (a.changes ?? []).some((c) => firstWords.has(clean(c.at))));
+    need(moves, `scene 1: something must visibly happen while the rule is said: give an actor an "action" (not idle) with no "at" or with "at" on a word of the first sentence`);
+    need(typeof story.followCard === "string" && story.followCard.length >= 8 && story.followCard.length <= 40 && /follow/i.test(story.followCard), `"followCard" is required (8-40 characters with FOLLOW), shown over the last 1.5 s: e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"`);
   }
   if (String(story.id ?? "") >= "2026-12-05" && day && !ourTown) {
     need(
@@ -253,7 +285,8 @@ const story = {
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
 console.log(`✓ Tightened voice: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-if (voiceSeconds < 24 || voiceSeconds > 37) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for 25-35 s (add or cut a beat)`);
+const [minS, maxS] = isGrowthStory(spec) ? [38, 52] : [24, 37];
+if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);
 writeFileSync(propsPath, props);

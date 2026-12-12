@@ -3,6 +3,14 @@
   "youtube": {
     "privacy": "public",
     "categoryId": "24",
-    "madeForKids": false
+    "madeForKids": false,
+    "maxPerDay": 3,
+    "minGapHours": 4,
+    "followLine": "🗣️ A new story from Yapton every day. Follow so you don't miss tomorrow's.",
+    "seriesPlaylistId": ""
+  },
+  "instagram": {
+    "maxPerDay": 2,
+    "timeZone": "Asia/Kolkata"
   }
 }

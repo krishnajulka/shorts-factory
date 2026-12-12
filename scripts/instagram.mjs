@@ -4,6 +4,12 @@
 //   node scripts/instagram.mjs check                       verify the token, print the linked account
 //   node scripts/instagram.mjs upload stories/<id>.json    post out/shorts/<id>/<id>.mp4 as a Reel
 //   node scripts/instagram.mjs stats                       write every Reel's numbers to stories/IG_STATS.md
+//   node scripts/instagram.mjs slots                       may a Reel go out now? (daily cap; no token needed)
+// Daily cap (growth plan 2026-12-12): at most `instagram.maxPerDay` Reels (default 2) a day,
+// counted by the dates in stories/INSTAGRAM.md in `instagram.timeZone` (default
+// Asia/Kolkata). `slots` exits 0 when a Reel may go out now and 5 when today is full: then
+// keep the rendered Reel and post it tomorrow. Reels go out through vidIQ, so run `slots`
+// before vidiq_instagram_publish_reel. `upload` checks the same cap on Instagram itself.
 // Credentials live outside the repo:
 //   ~/.instagram.json  { "token": "...", "userId": "..." }  (userId optional: found from the token)
 // In the cloud, the env vars IG_ACCESS_TOKEN and IG_USER_ID take precedence.
@@ -63,6 +69,26 @@ const caption = (story) => {
   return `${yt.title}\n\n${description}\n\n${tags.join(" ")}`.slice(0, 2200);
 };
 
+const capConfig = () => {
+  const path = join(root, "shorts.config.json");
+  const ig = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")).instagram ?? {}) : {};
+  return { maxPerDay: 2, timeZone: "Asia/Kolkata", ...ig };
+};
+const dayIn = (timeZone, date = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
+
+// Reels already posted today, from the dated lines of stories/INSTAGRAM.md.
+const slots = () => {
+  const cfg = capConfig();
+  const today = dayIn(cfg.timeZone);
+  const log = existsSync(join(root, "stories/INSTAGRAM.md")) ? readFileSync(join(root, "stories/INSTAGRAM.md"), "utf8") : "";
+  const posted = log.split("\n").filter((l) => l.startsWith(`- ${today} `)).length;
+  if (posted >= cfg.maxPerDay) {
+    console.log(`✗ ${posted} Reel(s) already posted on ${today} (${cfg.timeZone}); the cap is ${cfg.maxPerDay} a day. Keep this Reel and post it tomorrow.`);
+    process.exit(5);
+  }
+  console.log(`✓ ${posted} of ${cfg.maxPerDay} Reels posted on ${today} (${cfg.timeZone}): a Reel may go out now.`);
+};
+
 const check = async () => {
   const c = creds();
   const id = await resolveUser(c);
@@ -89,12 +115,20 @@ const upload = async (storyArg) => {
 
   // Never double-post: the record lives in out/ (not in git), so also check
   // the latest Reels for one with this title.
-  const recent = await graph(`${igId}/media`, c.token, { params: { fields: "caption,permalink", limit: 50 } });
+  const recent = await graph(`${igId}/media`, c.token, { params: { fields: "caption,permalink,timestamp", limit: 50 } });
   const dupe = (recent.data ?? []).find((m) => (m.caption ?? "").startsWith(story.youtube.title));
   if (dupe) {
     writeFileSync(record, JSON.stringify({ mediaId: dupe.id, permalink: dupe.permalink, postedAt: null }, null, 2));
     console.log(`Already on Instagram: ${dupe.permalink}`);
     return;
+  }
+  // Daily cap, counted on Instagram itself (the same calendar day as `slots`).
+  const cap = capConfig();
+  const today = dayIn(cap.timeZone);
+  const postedToday = (recent.data ?? []).filter((m) => m.timestamp && dayIn(cap.timeZone, new Date(m.timestamp)) === today).length;
+  if (postedToday >= cap.maxPerDay) {
+    console.log(`✗ ${postedToday} post(s) already on Instagram on ${today} (${cap.timeZone}); the cap is ${cap.maxPerDay} a day. Keep this Reel and post it tomorrow.`);
+    process.exit(5);
   }
 
   // 1. Container for a resumable upload.
@@ -174,8 +208,9 @@ try {
   if (command === "check") await check();
   else if (command === "upload" && arg) await upload(arg);
   else if (command === "stats") await stats();
+  else if (command === "slots") slots();
   else {
-    console.error("Usage: node scripts/instagram.mjs check | upload stories/<id>.json | stats");
+    console.error("Usage: node scripts/instagram.mjs check | upload stories/<id>.json | stats | slots");
     process.exit(1);
   }
 } catch (err) {
