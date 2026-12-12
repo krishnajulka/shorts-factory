@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-12-maple-street",
+  "title": "The Empty Street",
+  "youtube": {
+    "title": "In our town, nobody parks on Maple Street 🚚🥹",
+    "description": "Send this to someone who always came home to you. #shorts #story #kindness #family",
+    "tags": ["shorts", "story", "family", "kindness", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman tells how the king banned parking on Maple Street and the baker complained, until Milo reveals a little girl's letter: she begged for an empty street so she can see her dad's truck coming home on Fridays.",
+  "comment": "Who always came home to you? Tell us their story 🥹",
+  "hook": "NO PARKING ON MAPLE STREET 🚚",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["street", "king", "letter", "child", "road", "truck", "friday", "window"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "The King" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "nina": { "species": "bean", "color": "#ff8fab", "name": "Nina" },
+    "dad": { "species": "bean", "color": "#4dabf7", "name": "Dad" },
+    "truck": { "emoji": "🚚" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, nobody parks on Maple Street. The king made it law.",
+      "opens": "Why would the king ban parking on Maple Street?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 330, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "king", "x": 780, "mood": "happy", "face": "left", "hat": "crown", "action": "nod", "at": "law" }
+      ],
+      "stickers": [{ "word": "parks", "emoji": "🚫" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Where do I park on this street?\" The king only said, \"A letter asked me.\"",
+      "opens": "Who wrote the king that letter?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 300, "mood": "angry", "face": "right", "hat": "👨‍🍳", "action": "shake", "at": "park" },
+        { "who": "king", "x": 780, "mood": "happy", "face": "left", "hat": "crown", "action": "nod", "at": "letter" }
+      ],
+      "stickers": [{ "word": "letter", "emoji": "💌" }]
+    },
+    {
+      "id": "letter",
+      "text": "I'm Milo, the mailman, and I knew that letter. A child's wobbly handwriting, from number nine.",
+      "opens": "What did the child ask the king for?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 200, "toX": 520, "mood": "happy", "face": "right", "hat": "🧢", "hold": "💌" }
+      ],
+      "stickers": [{ "word": "wobbly", "emoji": "✏️" }]
+    },
+    {
+      "id": "ask",
+      "text": "The child wrote, \"Please keep the street empty, so I can see far down the road.\"",
+      "opens": "What was she watching for down the road?",
+      "setting": "city",
+      "light": "day",
+      "focus": "nina",
+      "actors": [
+        { "who": "nina", "x": 420, "size": 0.7, "mood": "sad", "face": "right", "action": "nod", "at": "empty" }
+      ],
+      "stickers": [{ "word": "empty", "emoji": "🛣️" }]
+    },
+    {
+      "id": "dad",
+      "text": "Down that road comes her dad's truck. He works far away, home only Fridays, at six.",
+      "opens": "Did the truck ever come?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "dad",
+      "actors": [
+        { "who": "dad", "x": 380, "mood": "happy", "face": "right", "action": "nod", "at": "Fridays" },
+        { "who": "truck", "x": 800, "size": 1.3, "action": "enter", "at": "truck" }
+      ],
+      "stickers": [{ "word": "Fridays", "emoji": "📅" }]
+    },
+    {
+      "id": "friday",
+      "text": "That Friday at six, I watched her window. A red truck's lights glowed at the far end.",
+      "opens": "Did Nina run out to him?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "nina",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 160, "size": 0.9, "mood": "shock", "face": "right", "hat": "🧢", "action": "turn", "at": "watched" },
+        { "who": "nina", "x": 560, "size": 0.7, "mood": "shock", "face": "right", "action": "jump", "at": "glowed" },
+        { "who": "truck", "x": 960, "toX": 800, "size": 1.2, "action": "enter", "at": "lights" }
+      ],
+      "stickers": [{ "word": "window", "emoji": "🪟" }]
+    },
+    {
+      "id": "end",
+      "text": "Nina saw it first, and ran into his arms. Maple Street stays empty, so she sees him coming.",
+      "closes": "Maple Street stays empty so the little girl can see her dad's truck coming home.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "nina", "x": 520, "size": 0.7, "mood": "happy", "face": "right", "action": "jump", "at": "ran" },
+        { "who": "dad", "x": 800, "mood": "happy", "face": "left", "action": "nod", "at": "arms" },
+        { "who": "milo", "x": 140, "size": 0.8, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "flash": "arms",
+      "burst": { "at": "ran", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
