@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-12-waving-hands",
+  "title": "The Silent Applause",
+  "youtube": {
+    "title": "In our town, nobody claps at the school concert 👋🥹",
+    "description": "Send this to someone who always makes sure you feel seen. #shorts #story #kindness #community",
+    "tags": ["shorts", "story", "kindness", "community", "wholesome", "animation", "storytime", "town"]
+  },
+  "logline": "Milo the mailman tells how his whole town waves instead of clapping at the school concert, until he explains that young drummer Theo cannot hear, so the town cheers in the one way he can see.",
+  "comment": "Who cheers for you in a way only you notice? 🥹",
+  "hook": "NOBODY CLAPS AT THE CONCERT 👋",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["claps", "waves", "concert", "applause", "theo", "drums", "waving", "mailman"],
+  "cast": {
+    "milo": { "species": "bean", "color": "#69db7c", "name": "Milo" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "theo": { "species": "bean", "color": "#74c0fc", "name": "Theo" },
+    "mum": { "species": "bean", "color": "#f783ac", "name": "Theo's Mum" },
+    "neighbour": { "species": "bean", "color": "#ffd43b", "name": "Neighbour" },
+    "hands": { "emoji": "👋" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, nobody claps at the school concert. Everyone waves instead.",
+      "opens": "Why does everyone wave instead of clapping?",
+      "setting": "room",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "milo", "x": 300, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "hands", "x": 780, "size": 1.3, "action": "grow", "at": "waves" }
+      ],
+      "stickers": [{ "word": "waves", "emoji": "👋" }]
+    },
+    {
+      "id": "crowd",
+      "text": "I'm Milo, the mailman. Two hundred hands waved high, and not one clapped.",
+      "opens": "Was waving really worse than clapping?",
+      "setting": "room",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "crowd": { "who": "neighbour", "count": 24, "mood": "happy", "until": "clapped" },
+      "actors": [
+        { "who": "milo", "x": 250, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "stickers": [{ "word": "two", "emoji": "👋" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Waving? That's not applause. That's a bad goodbye.\"",
+      "opens": "Who was the waving really for?",
+      "setting": "room",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 760, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "applause" },
+        { "who": "milo", "x": 320, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "goodbye" }
+      ],
+      "stickers": [{ "word": "goodbye", "emoji": "👋" }]
+    },
+    {
+      "id": "theo",
+      "text": "The waving was for Theo, nine, on drums, playing his first solo.",
+      "opens": "Why would Theo need waving?",
+      "setting": "room",
+      "light": "day",
+      "focus": "theo",
+      "actors": [
+        { "who": "theo", "x": 420, "size": 0.8, "mood": "happy", "face": "right", "hold": "🥁", "action": "jump", "at": "solo" },
+        { "who": "mum", "x": 860, "mood": "happy", "face": "left" }
+      ],
+      "stickers": [{ "word": "drums", "emoji": "🥁" }]
+    },
+    {
+      "id": "silent",
+      "text": "Theo can't hear a sound. Clapping is silence to him, but waving he can see.",
+      "opens": "Who told the town about Theo's silence?",
+      "setting": "room",
+      "light": "day",
+      "focus": "theo",
+      "actors": [
+        { "who": "theo", "x": 400, "size": 0.8, "mood": "sad", "face": "right", "hold": "🥁", "changes": [{ "at": "waving", "mood": "happy" }] },
+        { "who": "hands", "x": 800, "size": 1.3, "action": "grow", "at": "waving" }
+      ],
+      "effects": ["vignette"],
+      "stickers": [{ "word": "silence", "emoji": "🤫" }]
+    },
+    {
+      "id": "note",
+      "text": "His mum told me. I carried one note to every house: \"Please wave. He needs to see you.\"",
+      "opens": "Would every house say yes?",
+      "setting": "city",
+      "light": "day",
+      "focus": "milo",
+      "speaker": "milo",
+      "actors": [
+        { "who": "milo", "x": 150, "toX": 600, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "mum", "x": 880, "mood": "sad", "face": "left", "action": "cry", "at": "mum" }
+      ],
+      "stickers": [{ "word": "note", "emoji": "✉️" }]
+    },
+    {
+      "id": "end",
+      "text": "Every house said yes, even the baker. Theo saw two hundred hands wave. That's how our town claps for him.",
+      "closes": "Our town waves instead of clapping because Theo cannot hear applause, and waving is how he sees his town cheer.",
+      "setting": "room",
+      "light": "gold",
+      "focus": "theo",
+      "speaker": "milo",
+      "catchphrase": "before",
+      "crowd": { "who": "neighbour", "count": 24, "mood": "happy", "until": "wave" },
+      "actors": [
+        { "who": "theo", "x": 540, "size": 0.8, "mood": "happy", "face": "right", "hold": "🥁", "action": "nod", "at": "saw" },
+        { "who": "milo", "x": 200, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" }
+      ],
+      "flash": "wave",
+      "burst": { "at": "claps", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
