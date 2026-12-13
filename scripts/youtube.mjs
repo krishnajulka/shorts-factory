@@ -132,8 +132,13 @@ const accessToken = async () => {
 // full-screen render (<id>.ig.mp4, the Instagram version), the rest as the
 // split screen. A story's "youtubeLayout": "full" | "split" overrides it.
 const TEST_START = "2026-12-04";
+// Reach plan 2026-12-13: full screen kept as well as split screen (median 1,048 views and
+// 52% stayed vs 1,013 and 49% since Dec 4), and the strange thing has to fill the first
+// frame, so every story from 2026-12-14 goes up full screen.
+const REACH_START = "2026-12-14";
 const layoutFor = (story) => {
   if (story.youtubeLayout === "full" || story.youtubeLayout === "split") return story.youtubeLayout;
+  if (story.id && story.id >= REACH_START) return "full";
   if (!story.id || story.id < TEST_START) return "split";
   const ids = readdirSync(join(root, "stories"))
     .filter((f) => f.endsWith(".json") && f.slice(0, -5) >= TEST_START && f.slice(0, -5) < story.id).length;
@@ -173,6 +178,22 @@ const publicTimes = async (token) => {
     .sort((a, b) => a - b);
 };
 
+// Evening test (reach plan 2026-12-13): 8 PM IST has never been tried as one of the
+// day's first three Shorts. From cfg.eveningTest.from to .to (IST dates), the 3rd Short
+// of an IST day waits for 8 PM IST (14:30 UTC, morning in the US). Never moves a Short
+// earlier, and does nothing outside those dates or once 8 PM has passed.
+const IST = 5.5 * 3600e3;
+const eveningSlot = (times, cfg, at) => {
+  const test = cfg.eveningTest;
+  if (!test?.from || !test?.to) return at;
+  const date = new Date(at + IST).toISOString().slice(0, 10);
+  if (date < test.from || date > test.to) return at;
+  const dayStart = Date.parse(`${date}T00:00:00Z`) - IST;
+  const eight = dayStart + 20 * 3600e3;
+  const before = times.filter((t) => t >= dayStart && t < at).length;
+  return before === 2 && at < eight ? eight : at;
+};
+
 // The earliest moment a new Short may go public without breaking the daily cap.
 // Returns null when it can go out right now.
 const nextSlot = (times, cfg, now = Date.now()) => {
@@ -184,6 +205,7 @@ const nextSlot = (times, cfg, now = Date.now()) => {
   if (last !== undefined) at = Math.max(at, last + gap);
   // With the new Short, no 24-hour window may hold more than `max` of them.
   if (times.length >= max) at = Math.max(at, times[times.length - max] + day);
+  at = eveningSlot(times, cfg, at);
   return at - now < 120e3 ? null : new Date(Math.ceil(at / 60e3) * 60e3);
 };
 

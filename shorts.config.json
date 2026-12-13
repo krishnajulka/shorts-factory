@@ -7,7 +7,11 @@
     "maxPerDay": 3,
     "minGapHours": 4,
     "followLine": "🗣️ A new story from Yapton every day. Follow so you don't miss tomorrow's.",
-    "seriesPlaylistId": ""
+    "seriesPlaylistId": "",
+    "eveningTest": {
+      "from": "2026-12-14",
+      "to": "2026-12-20"
+    }
   },
   "instagram": {
     "maxPerDay": 2,

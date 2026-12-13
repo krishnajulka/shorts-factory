@@ -15,6 +15,51 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-13: THE REACH RULES (overrides everything below)
+
+**Why:** the YouTube Analytics snapshot (`stories/ANALYTICS.md`, Nov 15 to Dec 10) shows
+every healthy Short stopping between 850 and 1,253 views: YouTube's first test audience.
+Nothing we varied moved it (format, "What if you" vs townsperson stories, hour, 1st to 3rd
+upload of the day). About half the viewers swipe away in the first second, viewers watch
+59% on average, and there were 5 shares in 28 days. To be shown past the test audience, a
+Short has to clearly win the first second, get rewatched and get sent to someone. The
+owner said "make our reach more, do whatever you can". These rules apply to every story
+from **2026-12-14** and the validator enforces 1 to 5 (`node scripts/make.mjs <story> --check`).
+Everything in the 2026-12-12 section still holds (Pip of Yapton, ~45 s, follow card,
+3 a day) except where this section changes it.
+
+1. **The first words are the rule. No lead-in.** No "In our town", "In Yapton", "What if"
+   or "I'm Pip" before it. The first sentence states the strange rule as a fact, 10 words
+   or fewer, ending with "." or "!": "Nobody here throws away a single shoe." Pip and
+   Yapton come in scene 2 ("I'm Pip, Yapton's mailman.").
+2. **The strange thing is already happening at frame 0.** In scene 1, an actor other than
+   Pip moves from the very first frame: an `action` that isn't idle or enter, with no
+   `at` (the shoe floats, the step glows and spins, the letters fly). Pip walking in is
+   not enough. The hook card still shows the rule.
+3. **Loop ending.** The last line stops on unfinished words that run straight into the
+   first line when the Short restarts: "...No shoe here is ever alone, and that is why…"
+   → "Nobody here throws away a single shoe." End on one of: that's why, that is why,
+   which is why, because, ever since, so now, so, and so (no full stop). No catchphrase
+   on the last scene. A rewatch counts as more than 100% watched, which the feed rewards.
+   (This replaces the 2026-11-29 "no loop" rule for these stories.)
+4. **A reason to send it.** Each rule is about a kind of person everyone knows (the friend
+   who is always late, the neighbour who keeps everything, the mum who never sits down).
+   The description starts "Send this to ..." and names that person. `"comment"` asks
+   "Who do you know who would ...?" (it must start with "Who" and be a question).
+5. **The title is the question the Short answers, in plain searchable words.** It ends
+   with "?", uses the rule's key word and doesn't start with "In our town" or "What if":
+   "Why does nobody here throw away a single shoe? 👟".
+6. **Full screen on YouTube.** From 2026-12-14 the upload script always uses the
+   full-screen render (`<id>.ig.mp4`): it kept as well as split screen (52% vs 49% stayed
+   since Dec 4) and gives the strange first picture the whole screen.
+7. **8 PM IST test, Dec 14 to 20.** The upload script schedules the 3rd Short of each IST
+   day for 8 PM IST (14:30 UTC, morning in the US, our biggest audience) instead of
+   posting it at once. Posting never stops: it goes up private and YouTube publishes it at
+   8 PM. Set in `shorts.config.json` (`youtube.eveningTest`).
+
+Judge on 2026-12-20 together with the 45 s test: stayed %, avg % watched (aim for 70%+,
+over 100% means rewatches), shares and views of the 8 PM Shorts vs the 4:30 PM ones.
+
 ## OWNER DECISION 2026-12-12: THE GROWTH PLAN (overrides everything below)
 
 **Why:** after 132 Shorts the channel converts viewers to subscribers at a normal rate

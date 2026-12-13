@@ -35,6 +35,15 @@ const SFX = ["vineBoom", "recordScratch", "animeWow", "yippee", "bruh", "omgHell
 const GROWTH_START = "2026-12-13";
 const GROWTH_WORDS = [135, 160];
 const isGrowthStory = (story) => /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= GROWTH_START;
+// Reach plan 2026-12-13 (owner: "make our reach more, do whatever you can"): every
+// healthy Short stops at YouTube's first test audience (850-1,253 views) and half the
+// viewers swipe away in the first second. From this date: the rule itself is the first
+// thing said (no "In our town" lead-in), the strange thing is already moving at frame 0,
+// the last line runs straight back into the first, and the title is a searchable question.
+const REACH_START = "2026-12-14";
+const isReachStory = (story) => /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= REACH_START;
+// Unfinished last words that run straight back into the first line when the Short loops.
+const LOOP_ENDS = ["that's why", "that is why", "which is why", "and why", "because", "ever since", "so now", "so", "and so"];
 
 // Returns a list of human-readable problems; empty means the story is valid.
 const validate = (story) => {
@@ -60,6 +69,8 @@ const validate = (story) => {
   // Retention: an on-screen hook from frame 0, a short first line, a short Short.
   need(typeof story.hook === "string" && story.hook.length >= 8 && story.hook.length <= 40, "hook (on-screen text for the first 3s) is required, 8-40 characters");
   const firstLine = (story.scenes?.[0]?.text ?? "").split(/[.!?]/)[0].split(/\s+/).filter(Boolean).length;
+  const reach = isReachStory(story);
+  if (reach) need(firstLine <= 10, `the first sentence of scene 1 must be 10 words or fewer (has ${firstLine}): it is the rule, said in under 2 seconds`);
   need(firstLine <= 12, `the first sentence of scene 1 must be 12 words or fewer (has ${firstLine}) — the hook has to land in under 2.5 seconds`);
   const firstScene = (story.scenes?.[0]?.text ?? "").split(/\s+/).filter(Boolean).length;
   need(firstScene <= 16, `scene 1 must be 16 words or fewer (has ${firstScene}) — cut to scene 2 within ~3 s so the opening never sits still`);
@@ -85,7 +96,11 @@ const validate = (story) => {
   // for "What if"). Odd day of the month = "What if ...?", even day = "In my town, ...".
   const isWhatIf = /^what if\b/i.test(firstSentence) && firstSentence.endsWith("?");
   const isMyTown = /^in (my|our) town\b/i.test(firstSentence);
-  need(isWhatIf || isMyTown, `the first sentence must be a "What if ...?" question or start "In our town, ..." (has "${firstSentence}")`);
+  if (reach) {
+    // Reach plan 2026-12-13: no lead-in. The first words ARE the strange rule.
+    need(!/^(in (our|my|this) town|in yapton|here in yapton|what if|i'm pip|i am pip|hi\b|hey\b)/i.test(firstSentence), `start with the strange rule itself, no lead-in (no "In our town", "In Yapton", "What if" or "I'm Pip"): e.g. "Nobody here throws away a single shoe." (has "${firstSentence}")`);
+    need(/[.!]$/.test(firstSentence), `the first sentence states the rule as a fact and ends with "." or "!" (has "${firstSentence}")`);
+  } else need(isWhatIf || isMyTown, `the first sentence must be a "What if ...?" question or start "In our town, ..." (has "${firstSentence}")`);
   const day = Number(String(story.id ?? "").slice(8, 10));
   // Owner decision 2026-12-11: the "In our town" series. Every Short opens on a strange
   // town rule ("In our town, no one ... because ...") and is told by the channel's one
@@ -94,7 +109,7 @@ const validate = (story) => {
   const PUBLISHED_BEFORE_SERIES = ["2026-12-11-six-minutes", "2026-12-11-skateboard-mum"];
   const ourTown = /^20/.test(String(story.id ?? "")) && String(story.id) >= "2026-12-11" && !PUBLISHED_BEFORE_SERIES.includes(story.id);
   if (ourTown) {
-    need(/^in our town,/i.test(firstSentence), `open with "In our town, ..." and the town's strange rule (has "${firstSentence}")`);
+    if (!reach) need(/^in our town,/i.test(firstSentence), `open with "In our town, ..." and the town's strange rule (has "${firstSentence}")`);
     // Growth plan 2026-12-12: the mailman is Pip of Yapton from 2026-12-13 (same look,
     // new name: another growing channel's strange-rule-town lead is also called Milo).
     const [key, name] = growth ? ["pip", "Pip"] : ["milo", "Milo"];
@@ -121,6 +136,25 @@ const validate = (story) => {
     const opener = story.scenes?.[0] ?? {};
     const moves = (opener.actors ?? []).some((a) => (a.action && a.action !== "idle" && (!a.at || firstWords.has(clean(a.at)))) || (a.changes ?? []).some((c) => firstWords.has(clean(c.at))));
     need(moves, `scene 1: something must visibly happen while the rule is said: give an actor an "action" (not idle) with no "at" or with "at" on a word of the first sentence`);
+    if (reach) {
+      // Reach plan 2026-12-13: the strange thing is already happening at frame 0, not
+      // only Pip walking in. Another actor moves from the very first frame (no "at").
+      const strange = (opener.actors ?? []).some((a) => a.who !== "pip" && a.action && !["idle", "enter"].includes(a.action) && !a.at);
+      need(strange, `scene 1: the strange thing must already be happening at frame 0: give an actor other than Pip an "action" (not idle or enter) with NO "at", e.g. the shoe "float" or "spin"`);
+      // Searchable title: the question the Short answers, in plain words.
+      const title = String(story.youtube?.title ?? "");
+      need(/\?/.test(title) && !/^(in (our|my) town|what if)/i.test(title), `the YouTube title is the question the Short answers, in plain searchable words, ending with "?": e.g. "Why does nobody here throw away a single shoe? 👟" (has "${title}")`);
+      need([...keyWords(title)].some((w) => ruleWords.has(w)), `the YouTube title must use the rule's own key word from the first sentence, so people searching for it find it`);
+      // Shares: the description sends it to a kind of person, the comment asks who.
+      need(/^send this to /i.test(String(story.youtube?.description ?? "")), `the description starts "Send this to ..." and names the kind of person the rule is about, e.g. "Send this to the friend who always loses one sock."`);
+      need(/^who\b/i.test(String(story.comment ?? "").trim()) && /\?/.test(String(story.comment ?? "")), `"comment" asks who the viewer knows, e.g. "Who do you know who would break this rule first? 👟"`);
+      // Loop: the last line is unfinished and runs straight back into the first line.
+      const last = story.scenes?.at(-1) ?? {};
+      const ending = String(last.text ?? "").trim().toLowerCase().replace(/["”'’]+$/, "").replace(/(\.\.\.|…|—|-|,)$/, "").trim();
+      const endsOpen = !/[.!?]$/.test(ending) && LOOP_ENDS.some((e) => ending.endsWith(` ${e}`) || ending === e);
+      need(endsOpen, `loop ending: the last line stops on unfinished words that run straight into the first line when the Short restarts, e.g. "...and that's why…" before "Nobody here throws away a single shoe." End on one of: ${LOOP_ENDS.join(", ")} (no full stop)`);
+      need(last.catchphrase === undefined, `loop ending: no catchphrase on the last scene, so the Short restarts straight into the rule`);
+    }
     need(typeof story.followCard === "string" && story.followCard.length >= 8 && story.followCard.length <= 40 && /follow/i.test(story.followCard), `"followCard" is required (8-40 characters with FOLLOW), shown over the last 1.5 s: e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"`);
   }
   if (String(story.id ?? "") >= "2026-12-05" && day && !ourTown) {
@@ -135,7 +169,7 @@ const validate = (story) => {
   // never a repeat of the opening.
   const lastText = (story.scenes?.at(-1)?.text ?? "").toLowerCase();
   const openingWords = firstSentence.toLowerCase().replace(/^(what if|in (my|our) town,?)\s+/, "").split(/\s+/).slice(0, 4).join(" ");
-  need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
+  if (!reach) need(!openingWords || !lastText.includes(openingWords), "the last scene repeats the opening (a loop): end on the final punchline instead");
   // Owner decision 2026-12-11: show what the line says as a real, smooth action,
   // never a vibrating character. A line about falling needs a body that falls; a
   // line about crying needs tears. "shake" is only for a "no" head-shake.
