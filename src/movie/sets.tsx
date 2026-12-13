@@ -138,6 +138,7 @@ export const FENCE_SHOES = Array.from({ length: 34 }).map((_, i) => ({
   phase: random(`fp${i}`) * 6.28,
 }));
 export const TAKEN_SHOE = 21;
+FENCE_SHOES[TAKEN_SHOE] = { ...FENCE_SHOES[TAKEN_SHOE], color: "#7b4a2a", left: false, boot: true };
 
 export const Fence: React.FC<{ frame: number; mood: Mood; taken?: number; wind?: number }> = ({ frame, mood, taken, wind = 1 }) => {
   const wood = mood === "day" ? "#a0673b" : "#6b4430";
@@ -251,5 +252,73 @@ export const Houses: React.FC<{ open: number }> = ({ open }) => (
         </g>
       );
     })}
+  </g>
+);
+
+// Morning fog drifting across the shot.
+export const Fog: React.FC<{ frame: number; amount?: number }> = ({ frame, amount = 1 }) => (
+  <g opacity={0.55 * amount}>
+    {Array.from({ length: 7 }).map((_, i) => {
+      const x = ((i * 520 + frame * (1.2 + (i % 3) * 0.5)) % (WORLD_W + 1200)) - 600;
+      return <ellipse key={i} cx={x} cy={GROUND - 200 - (i % 4) * 160} rx={520} ry={110} fill="#e8e4f0" opacity={0.5} />;
+    })}
+  </g>
+);
+
+// A crutch leaning under someone's arm, base at (x, GROUND).
+export const Crutch: React.FC<{ x: number; y?: number; tilt?: number }> = ({ x, y = GROUND, tilt = -8 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${tilt})`}>
+    <rect x={-7} y={-300} width={14} height={300} rx={6} fill="#c9c2b8" stroke="#15121c" strokeWidth={5} />
+    <rect x={-34} y={-312} width={68} height={22} rx={10} fill="#5a5a6e" stroke="#15121c" strokeWidth={5} />
+    <rect x={-20} y={-180} width={40} height={14} rx={6} fill="#5a5a6e" stroke="#15121c" strokeWidth={4} />
+  </g>
+);
+
+// Flashback: the old mill, with its wheel turning.
+export const Mill: React.FC<{ frame: number }> = ({ frame }) => (
+  <g>
+    <rect x={-400} y={-400} width={WORLD_W + 800} height={GROUND + 400} fill="#d9c9a3" />
+    <rect x={-400} y={GROUND - 30} width={WORLD_W + 800} height={900} fill="#8f7a55" />
+    <rect x={800} y={GROUND - 760} width={800} height={760} fill="#a86b45" stroke="#15121c" strokeWidth={8} />
+    <polygon points={`760,${GROUND - 760} 1200,${GROUND - 1040} 1640,${GROUND - 760}`} fill="#6e3b2a" stroke="#15121c" strokeWidth={8} />
+    <text x={1200} y={GROUND - 640} fontSize={70} fontWeight={900} textAnchor="middle" fill="#fbeec1" fontFamily="Montserrat">
+      YAPTON MILL
+    </text>
+    <g transform={`translate(1760 ${GROUND - 300}) rotate(${frame * 2})`}>
+      <circle r={280} fill="none" stroke="#15121c" strokeWidth={14} />
+      {Array.from({ length: 8 }).map((_, i) => (
+        <rect key={i} x={-14} y={-280} width={28} height={280} fill="#7a5233" stroke="#15121c" strokeWidth={4} transform={`rotate(${i * 45})`} />
+      ))}
+    </g>
+    <rect x={1080} y={GROUND - 330} width={240} height={330} fill="#3b2a24" stroke="#15121c" strokeWidth={6} />
+  </g>
+);
+
+// The shoe shop window: pairs only.
+export const ShoeShop: React.FC = () => (
+  <g>
+    <rect x={-400} y={-400} width={WORLD_W + 800} height={GROUND + 400} fill="#f6e7d0" />
+    <rect x={-400} y={GROUND - 30} width={WORLD_W + 800} height={900} fill="#c9b79c" />
+    <rect x={600} y={GROUND - 900} width={1200} height={900} fill="#2f6f73" stroke="#15121c" strokeWidth={8} />
+    <text x={1200} y={GROUND - 790} fontSize={84} fontWeight={900} textAnchor="middle" fill="#ffe8b8" fontFamily="Montserrat">
+      SHOES
+    </text>
+    <rect x={680} y={GROUND - 720} width={1040} height={560} rx={12} fill="#cfeaf2" stroke="#15121c" strokeWidth={8} />
+    {[0, 1, 2].map((k) => (
+      <g key={k} transform={`translate(${830 + k * 370} ${GROUND - 330})`}>
+        <g transform="translate(-50 0)">
+          <Shoe color={["#e63946", "#457b9d", "#8d6e63"][k]} s={0.8} left />
+        </g>
+        <g transform="translate(50 0)">
+          <Shoe color={["#e63946", "#457b9d", "#8d6e63"][k]} s={0.8} />
+        </g>
+      </g>
+    ))}
+    <g transform={`translate(1200 ${GROUND - 560}) rotate(-5)`}>
+      <rect x={-230} y={-60} width={460} height={110} rx={12} fill="#fff6d9" stroke="#c0392b" strokeWidth={8} />
+      <text x={0} y={18} fontSize={58} fontWeight={900} textAnchor="middle" fill="#c0392b" fontFamily="Montserrat">
+        PAIRS ONLY
+      </text>
+    </g>
   </g>
 );

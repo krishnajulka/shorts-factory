@@ -202,6 +202,11 @@ export const Fry: React.FC<{ x?: number; y?: number; rot?: number; s?: number }>
 export const Item: React.FC<{ item: string; size?: number }> = ({ item, size = 90 }) =>
   item === "fry" ? (
     <Fry s={size / 120} />
+  ) : item === "chefhat" ? (
+    <g transform={`translate(0 ${size * 0.25}) scale(${size / 90})`}>
+      <rect x={-34} y={-24} width={68} height={26} rx={6} fill="#ffffff" stroke="#15121c" strokeWidth={5} />
+      <path d="M-34,-22 C-58,-30 -54,-74 -24,-66 C-20,-96 20,-96 24,-66 C54,-74 58,-30 34,-22 Z" fill="#ffffff" stroke="#15121c" strokeWidth={5} strokeLinejoin="round" />
+    </g>
   ) : (
     <text x={0} y={size * 0.35} fontSize={size} textAnchor="middle">
       {item}

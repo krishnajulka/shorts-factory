@@ -1,8 +1,8 @@
 {
   "id": "movie-test-lone-shoes",
-  "title": "The Fence of Lone Shoes",
+  "title": "The Fence of Lone Shoes (movie test)",
   "youtube": {
-    "title": "In our town, nobody ever throws away a single shoe \ud83d\udc5f\ud83e\udd79",
+    "title": "In our town, nobody ever throws away a single shoe 👟🥹",
     "description": "Send this to someone who makes sure nobody gets left behind. #shorts #story #kindness #yapton",
     "tags": [
       "shorts",
@@ -16,9 +16,9 @@
     ]
   },
   "logline": "Pip the mailman tells how his town keeps every single shoe on a fence by law, until he watches two neighbours swap one shoe each: they each have only one foot, and shops only sell pairs.",
-  "comment": "Who helped you when you were missing something small? \ud83e\udd79",
-  "hook": "NOBODY THROWS AWAY ONE SHOE \ud83d\udc5f",
-  "followCard": "FOLLOW FOR TOMORROW'S STORY \ud83d\udde3\ufe0f",
+  "comment": "Who helped you when you were missing something small? 🥹",
+  "hook": "NOBODY THROWS AWAY ONE SHOE 👟",
+  "followCard": "FOLLOW FOR TOMORROW'S STORY 🗣️",
   "narrator": "liam",
   "voice": "Microsoft Zira Desktop",
   "rate": 0,
@@ -29,10 +29,12 @@
     "shoes",
     "fence",
     "king",
+    "yap",
+    "secret",
     "pairs",
-    "foot",
-    "swap",
-    "baker"
+    "boot",
+    "sneaker",
+    "yapper"
   ],
   "cast": {
     "pip": {
@@ -59,169 +61,89 @@
       "species": "bean",
       "color": "#f783ac",
       "name": "Nina"
-    },
-    "shoe": {
-      "emoji": "\ud83d\udc5f"
     }
   },
   "scenes": [
     {
-      "id": "hook",
-      "text": "In our town, nobody ever throws away a single shoe. The king made it law.",
-      "opens": "Where do all the old shoes go?",
+      "id": "rule",
+      "text": "Every lone shoe in Yapton must hang on one fence. Bin one, and you owe the king a gold coin.",
       "setting": "city",
       "light": "day",
       "focus": "pip",
-      "speaker": "pip",
-      "catchphrase": "after",
-      "actors": [
-        {
-          "who": "pip",
-          "x": 150,
-          "toX": 380,
-          "mood": "shock",
-          "face": "right",
-          "hat": "\ud83e\udde2",
-          "hold": "\u2709\ufe0f",
-          "action": "enter"
-        },
-        {
-          "who": "shoe",
-          "x": 800,
-          "size": 1.3,
-          "action": "grow",
-          "at": "shoe"
-        }
-      ],
-      "stickers": [
-        {
-          "word": "law",
-          "emoji": "\ud83d\udcdc"
-        }
-      ]
+      "actors": [],
+      "catchphrase": "after"
     },
     {
-      "id": "fence",
-      "text": "I'm Pip, Yapton's mailman. Old shoes hang by the hundreds on the fence by the square.",
-      "opens": "Who would want hundreds of old shoes?",
+      "id": "pip",
+      "text": "I'm Pip, the mailman, and the biggest yapper in town. Tell me a secret, and the whole town knows by lunch.",
       "setting": "city",
       "light": "day",
       "focus": "pip",
-      "speaker": "pip",
-      "actors": [
-        {
-          "who": "pip",
-          "x": 220,
-          "toX": 520,
-          "mood": "happy",
-          "face": "right",
-          "hat": "\ud83e\udde2",
-          "hold": "\u2709\ufe0f"
-        },
-        {
-          "who": "shoe",
-          "x": 820,
-          "size": 1.4
-        }
-      ],
-      "stickers": [
-        {
-          "word": "hundreds",
-          "emoji": "\ud83d\udc5f"
-        }
-      ]
+      "actors": []
     },
     {
-      "id": "mock",
-      "text": "The baker snorted, \"Who would want old shoes? Nobody wears just one!\"",
-      "opens": "Did anybody really wear just one shoe?",
+      "id": "baker",
+      "text": "The baker laughed at the fence. \"Who on earth needs one old shoe?\"",
       "setting": "city",
       "light": "day",
-      "focus": "baker",
-      "actors": [
-        {
-          "who": "baker",
-          "x": 760,
-          "mood": "smug",
-          "face": "left",
-          "hat": "\ud83d\udc68\u200d\ud83c\udf73",
-          "action": "shake",
-          "at": "nobody"
-        },
-        {
-          "who": "pip",
-          "x": 300,
-          "mood": "happy",
-          "face": "right",
-          "hat": "\ud83e\udde2",
-          "hold": "\u2709\ufe0f"
-        }
-      ]
+      "focus": "pip",
+      "actors": []
     },
     {
       "id": "ode",
-      "text": "Somebody did wear one. Thursday at dusk, old Mr. Ode took a single left shoe from the fence.",
-      "opens": "Where was Mr. Ode taking that one shoe?",
+      "text": "One foggy Thursday, old Mr. Ode limped to the fence and slipped a brown boot under his coat.",
       "setting": "city",
-      "light": "dusk",
-      "focus": "ode",
-      "speaker": "pip",
-      "actors": [
-        {
-          "who": "pip",
-          "x": 160,
-          "size": 0.9,
-          "mood": "shock",
-          "face": "right",
-          "hat": "\ud83e\udde2",
-          "action": "turn",
-          "at": "took"
-        },
-        {
-          "who": "ode",
-          "x": 900,
-          "toX": 640,
-          "mood": "happy",
-          "face": "left",
-          "hold": "\ud83d\udc5f"
-        }
-      ]
+      "light": "day",
+      "focus": "pip",
+      "actors": []
     },
     {
-      "id": "nina",
-      "text": "He hurried to young Nina's door with the shoe. She handed him a right shoe, and they swapped, grinning.",
-      "opens": "Why did two neighbours swap single shoes?",
+      "id": "door",
+      "text": "I followed him to Nina's blue door. She opened it on one crutch, holding a red sneaker.",
       "setting": "city",
-      "light": "dusk",
-      "focus": "nina",
-      "speaker": "pip",
-      "actors": [
-        {
-          "who": "ode",
-          "x": 250,
-          "toX": 450,
-          "mood": "happy",
-          "face": "right",
-          "hold": "\ud83d\udc5f"
-        },
-        {
-          "who": "nina",
-          "x": 760,
-          "mood": "happy",
-          "face": "left",
-          "hold": "\ud83d\udc5f",
-          "action": "nod",
-          "at": "swapped"
-        },
-        {
-          "who": "pip",
-          "x": 100,
-          "size": 0.7,
-          "mood": "happy",
-          "face": "right",
-          "hat": "\ud83e\udde2"
-        }
-      ]
+      "light": "day",
+      "focus": "pip",
+      "actors": []
+    },
+    {
+      "id": "swap",
+      "text": "They swapped without a word. A right boot for her. A left sneaker for him.",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "actors": []
+    },
+    {
+      "id": "why",
+      "text": "Mr. Ode lost his right leg at the mill. Nina was born without a left foot. Shops only sell pairs.",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "actors": []
+    },
+    {
+      "id": "king",
+      "text": "The king made that law for them years ago, and never told anyone why.",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "actors": []
+    },
+    {
+      "id": "yap",
+      "text": "My mouth was already opening. \"Yap, yap...\" Then I saw them laughing together.",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "actors": []
+    },
+    {
+      "id": "end",
+      "text": "For once, the biggest yapper in Yapton kept a secret. And that's why",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "actors": []
     }
   ]
 }

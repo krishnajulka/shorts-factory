@@ -3,10 +3,10 @@ import { loadFont } from "@remotion/fonts";
 import React from "react";
 import { AbsoluteFill, CalculateMetadataFunction, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Captions } from "../engine/Captions";
-import { CharacterView, ToonDefs } from "../engine/characters";
+import { CharacterView, ToonDefs, characterHeight } from "../engine/characters";
 import { cue } from "../engine/SceneView";
 import { Character, Mood, RenderScene, RenderStory } from "../engine/types";
-import { Bakery, Cobbles, FENCE_SHOES, Fence, GROUND, Houses, LampPost, NINA_DOOR_X, Notice, Shoe, Sky, Skyline, TAKEN_SHOE } from "./sets";
+import { Bakery, Cobbles, Crutch, FENCE_SHOES, Fence, Fog, GROUND, Houses, LampPost, Mill, NINA_DOOR_X, Notice, Shoe, ShoeShop, Sky, Skyline, TAKEN_SHOE } from "./sets";
 
 // MOVIE TEST (not used by the posting pipeline). The lone-shoes opening as a
 // short animated film: a drawn set for each place, a moving camera, close-ups
@@ -18,16 +18,18 @@ loadFont({ family: "Montserrat", url: staticFile("fonts/montserrat-latin.woff2")
 loadFont({ family: captionFont, url: staticFile("fonts/LuckiestGuy-Regular.ttf"), weight: "400" });
 
 const TAIL = 0.35; // seconds of picture after each line before the cut
+const CATCHPHRASE = 1.15; // "Yap! Yap! YAP!" (public/sfx/catchphrase.wav, 0.96 s) plus a beat
+const sceneSeconds = (s: RenderScene) => s.duration + TAIL + (s.catchphrase === "after" ? CATCHPHRASE : 0);
 
 export const movieMetadata: CalculateMetadataFunction<{ story: RenderStory }> = ({ props }) => ({
-  durationInFrames: Math.ceil(props.story.scenes.reduce((n, s) => n + s.duration + TAIL, 0) * FPS) + FPS,
+  durationInFrames: Math.ceil(props.story.scenes.reduce((n, s) => n + sceneSeconds(s), 0) * FPS) + FPS,
 });
 
 type Cam = { x: number; y: number; z: number };
 const lerpCam = (a: Cam, b: Cam, p: number): Cam => ({ x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p, z: a.z + (b.z - a.z) * p });
 const ease = (t: number, from: number, to: number) => interpolate(t, [from, to], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
 
-type Shot = { cam: Cam; set: React.ReactNode; actors: React.ReactNode; fx?: React.ReactNode; shake?: number; warm?: boolean };
+type Shot = { cam: Cam; set: React.ReactNode; actors: React.ReactNode; fx?: React.ReactNode; shake?: number; warm?: boolean; grey?: boolean; sepia?: boolean };
 type Ctx = { t: number; dur: number; frame: number; scene: RenderScene; cast: Record<string, Character>; at: (word: string, fallback: number) => number };
 
 const Square: React.FC<{ mood: "day" | "dusk"; frame: number; taken?: number; wind?: number }> = ({ mood, frame, taken, wind }) => (
@@ -61,49 +63,93 @@ const who = (ctx: Ctx, id: string, x: number, o: { s?: number; flip?: boolean; m
 
 // One function per line of the story: where the camera is, what's on set,
 // and who moves, at `t` seconds into that line.
+const pipHead = (c: Ctx, s = 1.5) => GROUND - characterHeight(c.cast.pip) * s * 0.8;
+
+const Bubble: React.FC<{ x: number; y: number; p: number; text: string }> = ({ x, y, p, text }) =>
+  p <= 0 ? null : (
+    <g transform={`translate(${x} ${y}) scale(${Math.min(1, p * 3)})`}>
+      <ellipse cx={0} cy={0} rx={90} ry={66} fill="#fff" stroke="#15121c" strokeWidth={6} />
+      <polygon points="-20,50 10,58 -30,100" fill="#fff" stroke="#15121c" strokeWidth={6} />
+      <text x={0} y={22} fontSize={64} fontWeight={900} textAnchor="middle" fill="#e63946" fontFamily="Montserrat">
+        {text}
+      </text>
+    </g>
+  );
+
 const SHOTS: Record<string, (c: Ctx) => Shot> = {
-  // "In our town, nobody ever throws away a single shoe. The king made it law."
-  hook: (c) => {
-    const king = c.at("king", c.dur * 0.6);
-    if (c.t < king) {
-      // Opens on one shoe already swinging, then pulls back to the whole fence.
-      const sh = FENCE_SHOES[12];
-      const p = ease(c.t, 0.2, king);
-      const walk = interpolate(c.t, [0.6, king], [-150, 520], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // "Every lone shoe in Yapton must hang on one fence. Bin one, and you owe the king a gold coin." + Yap! Yap! YAP!
+  rule: (c) => {
+    const bin = c.at("bin", c.dur * 0.5);
+    if (c.t >= c.dur) {
+      // The catchphrase: Pip, close up, right in the lens.
       return {
-        cam: lerpCam({ x: sh.x, y: sh.y - 20, z: 3.4 }, { x: 1150, y: 1080, z: 1.0 }, p),
-        set: <Square mood="day" frame={c.frame} wind={1.6} />,
-        actors: who(c, "pip", walk, { hat: "🧢", hold: "✉️", mood: "shock", step: c.frame / 14, s: 1.4 }),
+        cam: lerpCam({ x: 640, y: pipHead(c) + 40, z: 3.0 }, { x: 640, y: pipHead(c) + 30, z: 3.4 }, ease(c.t, c.dur, c.dur + 1)),
+        set: <Square mood="day" frame={c.frame} />,
+        actors: who(c, "pip", 640, { hat: "🧢", hold: "✉️", mood: "happy", talk: true }),
+        shake: 5,
       };
     }
-    // Cut: push in on the king's notice.
-    const p = ease(c.t, king, c.dur + TAIL);
+    if (c.t < bin) {
+      // Opens on one shoe already swinging, then pulls back to the whole fence.
+      const sh = FENCE_SHOES[12];
+      return {
+        cam: lerpCam({ x: sh.x, y: sh.y - 20, z: 3.4 }, { x: 1150, y: 1080, z: 1.0 }, ease(c.t, 0.1, bin)),
+        set: <Square mood="day" frame={c.frame} wind={1.6} />,
+        actors: who(c, "pip", interpolate(c.t, [0.4, bin], [-150, 640], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }), { hat: "🧢", hold: "✉️", step: c.frame / 14, s: 1.4 }),
+      };
+    }
+    // Cut: the king's notice, and a gold coin spinning in.
+    const coin = c.at("coin", c.dur * 0.85);
+    const q = ease(c.t, coin - 0.4, coin);
     return {
-      cam: lerpCam({ x: 1830, y: GROUND - 520, z: 2.2 }, { x: 1830, y: GROUND - 540, z: 2.8 }, p),
+      cam: lerpCam({ x: 1830, y: GROUND - 520, z: 2.2 }, { x: 1830, y: GROUND - 540, z: 2.8 }, ease(c.t, bin, c.dur)),
       set: <Square mood="day" frame={c.frame} />,
-      actors: null,
-      shake: c.t - king < 0.25 ? 6 : 0,
+      actors: (
+        <g transform={`translate(${1830 + 150 - q * 40} ${GROUND - 380 - q * 60}) scale(${Math.abs(Math.cos(c.frame / 4)) * q} ${q})`}>
+          <circle r={56} fill="#ffd23f" stroke="#b8860b" strokeWidth={8} />
+          <text y={22} fontSize={60} fontWeight={900} textAnchor="middle" fill="#b8860b" fontFamily="Montserrat">
+            1
+          </text>
+        </g>
+      ),
+      shake: c.t - bin < 0.25 ? 6 : 0,
     };
   },
-  // "I'm Pip, Yapton's mailman. Old shoes hang by the hundreds on the fence by the square."
-  fence: (c) => {
-    const old = c.at("old", c.dur * 0.45);
-    const p = ease(c.t, old - 0.2, c.dur + TAIL);
+  // "I'm Pip, the mailman, and the biggest yapper in town. Tell me a secret, and the whole town knows by lunch."
+  pip: (c) => {
+    const whole = c.at("whole", c.dur * 0.6);
+    if (c.t < whole) {
+      return {
+        cam: lerpCam({ x: 640, y: GROUND - 260, z: 2.3 }, { x: 640, y: GROUND - 280, z: 1.9 }, ease(c.t, 0, whole)),
+        set: <Square mood="day" frame={c.frame} />,
+        actors: who(c, "pip", 640, { hat: "🧢", hold: "✉️", mood: "smug", talk: true }),
+      };
+    }
+    // Cut wide: the news jumps from neighbour to neighbour.
+    const p = (k: number) => ease(c.t, whole + k * 0.35, whole + k * 0.35 + 0.2);
     return {
-      // Medium shot on Pip, then the camera slides along the fence.
-      cam: lerpCam({ x: 560, y: GROUND - 260, z: 2.1 }, { x: 1500, y: GROUND - 300, z: 1.45 }, p),
+      cam: lerpCam({ x: 1200, y: GROUND - 420, z: 1.15 }, { x: 1250, y: GROUND - 400, z: 1.25 }, ease(c.t, whole, c.dur + TAIL)),
       set: <Square mood="day" frame={c.frame} />,
-      actors: who(c, "pip", 520, { hat: "🧢", hold: "✉️", mood: "happy", talk: c.t < old }),
+      actors: (
+        <>
+          {who(c, "pip", 640, { hat: "🧢", hold: "✉️", mood: "happy", talk: true })}
+          {who(c, "baker", 1050, { hat: "chefhat", mood: "shock", flip: true, s: 1.3 })}
+          {who(c, "nina", 1450, { mood: "shock", s: 1.2 })}
+          {who(c, "king", 1850, { hat: "crown", mood: "shock", flip: true, s: 1.4 })}
+          <Bubble x={1110} y={GROUND - 420} p={p(0)} text="!" />
+          <Bubble x={1500} y={GROUND - 400} p={p(1)} text="!!" />
+          <Bubble x={1910} y={GROUND - 460} p={p(2)} text="?!" />
+        </>
+      ),
     };
   },
-  // The baker snorted, "Who would want old shoes? Nobody wears just one!"
-  mock: (c) => {
-    const nobody = c.at("nobody", c.dur * 0.55);
-    const close = c.t >= nobody;
-    const p = ease(c.t, 0, nobody);
-    const shake = close ? Math.sin(c.frame / 2) * 10 : 0;
+  // The baker laughed at the fence. "Who on earth needs one old shoe?"
+  baker: (c) => {
+    const who2 = c.at("who", c.dur * 0.45);
+    const close = c.t >= who2;
+    const laugh = Math.sin(c.frame / 2) * 8;
     return {
-      cam: close ? { x: 1480, y: GROUND - 300, z: 2.6 } : lerpCam({ x: 1200, y: GROUND - 450, z: 1.05 }, { x: 1320, y: GROUND - 380, z: 1.5 }, p),
+      cam: close ? lerpCam({ x: 1480, y: GROUND - 300, z: 2.5 }, { x: 1480, y: GROUND - 310, z: 2.8 }, ease(c.t, who2, c.dur)) : lerpCam({ x: 1200, y: GROUND - 450, z: 1.05 }, { x: 1320, y: GROUND - 380, z: 1.5 }, ease(c.t, 0, who2)),
       set: (
         <>
           <Sky mood="day" frame={c.frame} />
@@ -111,104 +157,211 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
           <Bakery frame={c.frame} />
         </>
       ),
-      actors: (
-        <>
-          {who(c, "pip", 820, { hat: "🧢", hold: "✉️", mood: "happy", s: 1.3 })}
-          {who(c, "baker", 1480, { hat: "👨‍🍳", mood: "smug", flip: true, talk: true, rot: shake })}
-        </>
-      ),
-      fx: close
-        ? Array.from({ length: 6 }).map((_, i) => {
-            const q = ((c.frame + i * 7) % 30) / 30;
-            return <circle key={i} cx={1480 + Math.cos(i) * 120 * q} cy={GROUND - 330 - q * 160} r={18 + q * 30} fill="#ffffff" opacity={0.7 * (1 - q)} />;
-          })
-        : null,
+      actors: who(c, "baker", 1480, { hat: "chefhat", mood: "smug", flip: true, talk: close, rot: laugh }),
+      fx: Array.from({ length: 6 }).map((_, i) => {
+        const q = ((c.frame + i * 7) % 30) / 30;
+        return <circle key={i} cx={1480 + Math.cos(i) * 120 * q} cy={GROUND - 330 - q * 160} r={18 + q * 30} fill="#ffffff" opacity={0.6 * (1 - q)} />;
+      }),
     };
   },
-  // "Somebody did wear one. Thursday at dusk, old Mr. Ode took a single left shoe from the fence."
+  // "One foggy Thursday, old Mr. Ode limped to the fence and slipped a brown boot under his coat."
   ode: (c) => {
-    const took = c.at("took", c.dur * 0.65);
+    const slipped = c.at("slipped", c.dur * 0.6);
     const sh = FENCE_SHOES[TAKEN_SHOE];
-    if (c.t < took) {
-      // Dusk falls; Mr. Ode shuffles in. Pip watches from behind the lamp post.
-      const p = ease(c.t, 0, took);
-      const odeX = interpolate(c.t, [0.3, took], [2350, sh.x + 90], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const fog = <Fog frame={c.frame} />;
+    if (c.t < slipped) {
+      const odeX = interpolate(c.t, [0.2, slipped - 0.2], [2350, sh.x + 90], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const walking = odeX > sh.x + 95;
+      const limp = walking ? Math.abs(Math.sin(c.frame / 10)) * 18 : 0;
       return {
-        cam: lerpCam({ x: 1500, y: GROUND - 520, z: 1.05 }, { x: 1400, y: GROUND - 380, z: 1.4 }, p),
-        set: <Square mood="dusk" frame={c.frame} wind={0.6} />,
+        cam: lerpCam({ x: 1500, y: GROUND - 520, z: 1.05 }, { x: 1400, y: GROUND - 380, z: 1.4 }, ease(c.t, 0, slipped)),
+        set: <Square mood="day" frame={c.frame} wind={0.5} />,
         actors: (
           <>
             {who(c, "pip", 830, { hat: "🧢", mood: "shock", s: 1.0 })}
-            {who(c, "ode", odeX, { mood: "happy", flip: true, step: odeX > sh.x + 95 ? c.frame / 18 : undefined })}
+            {who(c, "ode", odeX, { mood: "happy", flip: true, step: walking ? c.frame / 20 : undefined, y: GROUND - limp, rot: walking ? Math.sin(c.frame / 10) * 6 : 0 })}
           </>
         ),
-        warm: true,
+        fx: fog,
+        grey: true,
       };
     }
-    // Cut: close-up as the single shoe comes off its string.
-    const lift = ease(c.t, took, took + 0.7);
-    const fx = sh.x;
-    const fy = sh.y - lift * 120;
+    // Close-up: the boot comes off its string and vanishes under his coat.
+    const lift = ease(c.t, slipped, slipped + 0.8);
     return {
-      cam: lerpCam({ x: sh.x + 40, y: sh.y - 80, z: 2.7 }, { x: sh.x + 50, y: sh.y - 110, z: 3.0 }, ease(c.t, took, c.dur + TAIL)),
-      set: <Square mood="dusk" frame={c.frame} taken={TAKEN_SHOE} wind={0.4} />,
+      cam: lerpCam({ x: sh.x + 40, y: sh.y - 80, z: 2.7 }, { x: sh.x + 70, y: sh.y - 110, z: 3.0 }, ease(c.t, slipped, c.dur + TAIL)),
+      set: <Square mood="day" frame={c.frame} taken={TAKEN_SHOE} wind={0.4} />,
       actors: (
         <>
           {who(c, "ode", sh.x + 90, { mood: "happy", flip: true })}
-          <g transform={`translate(${fx} ${fy}) rotate(${(1 - lift) * 12})`}>
-            <Shoe color={sh.color} s={0.62} left />
-          </g>
+          {lift < 1 ? (
+            <g transform={`translate(${sh.x + lift * 80} ${sh.y - lift * 60}) rotate(${(1 - lift) * 12}) scale(${1 - lift * 0.6})`} opacity={1 - Math.max(0, lift - 0.7) * 3}>
+              <Shoe color={sh.color} s={0.62} boot />
+            </g>
+          ) : null}
         </>
       ),
-      warm: true,
+      fx: fog,
+      grey: true,
     };
   },
-  // "He hurried to young Nina's door with the shoe. She handed him a right shoe, and they swapped, grinning."
-  nina: (c) => {
-    const handed = c.at("handed", c.dur * 0.45);
-    const swapped = c.at("swapped", c.dur * 0.75);
-    const odeX = interpolate(c.t, [0, handed - 0.2], [300, NINA_DOOR_X - 230], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
-    const open = ease(c.t, handed - 0.9, handed - 0.2);
-    const ninaX = interpolate(c.t, [handed - 0.3, handed + 0.3], [NINA_DOOR_X + 80, NINA_DOOR_X + 20], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-    const swap = ease(c.t, swapped, swapped + 0.6);
-    const grin = c.t > swapped + 0.5;
-    const hop = grin ? Math.abs(Math.sin((c.t - swapped) * 7)) * 30 : 0;
-    // Tracking shot that follows Mr. Ode, settling into a two-shot at the door.
-    const follow: Cam = { x: odeX + 250, y: GROUND - 330, z: 1.6 };
-    const two: Cam = { x: (odeX + ninaX) / 2, y: GROUND - 300, z: 1.9 };
-    const cam = lerpCam(follow, two, ease(c.t, handed - 0.4, handed + 0.6));
-    const shoeA = { x: odeX + 70 + (ninaX - odeX - 140) * swap, y: GROUND - 150 - Math.sin(swap * Math.PI) * 120 };
-    const shoeB = { x: ninaX - 70 - (ninaX - odeX - 140) * swap, y: GROUND - 150 - Math.sin(swap * Math.PI) * 160 };
+  // "I followed him to Nina's blue door. She opened it on one crutch, holding a red sneaker."
+  door: (c) => {
+    const opened = c.at("opened", c.dur * 0.5);
+    const odeX = interpolate(c.t, [0, opened - 0.2], [300, NINA_DOOR_X - 230], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
+    const pipX = odeX - 520;
+    const open = ease(c.t, opened - 0.5, opened + 0.2);
+    const walking = c.t < opened - 0.2;
+    const cam = lerpCam({ x: odeX + 150, y: GROUND - 330, z: 1.5 }, { x: NINA_DOOR_X - 60, y: GROUND - 300, z: 1.9 }, ease(c.t, opened - 0.4, opened + 0.6));
     return {
       cam,
       set: (
         <>
-          <Sky mood="dusk" frame={c.frame} />
-          <Cobbles mood="dusk" />
+          <Sky mood="day" frame={c.frame} />
+          <Cobbles mood="day" />
           <Houses open={open} />
         </>
       ),
       actors: (
         <>
-          {who(c, "ode", odeX, { mood: "happy", step: c.t < handed - 0.2 ? c.frame / 9 : undefined, y: GROUND - hop })}
-          {open > 0.5 ? who(c, "nina", ninaX, { mood: "happy", flip: true, y: GROUND - hop }) : null}
-          <g transform={`translate(${shoeA.x} ${shoeA.y})`}>
-            <Shoe color={FENCE_SHOES[TAKEN_SHOE].color} s={0.62} left />
-          </g>
+          {who(c, "pip", pipX, { hat: "🧢", mood: "shock", s: 1.0, step: walking ? c.frame / 7 : undefined })}
+          {who(c, "ode", odeX, { mood: "happy", step: walking ? c.frame / 20 : undefined, y: GROUND - (walking ? Math.abs(Math.sin(c.frame / 10)) * 18 : 0) })}
           {open > 0.5 ? (
-            <g transform={`translate(${shoeB.x} ${shoeB.y})`}>
-              <Shoe color="#f15bb5" s={0.62} />
-            </g>
+            <>
+              <Crutch x={NINA_DOOR_X + 110} />
+              {who(c, "nina", NINA_DOOR_X + 20, { mood: "happy", flip: true })}
+              <g transform={`translate(${NINA_DOOR_X - 60} ${GROUND - 160})`}>
+                <Shoe color="#e63946" s={0.62} left />
+              </g>
+            </>
           ) : null}
         </>
       ),
-      fx: grin
-        ? Array.from({ length: 8 }).map((_, i) => {
-            const q = Math.min(1, (c.t - swapped - 0.5) * 1.5);
-            return <circle key={i} cx={(odeX + ninaX) / 2 + Math.cos(i * 0.8) * 260 * q} cy={GROUND - 420 - Math.sin(i * 0.8) * 200 * q} r={10} fill="#ffe066" opacity={1 - q * 0.7} />;
-          })
-        : null,
+      fx: <Fog frame={c.frame} amount={0.5} />,
+      grey: true,
+    };
+  },
+  // "They swapped without a word. A right boot for her. A left sneaker for him."
+  swap: (c) => {
+    const swapped = c.at("swapped", 0.3);
+    const right = c.at("right", c.dur * 0.45);
+    const left = c.at("left", c.dur * 0.75);
+    const odeX = NINA_DOOR_X - 230;
+    const ninaX = NINA_DOOR_X + 20;
+    const swap = ease(c.t, swapped, swapped + 0.8);
+    const gap = ninaX - odeX - 140;
+    const shoeA = { x: odeX + 70 + gap * swap, y: GROUND - 160 - Math.sin(swap * Math.PI) * 140 };
+    const shoeB = { x: ninaX - 70 - gap * swap, y: GROUND - 160 - Math.sin(swap * Math.PI) * 180 };
+    const two: Cam = { x: (odeX + ninaX) / 2, y: GROUND - 280, z: 2.0 };
+    const cam = c.t < right ? two : c.t < left ? lerpCam({ x: ninaX, y: GROUND - 230, z: 2.6 }, { x: ninaX, y: GROUND - 220, z: 2.8 }, ease(c.t, right, left)) : lerpCam({ x: odeX, y: GROUND - 230, z: 2.6 }, { x: odeX, y: GROUND - 220, z: 2.8 }, ease(c.t, left, c.dur));
+    return {
+      cam,
+      set: (
+        <>
+          <Sky mood="day" frame={c.frame} />
+          <Cobbles mood="day" />
+          <Houses open={1} />
+        </>
+      ),
+      actors: (
+        <>
+          {who(c, "ode", odeX, { mood: "happy" })}
+          <Crutch x={ninaX + 90} />
+          {who(c, "nina", ninaX, { mood: "happy", flip: true })}
+          <g transform={`translate(${shoeA.x} ${shoeA.y})`}>
+            <Shoe color={FENCE_SHOES[TAKEN_SHOE].color} s={0.62} boot />
+          </g>
+          <g transform={`translate(${shoeB.x} ${shoeB.y})`}>
+            <Shoe color="#e63946" s={0.62} left />
+          </g>
+        </>
+      ),
       warm: true,
+    };
+  },
+  // "Mr. Ode lost his right leg at the mill. Nina was born without a left foot. Shops only sell pairs."
+  why: (c) => {
+    const nina = c.at("nina", c.dur * 0.38);
+    const shops = c.at("shops", c.dur * 0.72);
+    if (c.t < nina) {
+      return {
+        cam: lerpCam({ x: 1300, y: GROUND - 500, z: 1.2 }, { x: 1500, y: GROUND - 450, z: 1.5 }, ease(c.t, 0, nina)),
+        set: <Mill frame={c.frame} />,
+        actors: who(c, "ode", 1000, { mood: "sad", s: 1.4 }),
+        sepia: true,
+      };
+    }
+    if (c.t < shops) {
+      return {
+        cam: lerpCam({ x: NINA_DOOR_X + 20, y: GROUND - 260, z: 2.4 }, { x: NINA_DOOR_X + 20, y: GROUND - 270, z: 2.7 }, ease(c.t, nina, shops)),
+        set: (
+          <>
+            <Sky mood="day" frame={c.frame} />
+            <Cobbles mood="day" />
+            <Houses open={1} />
+          </>
+        ),
+        actors: (
+          <>
+            <Crutch x={NINA_DOOR_X + 110} />
+            {who(c, "nina", NINA_DOOR_X + 20, { mood: "sad", flip: true })}
+          </>
+        ),
+      };
+    }
+    return {
+      cam: lerpCam({ x: 1200, y: GROUND - 500, z: 1.3 }, { x: 1200, y: GROUND - 560, z: 2.2 }, ease(c.t, shops, c.dur + TAIL)),
+      set: <ShoeShop />,
+      actors: null,
+    };
+  },
+  // "The king made that law for them years ago, and never told anyone why."
+  king: (c) => ({
+    cam: lerpCam({ x: 1500, y: GROUND - 480, z: 1.2 }, { x: 1620, y: GROUND - 380, z: 1.9 }, ease(c.t, 0, c.dur + TAIL)),
+    set: <Square mood="dusk" frame={c.frame} wind={0.5} />,
+    actors: who(c, "king", 1620, { hat: "crown", mood: "happy", flip: true, s: 1.6 }),
+    warm: true,
+  }),
+  // "My mouth was already opening. "Yap, yap..." Then I saw them laughing together."
+  yap: (c) => {
+    const then = c.at("then", c.dur * 0.6);
+    if (c.t < then) {
+      return {
+        cam: lerpCam({ x: 640, y: pipHead(c), z: 3.0 }, { x: 640, y: pipHead(c), z: 3.6 }, ease(c.t, 0, then)),
+        set: <Square mood="dusk" frame={c.frame} />,
+        actors: who(c, "pip", 640, { hat: "🧢", mood: "smug", talk: true }),
+        shake: c.t > then - 0.8 ? 3 : 0,
+      };
+    }
+    const hop = Math.abs(Math.sin((c.t - then) * 7)) * 30;
+    return {
+      cam: { x: NINA_DOOR_X - 105, y: GROUND - 300, z: 2.0 },
+      set: (
+        <>
+          <Sky mood="dusk" frame={c.frame} />
+          <Cobbles mood="dusk" />
+          <Houses open={1} />
+        </>
+      ),
+      actors: (
+        <>
+          {who(c, "ode", NINA_DOOR_X - 230, { mood: "happy", y: GROUND - hop })}
+          <Crutch x={NINA_DOOR_X + 110} />
+          {who(c, "nina", NINA_DOOR_X + 20, { mood: "happy", flip: true, y: GROUND - hop })}
+        </>
+      ),
+      warm: true,
+    };
+  },
+  // "For once, the biggest yapper in Yapton kept a secret. And that's why" (loops to the first line)
+  end: (c) => {
+    const sh = FENCE_SHOES[12];
+    const p = ease(c.t, c.dur * 0.35, c.dur + TAIL);
+    return {
+      // Starts on Pip with his finger to his lips, ends on the same swinging shoe the Short opens on.
+      cam: lerpCam({ x: 700, y: GROUND - 280, z: 2.0 }, { x: sh.x, y: sh.y - 20, z: 3.4 }, p),
+      set: <Square mood="day" frame={c.frame} wind={1.6} />,
+      actors: who(c, "pip", 700, { hat: "🧢", hold: "✉️", mood: "happy" }),
     };
   },
 };
@@ -216,7 +369,7 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
 const SceneFilm: React.FC<{ scene: RenderScene; cast: Record<string, Character>; dur: number }> = ({ scene, cast, dur }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
-  const shot = (SHOTS[scene.id] ?? SHOTS.fence)({ t, dur, frame, scene, cast, at: (w, f) => cue(scene.words, w) ?? f });
+  const shot = (SHOTS[scene.id] ?? SHOTS.pip)({ t, dur, frame, scene, cast, at: (w, f) => cue(scene.words, w) ?? f });
   const sx = shot.shake ? Math.sin(frame * 2.3) * shot.shake : 0;
   const sy = shot.shake ? Math.cos(frame * 3.1) * shot.shake : 0;
   const { x, y, z } = shot.cam;
@@ -235,8 +388,29 @@ const SceneFilm: React.FC<{ scene: RenderScene; cast: Record<string, Character>;
         {shot.fx}
       </g>
       {shot.warm ? <rect width={1080} height={1920} fill="#ff9a3c" opacity={0.08} /> : null}
+      {shot.grey ? <rect width={1080} height={1920} fill="#9aa3b5" opacity={0.18} /> : null}
+      {shot.sepia ? <rect width={1080} height={1920} fill="#a0703c" opacity={0.3} /> : null}
       <rect width={1080} height={1920} fill="url(#vignette)" />
     </svg>
+  );
+};
+
+// The channel catchphrase, big on screen while Pip shouts it.
+const YapText: React.FC = () => {
+  const frame = useCurrentFrame();
+  const words = ["YAP!", "YAP!", "YAP!"];
+  return (
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", flexDirection: "column", paddingBottom: 900 }}>
+      {words.map((w, i) => {
+        const at = [0, 12, 23][i];
+        const p = interpolate(frame - at, [0, 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return (
+          <div key={i} style={{ fontFamily: captionFont, fontSize: 150 + i * 40, color: i === 2 ? "#ffd23f" : "#ffffff", WebkitTextStroke: "10px #15121c", paintOrder: "stroke", transform: `scale(${p}) rotate(${(i - 1) * 6}deg)`, lineHeight: 1 }}>
+            {w}
+          </div>
+        );
+      })}
+    </AbsoluteFill>
   );
 };
 
@@ -248,13 +422,17 @@ const beatSounds = (scene: RenderScene): { at: number; sound: string; volume: nu
     const s = at(w);
     if (s !== null) out.push({ at: s, sound, volume });
   };
-  if (scene.id === "hook") add("king", "thud", 0.45);
-  if (scene.id === "mock") add("nobody", "recordScratch", 0.25);
-  if (scene.id === "ode") add("took", "pop", 0.4);
-  if (scene.id === "nina") {
-    add("handed", "uiSwitch", 0.3);
-    add("swapped", "sparkle", 0.4);
+  if (scene.id === "rule") {
+    add("bin", "thud", 0.45);
+    add("coin", "ding", 0.35);
   }
+  if (scene.id === "pip") add("whole", "pop", 0.35);
+  if (scene.id === "baker") add("who", "recordScratch", 0.2);
+  if (scene.id === "ode") add("slipped", "swish", 0.35);
+  if (scene.id === "door") add("opened", "uiSwitch", 0.3);
+  if (scene.id === "swap") add("swapped", "sparkle", 0.4);
+  if (scene.id === "why") add("shops", "thud", 0.3);
+  if (scene.id === "yap") add("then", "riser", 0.2);
   return out;
 };
 
@@ -262,7 +440,7 @@ export const MovieTest: React.FC<{ story: RenderStory }> = ({ story }) => {
   const { durationInFrames } = useVideoConfig();
   let from = 0;
   const items = story.scenes.map((scene) => {
-    const frames = Math.ceil((scene.duration + TAIL) * FPS);
+    const frames = Math.ceil(sceneSeconds(scene) * FPS);
     const item = { scene, from, frames };
     from += frames;
     return item;
@@ -274,6 +452,12 @@ export const MovieTest: React.FC<{ story: RenderStory }> = ({ story }) => {
           <SceneFilm scene={scene} cast={story.cast} dur={scene.duration} />
           <Captions words={scene.words} fontFamily={captionFont} keywords={story.keywords} top={1500} />
           <Audio src={staticFile(scene.file)} />
+          {scene.catchphrase === "after" ? (
+            <Sequence from={Math.round(scene.duration * FPS)} durationInFrames={Math.round(CATCHPHRASE * FPS)} layout="none">
+              <Audio src={staticFile("sfx/catchphrase.wav")} />
+              <YapText />
+            </Sequence>
+          ) : null}
           {beatSounds(scene).map((b, k) => (
             <Sequence key={k} from={Math.round(b.at * FPS)} durationInFrames={2 * FPS} layout="none">
               <Audio src={staticFile(`sfx/${b.sound}.wav`)} volume={b.volume} />
