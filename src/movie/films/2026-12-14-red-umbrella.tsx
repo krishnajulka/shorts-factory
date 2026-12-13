@@ -628,7 +628,7 @@ const shots: Film["shots"] = {
     const click = c.at("click", 3.9);
     if (c.t >= wh && c.t < hit - 0.15)
       return {
-        cam: lerpCam({ x: 1150, y: G - 560, z: 1.5 }, { x: 1200, y: G - 430, z: 1.5 }, ease(c.t, wh, hit)),
+        cam: lerpCam({ x: 1150, y: G - 470, z: 1.4 }, { x: 1200, y: G - 400, z: 1.5 }, ease(c.t, wh, hit)),
         set: <Station frame={c.frame} light="eve" steam={1} />,
         actors: (
           <>
