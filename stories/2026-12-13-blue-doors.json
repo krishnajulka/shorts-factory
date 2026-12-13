@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-13-blue-doors",
+  "title": "Every Door Is Blue",
+  "youtube": {
+    "title": "In our town, every door is painted the same blue 🚪🥹",
+    "description": "Send this to someone who would knock on any door to bring a neighbour home. #shorts #story #kindness #yapton",
+    "tags": ["shorts", "story", "kindness", "wholesome", "animation", "storytime", "town", "neighbours"]
+  },
+  "logline": "Pip the mailman tells how every door in Yapton was repainted the same blue overnight, until he sees old Mr. Sam, who forgets the way home, walk into a neighbour's house and be welcomed: the town did it so any door he reaches feels like his own.",
+  "comment": "Which neighbour would you open the door for? 🥹",
+  "hook": "EVERY DOOR IS THE SAME BLUE 🚪",
+  "followCard": "FOLLOW FOR TOMORROW'S STORY 🗣️",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["door", "blue", "doors", "king", "paint", "home", "key", "tea", "baker"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "The King" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "sam": { "species": "bean", "color": "#ced4da", "name": "Mr. Sam" },
+    "lee": { "species": "bean", "color": "#ff8787", "name": "Mrs. Lee" },
+    "door": { "emoji": "🚪" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, every door is painted the same blue.",
+      "opens": "Why are all the doors blue?",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "speaker": "pip",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "pip", "x": 150, "toX": 380, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️", "action": "enter" },
+        { "who": "door", "x": 820, "size": 1.6, "action": "grow", "at": "door" }
+      ],
+      "stickers": [{ "word": "blue", "emoji": "🟦" }]
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, Yapton's mailman. The blue went up in one night last month, and the king himself painted the first one.",
+      "opens": "Why would the king paint a door?",
+      "setting": "city",
+      "light": "day",
+      "focus": "king",
+      "speaker": "pip",
+      "actors": [
+        { "who": "pip", "x": 200, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "king", "x": 600, "mood": "happy", "face": "right", "hat": "crown", "action": "nod", "at": "painted" },
+        { "who": "door", "x": 880, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "night", "emoji": "🌙" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Now I can't tell my bakery from a barn!\" The king only said, \"It's not for us.\"",
+      "opens": "Who was the paint for?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 700, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "barn" },
+        { "who": "king", "x": 300, "mood": "happy", "face": "right", "hat": "crown" }
+      ]
+    },
+    {
+      "id": "who",
+      "text": "The paint was for old Mr. Sam, who taught half this town to read. Lately he forgets the way home.",
+      "opens": "What does Mr. Sam do when he is lost?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "sam",
+      "actors": [
+        { "who": "sam", "x": 460, "mood": "sad", "face": "right", "action": "turn", "at": "forgets" },
+        { "who": "pip", "x": 820, "size": 0.7, "mood": "sad", "face": "left", "hat": "🧢" }
+      ],
+      "stickers": [{ "word": "read", "emoji": "📖" }]
+    },
+    {
+      "id": "square",
+      "text": "One evening Mr. Sam stood lost in the square, holding his key, staring at every house. Every house was blue.",
+      "opens": "Which door did he knock on?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "sam",
+      "speaker": "pip",
+      "actors": [
+        { "who": "sam", "x": 300, "toX": 520, "mood": "sad", "face": "right", "hold": "🗝️" },
+        { "who": "door", "x": 860, "size": 1.4 },
+        { "who": "pip", "x": 120, "size": 0.7, "mood": "shock", "face": "right", "hat": "🧢" }
+      ]
+    },
+    {
+      "id": "knock",
+      "text": "He picked one door and knocked. Mrs. Lee smiled and said, \"There you are, Mr. Sam. Tea's ready.\"",
+      "opens": "Was that his house?",
+      "setting": "city",
+      "light": "night",
+      "focus": "lee",
+      "actors": [
+        { "who": "sam", "x": 260, "toX": 520, "mood": "happy", "face": "right", "action": "nod", "at": "smiled" },
+        { "who": "lee", "x": 800, "mood": "happy", "face": "left", "action": "enter", "at": "smiled" },
+        { "who": "door", "x": 880, "size": 1.3 }
+      ],
+      "stickers": [{ "word": "ready", "emoji": "🍵" }]
+    },
+    {
+      "id": "notmine",
+      "text": "It wasn't his house. It was hers. But he felt at home, because every door looks like his own.",
+      "opens": "Does Mr. Sam know it isn't his?",
+      "setting": "city",
+      "light": "night",
+      "focus": "sam",
+      "actors": [
+        { "who": "sam", "x": 360, "mood": "happy", "face": "right" },
+        { "who": "lee", "x": 760, "mood": "happy", "face": "left", "action": "nod", "at": "hers" }
+      ]
+    },
+    {
+      "id": "know",
+      "text": "He never knows. Every door in Yapton opens for him, and every house keeps one extra cup.",
+      "opens": "Why does every door open for him?",
+      "setting": "city",
+      "light": "night",
+      "focus": "king",
+      "actors": [
+        { "who": "king", "x": 520, "mood": "happy", "face": "right", "hat": "crown", "action": "nod", "at": "never" },
+        { "who": "pip", "x": 160, "size": 0.7, "mood": "sad", "face": "right", "hat": "🧢" }
+      ],
+      "stickers": [{ "word": "cup", "emoji": "☕" }]
+    },
+    {
+      "id": "end",
+      "text": "Every door is his front door. He is never lost.",
+      "closes": "Every door is blue so that any door Mr. Sam reaches is his front door.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "pip",
+      "speaker": "pip",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "sam", "x": 360, "mood": "happy", "face": "right" },
+        { "who": "pip", "x": 760, "mood": "happy", "face": "left", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "never" }
+      ],
+      "burst": { "at": "never", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
