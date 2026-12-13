@@ -7,7 +7,7 @@ import { Character, Mood, Species } from "./types";
 type Anchor = { x: number; y: number };
 type Drawn = { body: React.ReactNode; hatAt: Anchor; holdAt: Anchor; height: number };
 // talk: mouth openness 0..1 while speaking; look: pupils -1 (back) .. 1 (front).
-type DrawArgs = { mood: Mood; color?: string; legSwing: number; blink?: boolean; talk?: number; look?: number };
+type DrawArgs = { mood: Mood; color?: string; legSwing: number; blink?: boolean; talk?: number; look?: number; missingLeg?: "left" | "right" };
 
 // SVG filter ids, defined once per stage by <ToonDefs/>: a dark cartoon
 // outline around any shape (drawn characters and emoji alike) plus a soft shadow.
@@ -159,13 +159,21 @@ const frog = ({ mood, color = "#5cc95f", legSwing, blink, talk, look }: DrawArgs
   ),
 });
 
-const bean = ({ mood, color = "#ff5d73", legSwing, blink, talk, look }: DrawArgs): Drawn => ({
+// Facing the viewer, a bean's own right leg is the one on screen left (x -30).
+const bean = ({ mood, color = "#ff5d73", legSwing, blink, talk, look, missingLeg }: DrawArgs): Drawn => ({
   height: 250,
   hatAt: { x: 0, y: -250 },
   holdAt: { x: 92, y: -110 },
   body: (
     <g color={color}>
-      <Legs xs={[-30, 30]} top={-40} swing={legSwing} color="#333" />
+      {missingLeg ? (
+        <>
+          <Legs xs={[missingLeg === "right" ? 30 : -30]} top={-40} swing={legSwing} color="#333" />
+          <line x1={missingLeg === "right" ? -30 : 30} y1={-40} x2={missingLeg === "right" ? -30 : 30} y2={-24} stroke="#333" strokeWidth={11} strokeLinecap="round" />
+        </>
+      ) : (
+        <Legs xs={[-30, 30]} top={-40} swing={legSwing} color="#333" />
+      )}
       <rect x={-75} y={-250} width={150} height={220} rx={75} fill={color} />
       <ellipse cx={-30} cy={-200} rx={18} ry={40} fill="#fff" opacity={0.25} />
       <line x1={70} y1={-120} x2={95} y2={-100} stroke={color} strokeWidth={22} strokeLinecap="round" />
@@ -238,6 +246,8 @@ type Props = {
   talk?: number; // 0..1 mouth openness while this character is speaking
   squash?: number; // -1 (squashed flat) .. 1 (stretched tall), pivoting at the feet
   tears?: boolean; // tears rolling down from the eyes
+  missingLeg?: "left" | "right"; // draw one leg and a short stump (beans only)
+  cane?: boolean; // a walking cane on the side away from the arm
 };
 
 // Where the front eye sits, per species, for tears.
@@ -294,7 +304,7 @@ const Emote: React.FC<{ mood: Mood; at: Anchor; frame: number }> = ({ mood, at, 
   return null;
 };
 
-export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = false, mood = "happy", hold, hat, rot = 0, step, groundY, plain, talk = 0, squash = 0, tears = false }) => {
+export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = false, mood = "happy", hold, hat, rot = 0, step, groundY, plain, talk = 0, squash = 0, tears = false, missingLeg, cane = false }) => {
   const frame = useCurrentFrame();
   // Each character gets its own blink/breath phase so a group never moves in sync.
   const phase = Math.abs(Math.round(x * 7.3)) % BLINK_EVERY;
@@ -305,7 +315,7 @@ export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = 
   const glanceLen = 45 + Math.floor(random(`gl${phase}`) * 30);
   const glance = Math.floor((frame + phase) / glanceLen);
   const look = plain ? 0.4 : talk > 0.08 ? 0.7 : -0.6 + random(`look${phase}-${glance}`) * 1.6;
-  const drawn = "emoji" in character ? emojiChar(character.emoji) : SPECIES[character.species]({ mood, color: character.color, legSwing, blink, talk, look });
+  const drawn = "emoji" in character ? emojiChar(character.emoji) : SPECIES[character.species]({ mood, color: character.color, legSwing, blink, talk, look, missingLeg });
   const airborne = groundY === undefined ? 0 : Math.max(0, groundY - y);
   // Squash and stretch keep the volume roughly constant; emoji bob as they talk.
   const sq = Math.max(-1, Math.min(1, squash));
@@ -323,6 +333,12 @@ export const CharacterView: React.FC<Props> = ({ character, x, y, s = 1, flip = 
         />
       ) : null}
       <g transform={`translate(${x} ${y}) scale(${flip ? -sx : sx} ${sy}) rotate(${rot})`} filter={plain ? undefined : `url(#${TOON_FILTER})`}>
+        {cane ? (
+          <g stroke="#6b4226" strokeWidth={12} strokeLinecap="round" fill="none">
+            <line x1={-96} y1={-118} x2={-104} y2={0} />
+            <path d="M -96 -118 q 0 -26 -26 -26 q -22 0 -24 20" />
+          </g>
+        ) : null}
         {drawn.body}
         {hold ? (
           <g transform={`translate(${drawn.holdAt.x + 30} ${drawn.holdAt.y}) rotate(-12)`}>

@@ -43,6 +43,9 @@ const Square: React.FC<{ mood: "day" | "dusk"; frame: number; taken?: number; wi
   </>
 );
 
+// The story: Mr. Ode lost his right leg at the mill; Nina was born without a left foot.
+const LEGS: Record<string, "left" | "right" | undefined> = { ode: "right", nina: "left" };
+
 const who = (ctx: Ctx, id: string, x: number, o: { s?: number; flip?: boolean; mood?: Mood; hat?: string; hold?: string; step?: number; talk?: boolean; y?: number; rot?: number }) => (
   <CharacterView
     key={id}
@@ -57,13 +60,16 @@ const who = (ctx: Ctx, id: string, x: number, o: { s?: number; flip?: boolean; m
     hold={o.hold}
     step={o.step}
     rot={o.rot}
+    missingLeg={LEGS[id]}
+    cane={id === "ode"}
     talk={o.talk ? 0.35 + 0.35 * Math.abs(Math.sin(ctx.frame / 3)) : 0}
   />
 );
 
 // One function per line of the story: where the camera is, what's on set,
 // and who moves, at `t` seconds into that line.
-const pipHead = (c: Ctx, s = 1.5) => GROUND - characterHeight(c.cast.pip) * s * 0.8;
+// Camera centre for a Pip close-up that keeps his mouth well above the captions (screen y ~1500).
+const pipFace = (c: Ctx, s = 1.5) => GROUND - characterHeight(c.cast.pip) * s * 0.6;
 
 const Bubble: React.FC<{ x: number; y: number; p: number; text: string }> = ({ x, y, p, text }) =>
   p <= 0 ? null : (
@@ -83,7 +89,7 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
     if (c.t >= c.dur) {
       // The catchphrase: Pip, close up, right in the lens.
       return {
-        cam: lerpCam({ x: 640, y: pipHead(c) + 40, z: 3.0 }, { x: 640, y: pipHead(c) + 30, z: 3.4 }, ease(c.t, c.dur, c.dur + 1)),
+        cam: lerpCam({ x: 640, y: pipFace(c), z: 3.0 }, { x: 640, y: pipFace(c), z: 3.4 }, ease(c.t, c.dur, c.dur + 1)),
         set: <Square mood="day" frame={c.frame} />,
         actors: who(c, "pip", 640, { hat: "🧢", hold: "✉️", mood: "happy", talk: true }),
         shake: 5,
@@ -186,16 +192,20 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
         grey: true,
       };
     }
-    // Close-up: the boot comes off its string and vanishes under his coat.
-    const lift = ease(c.t, slipped, slipped + 0.8);
+    // Close-up: the boot comes off its string and tucks into his coat (his belly, not his head),
+    // framed high enough that the captions never cover it.
+    const lift = ease(c.t, slipped, slipped + 0.9);
+    const coat = { x: sh.x + 90 - 35, y: GROUND - 150 };
+    const bootX = interpolate(lift, [0, 1], [sh.x, coat.x]);
+    const bootY = interpolate(lift, [0, 1], [sh.y, coat.y]) - Math.sin(lift * Math.PI) * 40;
     return {
-      cam: lerpCam({ x: sh.x + 40, y: sh.y - 80, z: 2.7 }, { x: sh.x + 70, y: sh.y - 110, z: 3.0 }, ease(c.t, slipped, c.dur + TAIL)),
+      cam: lerpCam({ x: sh.x + 50, y: GROUND - 230, z: 2.4 }, { x: sh.x + 60, y: GROUND - 240, z: 2.7 }, ease(c.t, slipped, c.dur + TAIL)),
       set: <Square mood="day" frame={c.frame} taken={TAKEN_SHOE} wind={0.4} />,
       actors: (
         <>
           {who(c, "ode", sh.x + 90, { mood: "happy", flip: true })}
           {lift < 1 ? (
-            <g transform={`translate(${sh.x + lift * 80} ${sh.y - lift * 60}) rotate(${(1 - lift) * 12}) scale(${1 - lift * 0.6})`} opacity={1 - Math.max(0, lift - 0.7) * 3}>
+            <g transform={`translate(${bootX} ${bootY}) rotate(${(1 - lift) * 12 - lift * 70}) scale(${1 - lift * 0.5})`} opacity={1 - Math.max(0, lift - 0.65) / 0.35}>
               <Shoe color={sh.color} s={0.62} boot />
             </g>
           ) : null}
@@ -310,7 +320,7 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
       };
     }
     return {
-      cam: lerpCam({ x: 1200, y: GROUND - 500, z: 1.3 }, { x: 1200, y: GROUND - 560, z: 2.2 }, ease(c.t, shops, c.dur + TAIL)),
+      cam: lerpCam({ x: 1200, y: GROUND - 520, z: 1.3 }, { x: 1200, y: GROUND - 420, z: 2.2 }, ease(c.t, shops, c.dur + TAIL)),
       set: <ShoeShop />,
       actors: null,
     };
@@ -327,7 +337,7 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
     const then = c.at("then", c.dur * 0.6);
     if (c.t < then) {
       return {
-        cam: lerpCam({ x: 640, y: pipHead(c), z: 3.0 }, { x: 640, y: pipHead(c), z: 3.6 }, ease(c.t, 0, then)),
+        cam: lerpCam({ x: 640, y: pipFace(c), z: 3.0 }, { x: 640, y: pipFace(c), z: 3.6 }, ease(c.t, 0, then)),
         set: <Square mood="dusk" frame={c.frame} />,
         actors: who(c, "pip", 640, { hat: "🧢", mood: "smug", talk: true }),
         shake: c.t > then - 0.8 ? 3 : 0,
