@@ -52,6 +52,14 @@ const LOOP_ENDS = ["that's why", "that is why", "which is why", "and why", "beca
 const MOVIE_START = "2026-12-14";
 const isMovieStory = (story) => story.format === "movie" || (/^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= MOVIE_START);
 const MOVIE_WORDS = [135, 165]; // the approved movie has 164 words and runs 54 s
+// Owner decision 2026-12-14 ("yes, switch it"): scripts like "The Street of Open
+// Umbrellas". Pip causes the trouble, something real can be lost, a clock runs, and a
+// planted detail pays off at the end (STORY_GUIDE.md, THE SCRIPT). The story's "plan"
+// replaces the opens/closes question chain.
+const SCRIPT_START = "2026-12-14";
+const isScriptStory = (story) => isMovieStory(story) && /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= SCRIPT_START;
+const SCRIPT_WORDS = [190, 235]; // the model has 221 words and runs 81 s
+const SCRIPT_SCENES = [14, 22]; // a one-word line ("Red.") is a scene of its own
 const FILMS = join(root, "src/movie/films");
 const filmPath = (id) => join(FILMS, `${id}.tsx`);
 
@@ -89,7 +97,28 @@ const validate = (story) => {
   need(story.followCard === undefined || typeof story.followCard === "string", "followCard must be text");
   const totalWords = (story.scenes ?? []).reduce((n, s) => n + (s.text ?? "").split(/\s+/).filter(Boolean).length, 0);
   const growth = isGrowthStory(story);
-  if (growth) {
+  const script = isScriptStory(story);
+  if (script) {
+    const n = story.scenes?.length ?? 0;
+    need(totalWords >= SCRIPT_WORDS[0] && totalWords <= SCRIPT_WORDS[1], `narration is ${totalWords} words; keep it ${SCRIPT_WORDS.join("-")} (about 70-85 seconds)`);
+    need(n >= SCRIPT_SCENES[0] && n <= SCRIPT_SCENES[1], `${n} scenes; use ${SCRIPT_SCENES.join("-")} (a one-word line is a scene of its own)`);
+    const plan = story.plan ?? {};
+    for (const [key, what] of Object.entries({
+      want: "what Pip wants at the start",
+      trouble: "how Pip himself breaks the rule or causes the problem",
+      stakes: "who loses what, for good, if he doesn't fix it",
+      clock: "what is about to happen and when it is too late",
+    }))
+      need(typeof plan[key] === "string" && plan[key].trim().length >= 15, `plan.${key} is required (15+ characters): ${what}`);
+    need(/\b(I|I'm|I'd|I've|my|me)\b/.test((story.scenes?.[0]?.text ?? "").replace(/^[^.!?]*[.!?]/, "")), `scene 1: after the rule, Pip says what HE did to it, e.g. "Yesterday, I closed one."`);
+    // The planted detail: the same words before the middle and again near the end.
+    const plain = (t) => ` ${String(t ?? "").toLowerCase().replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim()} `;
+    const plant = plain(plan.plant);
+    const said = (story.scenes ?? []).flatMap((s, i) => (plant.trim() && plain(s.text).includes(plant) ? [i / n] : []));
+    need(plant.trim().length >= 4, `plan.plant is required: the 1-4 words planted early that pay off at the end, e.g. "very still"`);
+    need(said.some((p) => p <= 0.55), `plan.plant "${plan.plant}" must be said in the first half of the story (it has to be planted before anyone knows why it matters)`);
+    need(said.some((p) => p >= 0.65), `plan.plant "${plan.plant}" must come back, in the same words, in the last third: that is the payoff`);
+  } else if (growth) {
     // Growth plan 2026-12-12 (owner said yes): every format stopped near 1,000 views at
     // 25-35 s, trending story Shorts run a median 83 s, so test ~45 s first.
     const [minWords, maxWords] = movie ? MOVIE_WORDS : GROWTH_WORDS;
@@ -163,7 +192,7 @@ const validate = (story) => {
       // Loop: the last line is unfinished and runs straight back into the first line.
       const last = story.scenes?.at(-1) ?? {};
       const ending = String(last.text ?? "").trim().toLowerCase().replace(/["”'’]+$/, "").replace(/(\.\.\.|…|—|-|,)$/, "").trim();
-      const endsOpen = !/[.!?]$/.test(ending) && LOOP_ENDS.some((e) => ending.endsWith(` ${e}`) || ending === e);
+      const endsOpen = (script && /(\.\.\.|…)["”']*$/.test(String(last.text ?? "").trim())) || (!/[.!?]$/.test(ending) && LOOP_ENDS.some((e) => ending.endsWith(` ${e}`) || ending === e));
       need(endsOpen, `loop ending: the last line stops on unfinished words that run straight into the first line when the Short restarts, e.g. "...and that's why…" before "Nobody here throws away a single shoe." End on one of: ${LOOP_ENDS.join(", ")} (no full stop)`);
       need(last.catchphrase === undefined, `loop ending: no catchphrase on the last scene, so the Short restarts straight into the rule`);
     }
@@ -199,7 +228,8 @@ const validate = (story) => {
   // Owner decision 2026-12-10: open and close curiosity loops. Every scene but the
   // last answers the previous question and opens a new "wait, what?" one, written in
   // "opens"; the last scene closes the final loop ("closes"). Enforced from 2026-12-11.
-  if (String(story.id ?? "") >= "2026-12-11" || String(story.id ?? "").startsWith("model-")) {
+  // Scripts from 2026-12-14 use "plan" (trouble, stakes, clock, planted detail) instead.
+  if (!script && (String(story.id ?? "") >= "2026-12-11" || String(story.id ?? "").startsWith("model-"))) {
     const scenes = story.scenes ?? [];
     const opens = scenes.slice(0, -1).map((s) => (typeof s.opens === "string" ? s.opens.trim() : ""));
     scenes.slice(0, -1).forEach((s, i) =>
@@ -222,6 +252,7 @@ const validate = (story) => {
   }
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);
+  if (script) need(phraseScenes.length === 1 && phraseScenes[0].catchphrase === "after" && (story.scenes ?? []).indexOf(phraseScenes[0]) <= 3, `"catchphrase": "after" goes on exactly one scene: the one where Pip introduces himself (within the first 4)`);
   need(phraseScenes.length <= 2, `catchphrase is on ${phraseScenes.length} scenes; use it at most twice (the first scene and the last)`);
   const ids = new Set();
   for (const s of story.scenes ?? []) {
@@ -230,7 +261,8 @@ const validate = (story) => {
     ids.add(s.id);
     const spoken = new Set((s.text ?? "").split(/\s+/).map(clean));
     const words = (s.text ?? "").split(/\s+/).length;
-    need(words >= 5 && words <= 22, `${where}: text should be 5-22 words, has ${words}`);
+    const [least, most] = script ? [1, 24] : [5, 22];
+    need(words >= least && words <= most, `${where}: text should be ${least}-${most} words, has ${words}`);
     need(movie || SETTINGS.includes(s.setting), `${where}: setting must be ${SETTINGS.join("|")}`);
     need(movie || LIGHTS.includes(s.light), `${where}: light must be ${LIGHTS.join("|")}`);
     const word = (w, label) => w === undefined || need(spoken.has(clean(w)), `${where}: ${label} "${w}" is not a word in the text`);
@@ -353,7 +385,7 @@ const story = {
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
 console.log(`✓ ${movie ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-const [minS, maxS] = movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
+const [minS, maxS] = isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
 if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);

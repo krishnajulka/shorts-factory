@@ -55,7 +55,9 @@ const Eye: React.FC<{ x: number; y: number; r: number; mood: Mood; ring?: string
     </g>
   );
 
-const Brow: React.FC<{ x: number; y: number; w: number; mood: Mood }> = ({ x, y, w, mood }) => {
+// `right` mirrors the brow for the right eye; without it, a sad face looks angry on one side.
+const Brow: React.FC<{ x: number; y: number; w: number; mood: Mood; right?: boolean }> = ({ x, y, w: width, mood, right }) => {
+  const w = right ? -width : width;
   if (mood === "angry") return <line x1={x - w / 2} y1={y - 10} x2={x + w / 2} y2={y + 6} stroke="#111" strokeWidth={8} strokeLinecap="round" />;
   if (mood === "sad") return <line x1={x - w / 2} y1={y + 4} x2={x + w / 2} y2={y - 10} stroke="#111" strokeWidth={7} strokeLinecap="round" />;
   return null;
@@ -126,7 +128,7 @@ const cat = ({ mood, color = "#f2a65a", legSwing, blink, talk, look }: DrawArgs)
       <Eye x={42} y={-172} r={14} mood={mood} blink={blink} look={look} />
       <Eye x={84} y={-172} r={14} mood={mood} blink={blink} look={look} />
       <Brow x={42} y={-194} w={26} mood={mood} />
-      <Brow x={84} y={-194} w={26} mood={mood} />
+      <Brow x={84} y={-194} w={26} mood={mood} right />
       <polygon points="58,-150 70,-150 64,-142" fill="#ff7096" />
       <Mouth x={64} y={-132} w={30} mood={mood} talk={talk} />
       <g stroke="#333" strokeWidth={3}>
@@ -153,7 +155,7 @@ const frog = ({ mood, color = "#5cc95f", legSwing, blink, talk, look }: DrawArgs
       <Eye x={-48} y={-152} r={24} mood={mood} blink={blink} look={look} />
       <Eye x={48} y={-152} r={24} mood={mood} blink={blink} look={look} />
       <Brow x={-48} y={-186} w={36} mood={mood} />
-      <Brow x={48} y={-186} w={36} mood={mood} />
+      <Brow x={48} y={-186} w={36} mood={mood} right />
       <Mouth x={0} y={-98} w={110} mood={mood} talk={talk} />
     </g>
   ),
@@ -180,7 +182,7 @@ const bean = ({ mood, color = "#ff5d73", legSwing, blink, talk, look, missingLeg
       <Eye x={-25} y={-175} r={20} mood={mood} blink={blink} look={look} />
       <Eye x={30} y={-175} r={20} mood={mood} blink={blink} look={look} />
       <Brow x={-25} y={-205} w={30} mood={mood} />
-      <Brow x={30} y={-205} w={30} mood={mood} />
+      <Brow x={30} y={-205} w={30} mood={mood} right />
       <Mouth x={2} y={-128} w={50} mood={mood} talk={talk} />
     </g>
   ),

@@ -1,11 +1,11 @@
 # Writing a story Short
 
-**From 2026-12-14 every Short is a movie: start at "THE MOVIE STYLE" below.**
+**From 2026-12-14 every Short is a movie with a real script: read "THE SCRIPT" first, then
+"THE MOVIE STYLE". Where anything below disagrees with them, they win.**
 
 Each Short is one JSON file in `stories/<id>.json`. `node scripts/make.mjs stories/<id>.json`
 turns it into `out/shorts/<id>/<id>.mp4` (plus preview stills and `upload.txt`).
-**Model story:** `stories/2026-11-24-bridge-break.json`, the first Short in the new
-format. Read it before writing.
+**Model story:** `stories/2026-12-14-red-umbrella.json`. Read it before writing.
 
 ## Why the format changed (2026-11-24)
 
@@ -17,6 +17,100 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-14: THE SCRIPT (overrides every story rule below)
+
+The owner asked why our scripts were so bad, watched "The Street of Open Umbrellas" and said
+to write them like that one from now on. **Model:** `stories/2026-12-14-red-umbrella.json`
+and its film `src/movie/films/2026-12-14-red-umbrella.tsx`. Read both completely before
+writing. How a Short LOOKS is still THE MOVIE STYLE below.
+
+**What was wrong:** Pip only watched, nothing could be lost, the rule was explained to the
+viewer, and the answer was always "they were being kind". The animated story Shorts with
+1.4M to 3.7M views that we read do the opposite: the storyteller is in trouble, something big
+can be lost, it gets worse against a clock, and a small detail from early on returns at the end.
+
+### The eight beats (190-235 words, 14-22 scenes, about 70-85 seconds)
+
+1. **The rule, and Pip breaks it.** Two short sentences: "Nobody here may ever close an
+   umbrella. Yesterday, I closed one." The second says what HE did. Never "In our town".
+2. **The strange place**, with one exact number and no reason: "Nine hundred umbrellas hang
+   over Market Street. Sun, rain, snow. Always open."
+3. **Pip asks, and is refused.** "I'm Pip, the mailman." Someone who knows won't tell him, in a
+   funny line that fits his big mouth. The catchphrase goes on this scene.
+4. **The mistake**, for a small human reason, done in one action and one sound: "So I shut it.
+   Click." Then everyone reacts as if something terrible happened, and nobody says why.
+5. **The clock starts.** "The six o'clock train," she whispered. And she ran.
+6. **The past, as a little film of its own.** Not "they do it because...": show the day it
+   began, one action per sentence, ending on the cruel turn ("So did she." "It left."). The
+   **plant** is said here: "find my red umbrella, and stand very still."
+7. **Pip sees what his mistake is doing, right now**, and tries to undo it. It fails first
+   (stuck), the clock gets louder (the whistle), then he does it with something only he has
+   (his mailbag).
+8. **The payoff, quiet.** The plant comes back in the same words, now as an action: "He walked
+   under it, and stood very still." One short line of dialogue that is NOT about feelings
+   ("You're late," she said.). Then the loop line, which runs back into the rule.
+
+### How every line is written
+
+- **Say what happened, never what it means.** No "because", "you see", "that's why they" or
+  "it turns out" to explain the secret. No "she loved him", no "kindness". If viewers can work
+  it out from two pictures, don't say it.
+- **Short lines at the big moments.** Three to eight words when it hurts or when it turns. A
+  one-word line ("Red.") is a scene of its own, so it gets its own picture and a breath.
+- **Each line causes the next one.** Between any two lines you can say "so" or "but", never
+  "and then".
+- **Exact, ordinary things**: a tulip, a mailbag, bread, the six o'clock train.
+- **One joke early, none after the clock starts** until the last line of dialogue.
+- **Nobody is evil and nothing is magic.** The trouble is a small mistake with a big cost. No
+  death and no illness, as before.
+- **No lucky coincidence saves them.** A coincidence may start the trouble, never fix it.
+- Read it aloud with no pictures. If a line can go and the story still works, cut it.
+
+### Not the same story again
+
+The model is a skeleton, not a plot. **Never again: an umbrella, a lost child, a train, "find
+my ... and stand still", thirty years of waiting.** Change who is hurt, what is at stake, what
+the clock is and what Pip did. Some different troubles: he delivered the letter that must never
+be delivered; he fixed the bell that must stay broken; he told the one secret; he sat in the
+kept chair; he opened the shop on the closed day; he said the name nobody says. Some different
+things to lose: a friendship, a job, a wedding, a home, a last chance to say sorry, a dog, a
+place in a race, a whole town's trust in Pip. Some different clocks: the tide, a wedding
+starting, a shop closing, a candle burning down, a truck leaving, the last bus, snow coming,
+someone walking up the stairs. The reason is not always an old sadness: it can be a promise, a
+trick, a debt, a joke that got too big or a secret plan. LOG.md shows what is used up.
+
+### In the story file
+
+- `"plan"` replaces `opens` and `closes` (don't write those). Fill it in first:
+  `want`, `trouble` (what Pip did), `stakes` (who loses what, for good), `clock`, and
+  `plant`: the 1-4 words that are said in the first half and again, the same, in the last third.
+- `"catchphrase": "after"` goes on the scene where Pip introduces himself, not on scene 1.
+- The last line ends with "..." and runs straight into the rule: "So I don't care how sunny it
+  gets..." → "Nobody here may ever close an umbrella."
+- Still enforced from the reach rules: rule first (10 words or fewer), title = the question,
+  "Send this to ...", a comment that starts with "Who".
+
+### Score it before you draw anything
+
+Write the whole script for the best 2 of your 5 premises, then score each 1-5 and draw only
+the winner, and only if nothing is under 4. Rewrite until it is.
+**Trouble** (is Pip in it up to his neck by scene 4?) · **Stakes** (could someone lose
+something for good?) · **Clock** (would a viewer at the halfway point need to see the end?) ·
+**Payoff** (does the plant come back and mean something new?) · **Plain words** (no explaining,
+no lesson) · **Fresh** (nothing like the model or LOG.md).
+
+### Film notes from the model
+
+- Give the person we must recognise years later one unmistakable thing (the son's yellow scarf).
+- The important object has a colour nothing else has: one red umbrella among twenty-seven.
+- `c.at("word")` finds the FIRST time a word is said in that line. If the word comes twice
+  ("I climbed. ... I hit it"), time the action on a different word.
+- The eyes look for the thing: cut blue, yellow, green, then hold on the closed red one.
+
+Judge on 2026-12-27 with the movie style: stayed % and average seconds watched. These run ~80 s,
+so compare SECONDS watched with the 45 s Shorts, not only the percentage. If most viewers leave
+before 40 s in 4 or more of them, tell the owner and suggest a shorter cut.
+
 ## OWNER DECISION 2026-12-13 (evening): THE MOVIE STYLE, AND ONLY THE MOVIE STYLE (overrides everything below)
 
 The owner watched "The Fence of Lone Shoes" movie and said: "from now on we have to make
@@ -25,14 +119,14 @@ animated film like that one: full screen, a drawn set for each place, a moving c
 close-ups and a cut on each line. No split screen, no gameplay bottom, no emoji scenery, no
 hook card, no follow card. `scripts/make.mjs` enforces it: a story without a film is refused.
 
-**Model:** `stories/2026-12-13-lone-shoes-movie.json` and its film
-`src/movie/films/2026-12-13-lone-shoes-movie.tsx`. Read both completely before writing.
+**Models:** `src/movie/films/2026-12-14-red-umbrella.tsx` (newest, read it completely) and
+`src/movie/films/2026-12-13-lone-shoes-movie.tsx`.
 
 ### The two files of a Short
 
 1. `stories/<id>.json`: `"format": "movie"`, plus id, title, youtube, logline, comment,
-   narrator, music, keywords, cast and scenes. A scene is only `id`, `text`, `speaker`,
-   `opens` (or `closes` on the last) and, on scene 1, `"catchphrase": "after"`. Ids are
+   plan, narrator, music, keywords, cast and scenes. A scene is only `id`, `text`,
+   `speaker` and, where Pip introduces himself, `"catchphrase": "after"`. Ids are
    single lowercase words. No setting, light, actors, stickers, hook, followCard or bottom.
 2. `src/movie/films/<id>.tsx`: exports `film` with `shots` (one function per scene id) and
    `beats` (sounds on words). Any new place or object is drawn in this file, as SVG.
@@ -41,11 +135,10 @@ hook card, no follow card. `scripts/make.mjs` enforces it: a story without a fil
 
 ### The story
 
-Still holds from below: Pip of Yapton (the biggest yapper in town), voice liam, rule first
-with no lead-in, connected opens/closes, believable hidden reason, emotional reveal, loop
-ending, question title, "Send this to ...", a "Who ..." comment, at most 3 Shorts and 2
-Reels a day. Different for movies: 135-165 words (45-55 s), 8-12 scenes, scene 1 up to 20
-words. Choose a rule you can SHOW: a place with one strange thing in it (a fence of shoes).
+THE SCRIPT above. Still holds from below: Pip of Yapton (the biggest yapper in town), voice
+liam, rule first with no lead-in, believable hidden reason, loop ending, question title,
+"Send this to ...", a "Who ..." comment, at most 3 Shorts and 2 Reels a day. Scene 1 has up to
+20 words. Choose a rule you can SHOW: a place with one strange thing in it (a fence of shoes).
 
 ### How to film it
 
@@ -54,7 +147,7 @@ world point in the middle of the frame and the zoom: 1.0 shows a whole street, 2
 person, 3+ a face or an object. The frame shows 1080 / z by 1920 / z of the world.
 
 1. **Frame 0 is a close-up of the strange thing, already moving**, then the camera pulls back
-   to show the whole place. After scene 1, Pip shouts the catchphrase into the lens.
+   to show the whole place. After he introduces himself, Pip shouts the catchphrase into the lens.
 2. **Cut or move on every line.** The camera never stands still: `lerpCam` with `ease`.
    A line with two facts gets two shots, cut on the word (`c.at("word", fallback)`).
 3. **Show exactly what the line says, when it is said.** Time every action with `c.at`. If a

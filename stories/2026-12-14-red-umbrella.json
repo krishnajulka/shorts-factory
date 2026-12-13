@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-14-red-umbrella",
+  "title": "The Street of Open Umbrellas",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here close an umbrella? ☂️",
+    "description": "Send this to the mum who never stops waiting up for you. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "umbrella",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman closes the one umbrella nobody may close, on the very evening the man it was hung up for is searching the street from the station. He has until the train leaves to open it again.",
+  "comment": "Who would still be waiting for you after thirty years? ☂️",
+  "plan": {
+    "want": "Pip wants dry letters, so he shuts the umbrella that drips on them.",
+    "trouble": "Pip himself breaks the rule in the second sentence.",
+    "stakes": "Rosa's lost son can only find her by that one red umbrella.",
+    "clock": "The six o'clock train is about to leave.",
+    "plant": "very still"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "umbrella",
+    "umbrellas",
+    "red",
+    "train",
+    "rosa",
+    "lost",
+    "still",
+    "late",
+    "secret"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "rosa": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "Rosa"
+    },
+    "son": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "Son"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may ever close an umbrella. Yesterday, I closed one.",
+      "speaker": "pip"
+    },
+    {
+      "id": "street",
+      "text": "Nine hundred umbrellas hang over Market Street. Sun, rain, snow. Always open.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked old Rosa why. She said, \"You can't keep a secret, Pip,\" and sold me a tulip.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "drip",
+      "text": "Then the red one dripped on my letters. So I shut it. Click.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The whole street went quiet. The baker dropped his bread.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "Rosa looked at the clock. \"The six o'clock train,\" she whispered. And she ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lost",
+      "text": "Thirty years ago, Rosa lost her little boy in this market. It was pouring.",
+      "speaker": "pip"
+    },
+    {
+      "id": "told",
+      "text": "She'd always told him, \"If you're lost, find my red umbrella, and stand very still.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "stopped",
+      "text": "Then the rain stopped. And everyone closed their umbrellas. So did she.",
+      "speaker": "pip"
+    },
+    {
+      "id": "train",
+      "text": "He climbed on a train to look for her. It left.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hung",
+      "text": "She never closed hers again. And the town hung up the rest, so he could spot this street from any train.",
+      "speaker": "pip"
+    },
+    {
+      "id": "man",
+      "text": "I looked up. A man stood on the platform, searching our street.",
+      "speaker": "pip"
+    },
+    {
+      "id": "blue",
+      "text": "Blue.",
+      "speaker": "pip"
+    },
+    {
+      "id": "yellow",
+      "text": "Yellow.",
+      "speaker": "pip"
+    },
+    {
+      "id": "green",
+      "text": "Green.",
+      "speaker": "pip"
+    },
+    {
+      "id": "turn",
+      "text": "He picked up his suitcase, and turned around.",
+      "speaker": "pip"
+    },
+    {
+      "id": "climb",
+      "text": "I climbed. The umbrella was stuck. The whistle blew. I hit it with my mailbag. Click.",
+      "speaker": "pip"
+    },
+    {
+      "id": "red",
+      "text": "Red.",
+      "speaker": "pip"
+    },
+    {
+      "id": "still",
+      "text": "His suitcase fell over. He walked under it, and stood very still.",
+      "speaker": "pip"
+    },
+    {
+      "id": "late",
+      "text": "Rosa took his hand. \"You're late,\" she said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So I don't care how sunny it gets...",
+      "speaker": "pip"
+    }
+  ]
+}
