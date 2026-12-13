@@ -174,10 +174,12 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
   ode: (c) => {
     const slipped = c.at("slipped", c.dur * 0.6);
     const sh = FENCE_SHOES[TAKEN_SHOE];
+    // He stands beside the boot, so it never hangs in front of his face.
+    const stand = sh.x + 160;
     const fog = <Fog frame={c.frame} />;
     if (c.t < slipped) {
-      const odeX = interpolate(c.t, [0.2, slipped - 0.2], [2350, sh.x + 90], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-      const walking = odeX > sh.x + 95;
+      const odeX = interpolate(c.t, [0.2, slipped - 0.2], [2350, stand], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const walking = odeX > stand + 5;
       const limp = walking ? Math.abs(Math.sin(c.frame / 10)) * 18 : 0;
       return {
         cam: lerpCam({ x: 1500, y: GROUND - 520, z: 1.05 }, { x: 1400, y: GROUND - 380, z: 1.4 }, ease(c.t, 0, slipped)),
@@ -192,23 +194,25 @@ const SHOTS: Record<string, (c: Ctx) => Shot> = {
         grey: true,
       };
     }
-    // Close-up: the boot comes off its string and tucks into his coat (his belly, not his head),
-    // framed high enough that the captions never cover it.
-    const lift = ease(c.t, slipped, slipped + 0.9);
-    const coat = { x: sh.x + 90 - 35, y: GROUND - 150 };
-    const bootX = interpolate(lift, [0, 1], [sh.x, coat.x]);
-    const bootY = interpolate(lift, [0, 1], [sh.y, coat.y]) - Math.sin(lift * Math.PI) * 40;
+    // Close-up: the boot comes down off its string into his hand on "boot", then slides in
+    // behind his coat by "coat". It is drawn behind him, so the coat hides it.
+    const under = c.at("under", c.dur * 0.85);
+    const grab = ease(c.t, slipped + 0.1, c.at("boot", c.dur * 0.8) + 0.1);
+    const tuck = ease(c.t, under, Math.max(under + 0.4, c.at("coat", c.dur * 0.95) + 0.1));
+    const hand = { x: stand - 150, y: GROUND - 185 };
+    const bootX = sh.x + (hand.x - sh.x) * grab + (stand - 20 - hand.x) * tuck;
+    const bootY = sh.y + (hand.y - sh.y) * grab + 25 * tuck;
     return {
-      cam: lerpCam({ x: sh.x + 50, y: GROUND - 230, z: 2.4 }, { x: sh.x + 60, y: GROUND - 240, z: 2.7 }, ease(c.t, slipped, c.dur + TAIL)),
+      cam: lerpCam({ x: sh.x + 150, y: GROUND - 230, z: 2.1 }, { x: sh.x + 150, y: GROUND - 240, z: 2.35 }, ease(c.t, slipped, c.dur + TAIL)),
       set: <Square mood="day" frame={c.frame} taken={TAKEN_SHOE} wind={0.4} />,
       actors: (
         <>
-          {who(c, "ode", sh.x + 90, { mood: "happy", flip: true })}
-          {lift < 1 ? (
-            <g transform={`translate(${bootX} ${bootY}) rotate(${(1 - lift) * 12 - lift * 70}) scale(${1 - lift * 0.5})`} opacity={1 - Math.max(0, lift - 0.65) / 0.35}>
+          {tuck < 1 ? (
+            <g transform={`translate(${bootX} ${bootY}) rotate(${12 * (1 - grab) - 10 * tuck})`}>
               <Shoe color={sh.color} s={0.62} boot />
             </g>
           ) : null}
+          {who(c, "ode", stand, { mood: "happy", flip: true })}
         </>
       ),
       fx: fog,
