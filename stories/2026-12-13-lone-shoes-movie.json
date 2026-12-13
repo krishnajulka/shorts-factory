@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-13-lone-shoes-movie",
+  "title": "The Fence of Lone Shoes (movie)",
+  "format": "movie",
+  "youtube": {
+    "title": "Why does nobody here throw away a single shoe? 👟",
+    "description": "Send this to someone who makes sure nobody gets left behind. #shorts #story #kindness #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "kindness",
+      "wholesome",
+      "animation",
+      "storytime",
+      "town",
+      "shoes"
+    ]
+  },
+  "logline": "Pip the mailman tells how his town keeps every single shoe on a fence by law, until he watches two neighbours swap one shoe each: they each have only one foot, and shops only sell pairs.",
+  "comment": "Who helped you when you were missing something small? 🥹",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "shoe",
+    "shoes",
+    "fence",
+    "king",
+    "yap",
+    "secret",
+    "pairs",
+    "boot",
+    "sneaker",
+    "yapper"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "The King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "The Baker"
+    },
+    "ode": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "Mr. Ode"
+    },
+    "nina": {
+      "species": "bean",
+      "color": "#f783ac",
+      "name": "Nina"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Every lone shoe in Yapton must hang on one fence. Bin one, and you owe the king a gold coin.",
+      "opens": "Who would make a law about one lone shoe, and who tells us?",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman, and the biggest yapper in town. Tell me a secret, and the whole town knows by lunch.",
+      "opens": "Who in town laughed at the fence?",
+      "speaker": "pip"
+    },
+    {
+      "id": "baker",
+      "text": "The baker laughed at the fence. \"Who on earth needs one old shoe?\"",
+      "opens": "Who would ever need one old shoe or boot?",
+      "speaker": "pip"
+    },
+    {
+      "id": "ode",
+      "text": "One foggy Thursday, old Mr. Ode limped to the fence and slipped a brown boot under his coat.",
+      "opens": "Whose door did Mr. Ode take the boot to?",
+      "speaker": "pip"
+    },
+    {
+      "id": "door",
+      "text": "I followed him to Nina's blue door. She opened it on one crutch, holding a red sneaker.",
+      "opens": "Why a red sneaker? Was it a swap, a boot for a sneaker?",
+      "speaker": "pip"
+    },
+    {
+      "id": "swap",
+      "text": "They swapped without a word. A right boot for her. A left sneaker for him.",
+      "opens": "Why do Mr. Ode and Nina each need only one, left or right?",
+      "speaker": "pip"
+    },
+    {
+      "id": "why",
+      "text": "Mr. Ode lost his right leg at the mill. Nina was born without a left foot. Shops only sell pairs.",
+      "opens": "Did the king make his shoe law for them?",
+      "speaker": "pip"
+    },
+    {
+      "id": "king",
+      "text": "The king made that law for them years ago, and never told anyone why.",
+      "opens": "Did Pip open his mouth and tell everyone?",
+      "speaker": "pip"
+    },
+    {
+      "id": "yap",
+      "text": "My mouth was already opening. \"Yap, yap...\" Then I saw them laughing together.",
+      "opens": "Did the biggest yapper tell, or keep the secret?",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "For once, the biggest yapper in Yapton kept a secret. And that's why",
+      "closes": "Every lone shoe in Yapton hangs on one fence so Mr. Ode and Nina can each find theirs, and Pip keeps it secret.",
+      "speaker": "pip"
+    }
+  ]
+}

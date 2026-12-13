@@ -1,5 +1,7 @@
 # Writing a story Short
 
+**From 2026-12-14 every Short is a movie: start at "THE MOVIE STYLE" below.**
+
 Each Short is one JSON file in `stories/<id>.json`. `node scripts/make.mjs stories/<id>.json`
 turns it into `out/shorts/<id>/<id>.mp4` (plus preview stills and `upload.txt`).
 **Model story:** `stories/2026-11-24-bridge-break.json`, the first Short in the new
@@ -14,6 +16,74 @@ argue. The channels breaking out in our exact style (bean-body cartoon character
 narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 167M
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
+
+## OWNER DECISION 2026-12-13 (evening): THE MOVIE STYLE, AND ONLY THE MOVIE STYLE (overrides everything below)
+
+The owner watched "The Fence of Lone Shoes" movie and said: "from now on we have to make
+videos like these only, make it the guideline". Every Short from **2026-12-14** is a small
+animated film like that one: full screen, a drawn set for each place, a moving camera,
+close-ups and a cut on each line. No split screen, no gameplay bottom, no emoji scenery, no
+hook card, no follow card. `scripts/make.mjs` enforces it: a story without a film is refused.
+
+**Model:** `stories/2026-12-13-lone-shoes-movie.json` and its film
+`src/movie/films/2026-12-13-lone-shoes-movie.tsx`. Read both completely before writing.
+
+### The two files of a Short
+
+1. `stories/<id>.json`: `"format": "movie"`, plus id, title, youtube, logline, comment,
+   narrator, music, keywords, cast and scenes. A scene is only `id`, `text`, `speaker`,
+   `opens` (or `closes` on the last) and, on scene 1, `"catchphrase": "after"`. Ids are
+   single lowercase words. No setting, light, actors, stickers, hook, followCard or bottom.
+2. `src/movie/films/<id>.tsx`: exports `film` with `shots` (one function per scene id) and
+   `beats` (sounds on words). Any new place or object is drawn in this file, as SVG.
+   `make.mjs` writes `films/index.ts` by itself. Never change `kit.tsx`, `sets.tsx`,
+   `StoryMovie.tsx` or an older film for a new story.
+
+### The story
+
+Still holds from below: Pip of Yapton (the biggest yapper in town), voice liam, rule first
+with no lead-in, connected opens/closes, believable hidden reason, emotional reveal, loop
+ending, question title, "Send this to ...", a "Who ..." comment, at most 3 Shorts and 2
+Reels a day. Different for movies: 135-165 words (45-55 s), 8-12 scenes, scene 1 up to 20
+words. Choose a rule you can SHOW: a place with one strange thing in it (a fence of shoes).
+
+### How to film it
+
+The world is 2400 wide, feet stand on `GROUND` (1420), the frame is 1080 x 1920. `cam` is the
+world point in the middle of the frame and the zoom: 1.0 shows a whole street, 2-2.5 one
+person, 3+ a face or an object. The frame shows 1080 / z by 1920 / z of the world.
+
+1. **Frame 0 is a close-up of the strange thing, already moving**, then the camera pulls back
+   to show the whole place. After scene 1, Pip shouts the catchphrase into the lens.
+2. **Cut or move on every line.** The camera never stands still: `lerpCam` with `ease`.
+   A line with two facts gets two shots, cut on the word (`c.at("word", fallback)`).
+3. **Show exactly what the line says, when it is said.** Time every action with `c.at`. If a
+   boot goes under a coat, it must leave on "boot" and be gone on "coat", not before.
+4. **At least 4 different places** in a film, at least 2 of them newly drawn for this story.
+   Don't reuse the shoe fence (`Square`, `Fence`) as the main place of a new story.
+5. **Light tells the feeling:** day for the rule, fog or `grey` for the mystery, `sepia` for
+   the past, dusk and `warm` for the reveal.
+6. **The last shot ends on the first shot of the film**, so the Short loops.
+7. **Bodies match the story.** Someone with one leg has one leg in every shot (`missingLeg`,
+   `cane`); hats, colours and what people hold stay the same from shot to shot.
+8. **Nothing floats over a face.** An object starts beside a character, goes to the hand and
+   then where it belongs. Things hidden under or behind someone are drawn before them.
+9. **Captions own the band around screen y 1500.** Keep faces, mouths and the important object
+   above about y 1400: screen y = 960 + (world y - cam.y) * z.
+10. Real hats only: `"🧢"` for Pip, `"chefhat"` for the baker, `"crown"` for the king. Never a
+    whole person emoji as a hat. Sounds are files in `public/sfx/`.
+
+### Check it
+
+`node scripts/make.mjs stories/<id>.json --check` validates the story and type-checks the
+film. `--stills-only` renders a small draft and puts about one picture per second on
+`out/shorts/<id>/stills/sheet-*.jpg`. **Look at every sheet** with rules 1-10 in hand, fix,
+repeat. The full command makes one full-screen film, `out/shorts/<id>/<id>.ig.mp4`, used for
+both YouTube and Instagram. Never fall back to the old style; if a film can't be made to
+work, skip the Short and say why in the report.
+
+Judge the movie style on 2026-12-27 (8 or more movies with 48 h of data): stayed % and average
+% watched against the Shorts before it, which had 51% and 59%.
 
 ## OWNER DECISION 2026-12-13: THE REACH RULES (overrides everything below)
 

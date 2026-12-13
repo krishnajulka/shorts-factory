@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { FPS, StoryShort, calculateMetadata } from "./engine/StoryShort";
 import { RenderStory } from "./engine/types";
+import { StoryMovie, movieMetadata } from "./movie/StoryMovie";
 import { Avatar } from "./Avatar";
 import { Parkour } from "./satisfying/Parkour";
 import { PARKOUR_CLIP_SECONDS } from "./satisfying/ParkourClip";
@@ -31,6 +32,17 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{ story: preview.story as RenderStory, full: true }}
         calculateMetadata={calculateMetadata}
+      />
+      {/* The movie style, used for every Short from 2026-12-14 (src/movie/). */}
+      <Composition
+        id="StoryMovie"
+        component={StoryMovie}
+        durationInFrames={300}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ story: preview.story as RenderStory }}
+        calculateMetadata={movieMetadata}
       />
       {/* Live 3D parkour run, pre-rendered on a PC into public/clips/ by
           scripts/render-parkour-clips.mjs (too slow to render on the GPU-less cloud). */}

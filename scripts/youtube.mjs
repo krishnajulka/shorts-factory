@@ -137,6 +137,7 @@ const TEST_START = "2026-12-04";
 // frame, so every story from 2026-12-14 goes up full screen.
 const REACH_START = "2026-12-14";
 const layoutFor = (story) => {
+  if (story.format === "movie") return "full"; // a movie has one render, full screen
   if (story.youtubeLayout === "full" || story.youtubeLayout === "split") return story.youtubeLayout;
   if (story.id && story.id >= REACH_START) return "full";
   if (!story.id || story.id < TEST_START) return "split";

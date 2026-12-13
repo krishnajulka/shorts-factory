@@ -3,7 +3,7 @@
 // 1. validates the story  2. voiceover + caption alignment  3. renders the MP4,
 // preview stills and upload text into out/shorts/<id>/.
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { NARRATORS, elevenLabsKey } from "./voiceover-elevenlabs.mjs";
@@ -45,9 +45,20 @@ const isReachStory = (story) => /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")
 // Unfinished last words that run straight back into the first line when the Short loops.
 const LOOP_ENDS = ["that's why", "that is why", "which is why", "and why", "because", "ever since", "so now", "so", "and so"];
 
+// Owner decision 2026-12-13: "from now on we have to make videos like these only". Every
+// Short from 2026-12-14 is a movie: an animated film drawn for that story in
+// src/movie/films/<id>.tsx (see STORY_GUIDE.md, THE MOVIE STYLE). The scene fields of the
+// old engine (setting, light, actors, hook card, follow card, bottom) are not used.
+const MOVIE_START = "2026-12-14";
+const isMovieStory = (story) => story.format === "movie" || (/^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= MOVIE_START);
+const MOVIE_WORDS = [135, 165]; // the approved movie has 164 words and runs 54 s
+const FILMS = join(root, "src/movie/films");
+const filmPath = (id) => join(FILMS, `${id}.tsx`);
+
 // Returns a list of human-readable problems; empty means the story is valid.
 const validate = (story) => {
   const errors = [];
+  const movie = isMovieStory(story);
   const need = (cond, msg) => cond || errors.push(msg);
   need(/^[a-z0-9-]+$/.test(story.id ?? ""), `id must be kebab-case, got "${story.id}"`);
   need(story.youtube?.title && story.youtube?.description && Array.isArray(story.youtube?.tags), "youtube.title/description/tags are required");
@@ -67,13 +78,13 @@ const validate = (story) => {
     need(story.youtube?.title?.trim().endsWith(`(Part ${story.series.part})`), `series episodes need a YouTube title ending with "(Part ${story.series?.part})"`);
   }
   // Retention: an on-screen hook from frame 0, a short first line, a short Short.
-  need(typeof story.hook === "string" && story.hook.length >= 8 && story.hook.length <= 40, "hook (on-screen text for the first 3s) is required, 8-40 characters");
+  need(movie || typeof story.hook === "string" && story.hook.length >= 8 && story.hook.length <= 40, "hook (on-screen text for the first 3s) is required, 8-40 characters");
   const firstLine = (story.scenes?.[0]?.text ?? "").split(/[.!?]/)[0].split(/\s+/).filter(Boolean).length;
-  const reach = isReachStory(story);
+  const reach = movie || isReachStory(story);
   if (reach) need(firstLine <= 10, `the first sentence of scene 1 must be 10 words or fewer (has ${firstLine}): it is the rule, said in under 2 seconds`);
   need(firstLine <= 12, `the first sentence of scene 1 must be 12 words or fewer (has ${firstLine}) — the hook has to land in under 2.5 seconds`);
   const firstScene = (story.scenes?.[0]?.text ?? "").split(/\s+/).filter(Boolean).length;
-  need(firstScene <= 16, `scene 1 must be 16 words or fewer (has ${firstScene}) — cut to scene 2 within ~3 s so the opening never sits still`);
+  need(firstScene <= (movie ? 20 : 16), `scene 1 must be ${movie ? 20 : 16} words or fewer (has ${firstScene}) — cut to scene 2 within ~3 s so the opening never sits still`);
   need(story.hookCard === undefined || typeof story.hookCard === "boolean", "hookCard must be true or false");
   need(story.followCard === undefined || typeof story.followCard === "string", "followCard must be text");
   const totalWords = (story.scenes ?? []).reduce((n, s) => n + (s.text ?? "").split(/\s+/).filter(Boolean).length, 0);
@@ -81,7 +92,8 @@ const validate = (story) => {
   if (growth) {
     // Growth plan 2026-12-12 (owner said yes): every format stopped near 1,000 views at
     // 25-35 s, trending story Shorts run a median 83 s, so test ~45 s first.
-    need(totalWords >= GROWTH_WORDS[0] && totalWords <= GROWTH_WORDS[1], `narration is ${totalWords} words; keep it ${GROWTH_WORDS[0]}-${GROWTH_WORDS[1]} (about 40-50 seconds once pauses are squeezed)`);
+    const [minWords, maxWords] = movie ? MOVIE_WORDS : GROWTH_WORDS;
+    need(totalWords >= minWords && totalWords <= maxWords, `narration is ${totalWords} words; keep it ${minWords}-${maxWords} (about 45-55 seconds)`);
     need((story.scenes?.length ?? 0) >= 8 && (story.scenes?.length ?? 0) <= 12, `${story.scenes?.length} scenes; use 8-12 for a ~45 s Short`);
   } else {
     // Owner decision 2026-11-29: 45-60 s Shorts were swiped away (Instagram skip 38-43%,
@@ -123,7 +135,7 @@ const validate = (story) => {
       const m = (s.actors ?? []).find((a) => a.who === key);
       if (m) need(m.hat === "🧢", `scene "${s.id}": ${name} always wears his mail cap ("hat": "🧢")`);
     }
-    need((story.scenes ?? []).filter((s) => (s.actors ?? []).some((a) => a.who === key)).length >= 3, `${name} should be on screen in at least 3 scenes: we watch the town through his eyes`);
+    need(movie || (story.scenes ?? []).filter((s) => (s.actors ?? []).some((a) => a.who === key)).length >= 3, `${name} should be on screen in at least 3 scenes: we watch the town through his eyes`);
   }
   if (growth) {
     // Growth plan 2026-12-12: win the first second. The hook card shows the rule itself,
@@ -131,16 +143,16 @@ const validate = (story) => {
     // follow, tied to the next story.
     const keyWords = (t) => new Set((String(t).toLowerCase().match(/[a-z']{3,}/g) ?? []).filter((w) => !["our", "the", "and", "town", "every", "nobody", "everyone", "one"].includes(w)).map((w) => w.slice(0, 4)));
     const ruleWords = keyWords(firstSentence);
-    need([...keyWords(story.hook)].some((w) => ruleWords.has(w)), `the hook card must show the rule from the first sentence (share its key word), e.g. "NO LOCKED DOORS 🚪" for "In our town, nobody locks their door"`);
+    need(movie || [...keyWords(story.hook)].some((w) => ruleWords.has(w)), `the hook card must show the rule from the first sentence (share its key word), e.g. "NO LOCKED DOORS 🚪" for "In our town, nobody locks their door"`);
     const firstWords = new Set(firstSentence.split(/\s+/).map(clean));
     const opener = story.scenes?.[0] ?? {};
     const moves = (opener.actors ?? []).some((a) => (a.action && a.action !== "idle" && (!a.at || firstWords.has(clean(a.at)))) || (a.changes ?? []).some((c) => firstWords.has(clean(c.at))));
-    need(moves, `scene 1: something must visibly happen while the rule is said: give an actor an "action" (not idle) with no "at" or with "at" on a word of the first sentence`);
+    need(movie || moves, `scene 1: something must visibly happen while the rule is said: give an actor an "action" (not idle) with no "at" or with "at" on a word of the first sentence`);
     if (reach) {
       // Reach plan 2026-12-13: the strange thing is already happening at frame 0, not
       // only Pip walking in. Another actor moves from the very first frame (no "at").
       const strange = (opener.actors ?? []).some((a) => a.who !== "pip" && a.action && !["idle", "enter"].includes(a.action) && !a.at);
-      need(strange, `scene 1: the strange thing must already be happening at frame 0: give an actor other than Pip an "action" (not idle or enter) with NO "at", e.g. the shoe "float" or "spin"`);
+      need(movie || strange, `scene 1: the strange thing must already be happening at frame 0: give an actor other than Pip an "action" (not idle or enter) with NO "at", e.g. the shoe "float" or "spin"`);
       // Searchable title: the question the Short answers, in plain words.
       const title = String(story.youtube?.title ?? "");
       need(/\?/.test(title) && !/^(in (our|my) town|what if)/i.test(title), `the YouTube title is the question the Short answers, in plain searchable words, ending with "?": e.g. "Why does nobody here throw away a single shoe? 👟" (has "${title}")`);
@@ -155,7 +167,7 @@ const validate = (story) => {
       need(endsOpen, `loop ending: the last line stops on unfinished words that run straight into the first line when the Short restarts, e.g. "...and that's why…" before "Nobody here throws away a single shoe." End on one of: ${LOOP_ENDS.join(", ")} (no full stop)`);
       need(last.catchphrase === undefined, `loop ending: no catchphrase on the last scene, so the Short restarts straight into the rule`);
     }
-    need(typeof story.followCard === "string" && story.followCard.length >= 8 && story.followCard.length <= 40 && /follow/i.test(story.followCard), `"followCard" is required (8-40 characters with FOLLOW), shown over the last 1.5 s: e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"`);
+    need(movie || typeof story.followCard === "string" && story.followCard.length >= 8 && story.followCard.length <= 40 && /follow/i.test(story.followCard), `"followCard" is required (8-40 characters with FOLLOW), shown over the last 1.5 s: e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"`);
   }
   if (String(story.id ?? "") >= "2026-12-05" && day && !ourTown) {
     need(
@@ -173,7 +185,7 @@ const validate = (story) => {
   // Owner decision 2026-12-11: show what the line says as a real, smooth action,
   // never a vibrating character. A line about falling needs a body that falls; a
   // line about crying needs tears. "shake" is only for a "no" head-shake.
-  if (String(story.id ?? "") >= "2026-12-11" && !["2026-12-11-six-minutes", "2026-12-11-skateboard-mum"].includes(story.id)) {
+  if (!movie && String(story.id ?? "") >= "2026-12-11" && !["2026-12-11-six-minutes", "2026-12-11-skateboard-mum"].includes(story.id)) {
     for (const s of story.scenes ?? []) {
       const acts = (s.actors ?? []).map((a) => a.action);
       const said = String(s.text ?? "").toLowerCase();
@@ -219,8 +231,8 @@ const validate = (story) => {
     const spoken = new Set((s.text ?? "").split(/\s+/).map(clean));
     const words = (s.text ?? "").split(/\s+/).length;
     need(words >= 5 && words <= 22, `${where}: text should be 5-22 words, has ${words}`);
-    need(SETTINGS.includes(s.setting), `${where}: setting must be ${SETTINGS.join("|")}`);
-    need(LIGHTS.includes(s.light), `${where}: light must be ${LIGHTS.join("|")}`);
+    need(movie || SETTINGS.includes(s.setting), `${where}: setting must be ${SETTINGS.join("|")}`);
+    need(movie || LIGHTS.includes(s.light), `${where}: light must be ${LIGHTS.join("|")}`);
     const word = (w, label) => w === undefined || need(spoken.has(clean(w)), `${where}: ${label} "${w}" is not a word in the text`);
     const castKey = (k, label) => need(story.cast?.[k], `${where}: ${label} "${k}" is not in cast`);
     for (const a of s.actors ?? []) {
@@ -250,17 +262,37 @@ const validate = (story) => {
     for (const e of s.effects ?? []) need(EFFECTS.includes(e), `${where}: effect "${e}" must be ${EFFECTS.join("|")}`);
     need(!s.sfx || SFX.includes(s.sfx), `${where}: sfx must be ${SFX.join("|")}`);
   }
+  if (movie && story.id) {
+    const file = filmPath(story.id);
+    need(existsSync(file), `every Short is a movie now: draw its film in src/movie/films/${story.id}.tsx (STORY_GUIDE.md, THE MOVIE STYLE)`);
+    if (existsSync(file)) {
+      const code = readFileSync(file, "utf8");
+      need(/export const film\b/.test(code), `src/movie/films/${story.id}.tsx must "export const film: Film"`);
+      for (const s of story.scenes ?? []) need(new RegExp(`^\\s*["']?${s.id}["']?: \\(`, "m").test(code), `the film has no shot for scene "${s.id}": add "${s.id}: (c) => ..." to shots`);
+    }
+  }
   return errors;
 };
 
 const storyPath = join(root, storyArg);
 const spec = JSON.parse(readFileSync(storyPath, "utf8"));
 const errors = validate(spec);
+const movie = isMovieStory(spec);
 if (errors.length) {
   console.error(`Story has ${errors.length} problem(s):\n- ${errors.join("\n- ")}`);
   process.exit(1);
 }
 console.log(`✓ ${spec.id} is valid`);
+if (movie) {
+  // The list of films Remotion loads, then a type check, so a typo in the new film shows here.
+  const ids = readdirSync(FILMS).filter((f) => f.endsWith(".tsx")).map((f) => f.slice(0, -4)).sort();
+  writeFileSync(
+    join(FILMS, "index.ts"),
+    `// Written by scripts/make.mjs: one line per film in this folder. Don't edit by hand.\nimport type { Film } from "../kit";\n${ids.map((id, i) => `import { film as f${i} } from "./${id}";\n`).join("")}\nexport const films: Record<string, Film> = {\n${ids.map((id, i) => `  "${id}": f${i},\n`).join("")}};\n`,
+  );
+  run("npx", ["tsc", "--noEmit"]);
+  console.log("✓ The film's code is valid");
+}
 if (process.argv.includes("--check")) process.exit(0); // validate only: no voice, no render
 
 // Voice chain so a Short always gets made: ElevenLabs (when a key is set and
@@ -300,13 +332,15 @@ if (process.argv.includes("--windows-voice")) {
 const timing = JSON.parse(readFileSync(join(root, "src/generated", `${spec.id}.json`), "utf8"));
 const byId = Object.fromEntries(timing.scenes.map((s) => [s.id, s]));
 // Squeeze the voice's dead air out of every scene and add the catchphrase.
-const phrase = catchphrase(root);
+// A movie plays the catchphrase itself, with Pip in close-up, and keeps the natural pauses.
+const phrase = movie ? null : catchphrase(root);
 const usesPhrase = phrase && spec.scenes.some((s) => s.catchphrase !== undefined);
 const story = {
   ...spec,
   keywords: usesPhrase ? [...new Set([...spec.keywords, ...phrase.words.map((w) => clean(w.word))])] : spec.keywords,
   scenes: spec.scenes.map((s) => {
     const voiced = { ...s, file: byId[s.id].file, duration: byId[s.id].duration, words: byId[s.id].words };
+    if (movie) return voiced;
     try {
       const tight = tightenScene(root, voiced, phrase);
       if (phrase && s.catchphrase !== undefined) tight.stickers = [...(s.stickers ?? []), { word: phrase.words[0].word, emoji: phrase.emoji }];
@@ -318,13 +352,13 @@ const story = {
   }),
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
-console.log(`✓ Tightened voice: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-const [minS, maxS] = isGrowthStory(spec) ? [38, 52] : [24, 37];
+console.log(`✓ ${movie ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
+const [minS, maxS] = movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
 if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);
 writeFileSync(propsPath, props);
-writeFileSync(join(root, "src/generated/preview.props.json"), props);
+if (!movie) writeFileSync(join(root, "src/generated/preview.props.json"), props); // the old engine's Studio default
 
 const outDir = join(root, "out/shorts", spec.id);
 mkdirSync(join(outDir, "stills"), { recursive: true });
@@ -333,7 +367,27 @@ const propsArg = `--props=${relative(root, propsPath)}`;
 // Stills spread across the video for a quick visual review.
 const seconds = story.scenes.reduce((sum, s) => sum + Math.min(s.duration, (s.words.at(-1)?.start ?? s.duration) + 0.7), 0);
 const stills = [0.05, 0.2, 0.35, 0.5, 0.65, 0.8, 0.95].map((p) => Math.floor(seconds * 30 * p));
-for (const f of stills) {
+// One picture per second of a finished film, 8 to a sheet, to look the whole film over.
+const contactSheets = async (mp4) => {
+  const frames = join(outDir, "frames");
+  for (const d of [frames, join(outDir, "stills")]) {
+    rmSync(d, { recursive: true, force: true });
+    mkdirSync(d);
+  }
+  run("npx", ["remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-r", "1", relative(root, join(frames, "%03d.png"))]);
+  const { default: sharp } = await import("sharp");
+  const shots = readdirSync(frames).sort();
+  for (let i = 0; i < shots.length; i += 8) {
+    const tiles = await Promise.all(shots.slice(i, i + 8).map(async (f, k) => ({ input: await sharp(join(frames, f)).resize(400, 711).toBuffer(), left: (k % 4) * 405, top: Math.floor(k / 4) * 716 })));
+    await sharp({ create: { width: 1620, height: 1432, channels: 3, background: "#fff" } }).composite(tiles).jpeg({ quality: 85 }).toFile(join(outDir, "stills", `sheet-${String(i / 8 + 1).padStart(2, "0")}-from-${i}s.jpg`));
+  }
+  console.log(`✓ ${shots.length} pictures, about one per second, on the sheets in ${relative(root, join(outDir, "stills"))}`);
+};
+if (movie && stillsOnly) {
+  const draft = relative(root, join(outDir, "draft.mp4"));
+  run("npx", ["remotion", "render", "StoryMovie", draft, "--scale=0.4", propsArg, "--log=error"]);
+  await contactSheets(draft);
+} else if (!movie) for (const f of stills) {
   run("npx", ["remotion", "still", "StoryShort", relative(root, join(outDir, "stills", `f${f}.png`)), `--frame=${f}`, "--scale=0.4", propsArg, "--log=error"]);
 }
 
@@ -355,7 +409,11 @@ const renderVideo = (composition, name, extra = []) => {
   }
 };
 
-if (!stillsOnly) {
+if (!stillsOnly && movie) {
+  // One full-screen film for YouTube and Instagram alike.
+  renderVideo("StoryMovie", `${spec.id}.ig`);
+  await contactSheets(relative(root, join(outDir, `${spec.id}.ig.mp4`)));
+} else if (!stillsOnly) {
   // YouTube: the story on top, gameplay below.
   renderVideo("StoryShort", spec.id);
   // Instagram: the story alone, full screen (owner's choice, 2026-11-26).
