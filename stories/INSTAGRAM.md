@@ -49,3 +49,4 @@ checks this list so a story is never posted twice.
 - 2026-12-11 — 2026-12-11-last-pie — https://www.instagram.com/reel/Dg0AfurBKsy/ (full screen)
 - 2026-12-12 — 2026-12-12-waving-hands — https://www.instagram.com/reel/Dg1RRR2vRFe/ (full screen)
 - 2026-12-12 — 2026-12-12-bottom-shelf — https://www.instagram.com/reel/Dg2KKCIgq_A/ (full screen)
+- 2026-12-13 — 2026-12-13-lone-shoes — https://www.instagram.com/reel/Dg4UAu-Cizs/ (full screen)

@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+00. **2026-12-13 12 PM IST run:** shipped lone-shoes (Pip, 41 s, Kokoro liam, split YouTube) after the FollowCard fix; first growth-plan Short live. Judge it on 2026-12-20 per item 0. The scheduled prompt still says Milo / 80-115 words but STORY_GUIDE.md and the validator now require Pip / 135-160 words; the guide was followed. Instagram stats skipped (vidIQ 1 credit).
+
 0. **Growth plan, from 2026-12-13 (owner said yes 2026-12-12; top of STORY_GUIDE.md):** Pip of Yapton (renamed from Milo), ~45 s (135-160 words), a hook card that shows the rule, a follow card at the end, max 3 Shorts / 2 Reels a day. Judge on 2026-12-20 against the Milo episodes: stayed %, avg seconds, subs gained per 1,000 views (baseline ~1.2) and views per Short (baseline ~1,000).
 
 1. **2026-12-12 bottom-shelf (4 PM IST) = Milo episode #6 (liam, 7 scenes, ~31 s, Kokoro voice).** Rule-maker is a shopkeeper (grocer's free shelf), the MOCKER is secretly the giver (baker pays it back because the shelf fed him as a boy): tests a mocker-reveal twist vs the king/child/parent reveals of episodes 1-5. Judge all Milo episodes at 24 h: win = stayed 58%+ or views above 1,250.
