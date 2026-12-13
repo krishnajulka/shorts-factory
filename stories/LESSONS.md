@@ -6,6 +6,7 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+000. **2026-12-13 4 PM IST run:** shipped waiting-bus (Pip, 43.5 s, Kokoro liam, YouTube FULL SCREEN https://youtube.com/shorts/4tVhO2HDfrU, IG Dg4vbgjBWFc): tribute-to-a-late-husband reveal (new reveal type vs shoes/letters/step). Written to the Dec 13 Pip rules (scene-1 'In our town' opening); Dec 14 reach rules (rule first, loop ending, question title) apply from the next day. Judge with lone-shoes on 2026-12-20. Instagram stats skipped (not the 8 AM run). The scheduled prompt still says Milo/80-115 words; the guide (Pip, 135-160 words) was followed.
 00. **2026-12-13 12 PM IST run:** shipped lone-shoes (Pip, 41 s, Kokoro liam, split YouTube) after the FollowCard fix; first growth-plan Short live. Judge it on 2026-12-20 per item 0. The scheduled prompt still says Milo / 80-115 words but STORY_GUIDE.md and the validator now require Pip / 135-160 words; the guide was followed. Instagram stats skipped (vidIQ 1 credit).
 00. **Reach rules, from 2026-12-14 (owner said yes 2026-12-13; top of STORY_GUIDE.md):** the rule is the first words (no "In our town"), the strange thing moves at frame 0, loop ending, title = searchable question, "Send this to ..." + "Who do you know ...?" comment, full screen on YouTube, 3rd Short of the day at 8 PM IST until Dec 20. Baseline (ANALYTICS.md, Nov 15-Dec 10): 51% stayed, 59% avg watched, 5 shares in 28 days, healthy Shorts 850-1,253 views. Judge on 2026-12-20.
 

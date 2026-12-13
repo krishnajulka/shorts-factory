@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-13-waiting-bus",
+  "title": "The Bus That Waits",
+  "youtube": {
+    "title": "In our town, the bus waits at an empty stop 🚌🥹",
+    "description": "Send this to someone who always waits for the people they love. #shorts #story #kindness #yapton",
+    "tags": ["shorts", "story", "kindness", "wholesome", "animation", "storytime", "town", "bus"]
+  },
+  "logline": "Pip the mailman tells how the town bus waits two minutes at an empty stop every afternoon, until he watches old Mrs. Bell arrive: her late husband drove that bus for forty years and always waited for her, so the king ruled the bus would wait forever.",
+  "comment": "Who always waited for you? 🥹",
+  "hook": "THE BUS WAITS FOR NOBODY 🚌",
+  "followCard": "FOLLOW FOR TOMORROW'S STORY 🗣️",
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "bottom": "parkour",
+  "keywords": ["bus", "waits", "wait", "stop", "nobody", "king", "forty", "wife", "baker"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "The King" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "The Baker" },
+    "drew": { "species": "bean", "color": "#ff8787", "name": "Drew" },
+    "bell": { "species": "bean", "color": "#ced4da", "name": "Mrs. Bell" },
+    "bus": { "emoji": "🚌" }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In our town, the bus waits two minutes at an empty stop. Always.",
+      "opens": "Who is the bus waiting for?",
+      "setting": "city",
+      "light": "day",
+      "focus": "pip",
+      "speaker": "pip",
+      "catchphrase": "after",
+      "actors": [
+        { "who": "pip", "x": 150, "toX": 380, "mood": "shock", "face": "right", "hat": "🧢", "hold": "✉️", "action": "enter" },
+        { "who": "bus", "x": 800, "size": 1.5, "action": "grow", "at": "bus" }
+      ],
+      "stickers": [{ "word": "empty", "emoji": "🚏" }]
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, Yapton's mailman. Every afternoon at four, driver Drew parks the bus and waits there for nobody.",
+      "opens": "Why would Drew wait for nobody?",
+      "setting": "city",
+      "light": "day",
+      "focus": "drew",
+      "speaker": "pip",
+      "actors": [
+        { "who": "pip", "x": 220, "mood": "happy", "face": "right", "hat": "🧢", "hold": "✉️" },
+        { "who": "drew", "x": 560, "mood": "happy", "face": "right", "action": "nod", "at": "waits" },
+        { "who": "bus", "x": 860, "size": 1.4 }
+      ],
+      "stickers": [{ "word": "four", "emoji": "🕓" }]
+    },
+    {
+      "id": "mock",
+      "text": "The baker scoffed, \"Wait for nobody? Drew, I'll be late for my own bread!\"",
+      "opens": "Does the bus really wait for nobody?",
+      "setting": "city",
+      "light": "day",
+      "focus": "baker",
+      "actors": [
+        { "who": "baker", "x": 700, "mood": "smug", "face": "left", "hat": "👨‍🍳", "action": "shake", "at": "nobody" },
+        { "who": "drew", "x": 320, "mood": "happy", "face": "right" }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": "It isn't nobody. Thursday I hid behind the stop, and the bus waited two long minutes. Then somebody came around the corner.",
+      "opens": "Who came around the corner?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "pip",
+      "speaker": "pip",
+      "actors": [
+        { "who": "pip", "x": 200, "mood": "shock", "face": "right", "hat": "🧢", "action": "turn", "at": "hid" },
+        { "who": "bus", "x": 780, "size": 1.4 }
+      ],
+      "stickers": [{ "word": "two", "emoji": "⏳" }]
+    },
+    {
+      "id": "bell",
+      "text": "Old Mrs. Bell came around the corner, one slow step at a time, leaning on her cane. Drew never honked.",
+      "opens": "Why is the bus so patient with Mrs. Bell?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "bell",
+      "actors": [
+        { "who": "bell", "x": 80, "toX": 480, "mood": "happy", "face": "right", "hold": "🦯" },
+        { "who": "drew", "x": 800, "mood": "happy", "face": "left" },
+        { "who": "pip", "x": 640, "size": 0.7, "mood": "happy", "face": "left", "hat": "🧢" }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": "Because Mr. Bell drove this bus for forty years, and every day he waited for his wife.",
+      "opens": "Where is Mr. Bell now?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "bell",
+      "actors": [
+        { "who": "bell", "x": 340, "mood": "sad", "face": "right" },
+        { "who": "bus", "x": 800, "size": 1.5 }
+      ],
+      "stickers": [{ "word": "forty", "emoji": "🕰️" }]
+    },
+    {
+      "id": "king",
+      "text": "Mr. Bell passed away last spring. The king stood up and ruled, \"The bus will wait for his wife, forever.\"",
+      "opens": "What did Mrs. Bell do when she reached the bus?",
+      "setting": "city",
+      "light": "night",
+      "focus": "king",
+      "actors": [
+        { "who": "king", "x": 520, "mood": "happy", "face": "right", "hat": "crown", "action": "nod", "at": "ruled" },
+        { "who": "pip", "x": 160, "size": 0.7, "mood": "sad", "face": "right", "hat": "🧢" }
+      ],
+      "stickers": [{ "word": "forever", "emoji": "📜" }]
+    },
+    {
+      "id": "board",
+      "text": "Mrs. Bell boarded the bus, whispered, \"Thank you, Drew,\" and sat down. Drew smiled. \"Take your time. Mr. Bell always did.\"",
+      "opens": "Does Mrs. Bell know why the bus waits?",
+      "setting": "city",
+      "light": "dusk",
+      "focus": "bell",
+      "actors": [
+        { "who": "bell", "x": 300, "toX": 620, "mood": "happy", "face": "right", "action": "nod", "at": "whispered" },
+        { "who": "drew", "x": 840, "mood": "happy", "face": "left" },
+        { "who": "bus", "x": 800, "size": 1.3 }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "She knows. The bus waits because he always did.",
+      "closes": "The bus waits two minutes at an empty stop because Mr. Bell always waited for his wife.",
+      "setting": "city",
+      "light": "gold",
+      "focus": "pip",
+      "speaker": "pip",
+      "catchphrase": "before",
+      "actors": [
+        { "who": "bell", "x": 360, "mood": "happy", "face": "right" },
+        { "who": "pip", "x": 760, "mood": "happy", "face": "left", "hat": "🧢", "hold": "✉️", "action": "nod", "at": "waits" }
+      ],
+      "burst": { "at": "waits", "emoji": "❤️" },
+      "effects": ["rays"]
+    }
+  ]
+}
