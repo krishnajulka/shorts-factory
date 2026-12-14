@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-14-hedge-gap",
+  "title": "The Hole in the Hedge",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here mend the hole in this hedge? 🌿",
+    "description": "Send this to the friend you still haven't said sorry to. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "hedge",
+      "neighbours",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman boards up the one hole nobody may mend, an hour before the neighbour on the other side moves away for good. He has until the five o'clock bell to get a jar of jam through.",
+  "comment": "Who would you knock for after forty years of not knocking? 🍓",
+  "plan": {
+    "want": "Pip wants his mailbag to stop catching on a branch in the hedge.",
+    "trouble": "Pip himself nails a board over the hole, in the second sentence.",
+    "stakes": "Dot's jam, her one way to reach Bo, and Bo, who thinks she shut him out on his last afternoon.",
+    "clock": "Bo's moving truck leaves at the five o'clock bell.",
+    "plant": "runny"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "hedge",
+    "hole",
+    "jam",
+    "jar",
+    "dot",
+    "bo",
+    "truck",
+    "knock",
+    "runny",
+    "five"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "dot": {
+      "species": "bean",
+      "color": "#f783ac",
+      "name": "Dot"
+    },
+    "bo": {
+      "species": "bean",
+      "color": "#8ecae6",
+      "name": "Bo"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may mend the hole in the hedge. Yesterday, I mended it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lane",
+      "text": "Sixty hedges line Pear Lane. One has a hole, big as a door.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked the baker why. \"Mailmen talk,\" he said. So I talked for an hour.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "snag",
+      "text": "Then a branch ripped my mailbag. So I nailed a board over the hole. Bang.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "A window slammed. The baker ran up. \"Bo's truck comes at five,\" he whispered.",
+      "speaker": "pip"
+    },
+    {
+      "id": "runny",
+      "text": "Forty years ago, Bo tasted Dot's jam. \"Runny,\" he said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "dont",
+      "text": "\"Then don't eat it,\" said Dot. He said he wouldn't. Neither knocked at the other's door again.",
+      "speaker": "pip"
+    },
+    {
+      "id": "jar",
+      "text": "But every day, Dot left a jar on the hedge stump. Every night, an empty one came back.",
+      "speaker": "pip"
+    },
+    {
+      "id": "minute",
+      "text": "Today, Dot cooked her jam one minute longer.",
+      "speaker": "pip"
+    },
+    {
+      "id": "board",
+      "text": "Dot stood at my board, holding the jar. Bo sat on his last box.",
+      "speaker": "pip"
+    },
+    {
+      "id": "truck",
+      "text": "His truck rumbled up the lane. Five minutes to five.",
+      "speaker": "pip"
+    },
+    {
+      "id": "stuck",
+      "text": "I pulled the board. Stuck. Twelve nails. The five o'clock bell began.",
+      "speaker": "pip"
+    },
+    {
+      "id": "mailbag",
+      "text": "Dot handed me the jar. I dropped it in my mailbag, and ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "post",
+      "text": "Bo stood by his truck. \"Post,\" I said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "tip",
+      "text": "He tipped the jar upside down. The jam didn't move.",
+      "speaker": "pip"
+    },
+    {
+      "id": "notrunny",
+      "text": "\"Not runny,\" said Bo.",
+      "speaker": "pip"
+    },
+    {
+      "id": "knock",
+      "text": "He walked up to Dot's door. Forty years. He knocked.",
+      "speaker": "pip"
+    },
+    {
+      "id": "eat",
+      "text": "It opened before he finished. \"Eat it, then,\" said Dot.",
+      "speaker": "pip"
+    },
+    {
+      "id": "gone",
+      "text": "The truck left at five. Without him.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So I don't care how many letters it tears...",
+      "speaker": "pip"
+    }
+  ]
+}

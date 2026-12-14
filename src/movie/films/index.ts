@@ -2,12 +2,14 @@
 import type { Film } from "../kit";
 import { film as f0 } from "./2026-12-13-lone-shoes-movie";
 import { film as f1 } from "./2026-12-14-glass-lane";
-import { film as f2 } from "./2026-12-14-red-umbrella";
-import { film as f3 } from "./2026-12-14-slack-rope";
+import { film as f2 } from "./2026-12-14-hedge-gap";
+import { film as f3 } from "./2026-12-14-red-umbrella";
+import { film as f4 } from "./2026-12-14-slack-rope";
 
 export const films: Record<string, Film> = {
   "2026-12-13-lone-shoes-movie": f0,
   "2026-12-14-glass-lane": f1,
-  "2026-12-14-red-umbrella": f2,
-  "2026-12-14-slack-rope": f3,
+  "2026-12-14-hedge-gap": f2,
+  "2026-12-14-red-umbrella": f3,
+  "2026-12-14-slack-rope": f4,
 };
