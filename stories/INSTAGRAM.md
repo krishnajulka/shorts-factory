@@ -53,3 +53,4 @@ checks this list so a story is never posted twice.
 - 2026-12-13 — 2026-12-13-waiting-bus — https://www.instagram.com/reel/Dg4vbgjBWFc/ (full screen)
 - 2026-12-13 — 2026-12-13-lone-shoes-movie — https://www.instagram.com/reel/Dg5HDEht2i1/ (full screen movie)
 - 2026-12-14 — 2026-12-14-slack-rope — https://www.instagram.com/reel/Dg6cPT_sdRj/ (full screen movie)
+- 2026-12-14 — 2026-12-14-glass-lane — https://www.instagram.com/reel/Dg641RCiv0B/ (full screen movie)

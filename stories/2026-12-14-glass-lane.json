@@ -1,0 +1,185 @@
+{
+  "id": "2026-12-14-glass-lane",
+  "title": "The Fire of Glass Lane",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here put out this fire? 🔥",
+    "description": "Send this to the friend who stays up so nobody else has to. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "fire",
+      "glass",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman puts out the one fire in town nobody may ever put out, on the only afternoon its keeper has ever taken off. He has forty minutes before the glass inside cracks for good.",
+  "comment": "Who in your life never gets a night off? 🔥",
+  "plan": {
+    "want": "Pip wants his wet letters kept dry, so he stands beside the furnace.",
+    "trouble": "Pip himself throws a pail of water on Odell's fire.",
+    "stakes": "Odell's glass cracks and her life's work is lost, on her first afternoon off.",
+    "clock": "The glass pot goes cold in forty minutes and then it cracks.",
+    "plant": "dry first"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "fire",
+    "furnace",
+    "glass",
+    "odell",
+    "dry",
+    "bills",
+    "sea",
+    "cracked",
+    "watch",
+    "tuesdays"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "odell": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "Odell"
+    },
+    "dad": {
+      "species": "bean",
+      "color": "#d6a76b",
+      "name": "Dad"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may ever put out Odell's fire. Yesterday, I put it out.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lane",
+      "text": "Sixty-one years it has burned on Glass Lane. Snow, rain, wind. Never dark.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked the baker why. He said, \"It's not your fire. Go deliver something.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "spark",
+      "text": "Then a spark burned a hole in my letters. So I threw the pail by the door. Hiss.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The roar stopped. Windows flew open all down the lane.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "The baker stared at the glass pot. \"Forty minutes,\" he whispered. \"Then it cracks.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "sea",
+      "text": "And Odell was at the sea. Her first afternoon off in sixty-one years.",
+      "speaker": "pip"
+    },
+    {
+      "id": "father",
+      "text": "Long ago, Odell's father blew glass here. One night, little Odell kept watch.",
+      "speaker": "pip"
+    },
+    {
+      "id": "told",
+      "text": "He told her, \"Dry first, Odie. Always dry first.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "asleep",
+      "text": "She fell asleep. The fire went out. By morning, the glass had cracked.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pipe",
+      "text": "Her father hung up his pipe. He never took it down.",
+      "speaker": "pip"
+    },
+    {
+      "id": "turns",
+      "text": "So the town took turns. One log every hour, for sixty-one years.",
+      "speaker": "pip"
+    },
+    {
+      "id": "logs",
+      "text": "I ran for logs. The pile was soaked. I lit one. It only hissed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bell",
+      "text": "The church bell struck four. Ten minutes left.",
+      "speaker": "pip"
+    },
+    {
+      "id": "dry",
+      "text": "Dry first.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bag",
+      "text": "I tore open my mailbag. Eighty bills, all dry. I fed them in. Then I blew.",
+      "speaker": "pip"
+    },
+    {
+      "id": "caught",
+      "text": "It caught.",
+      "speaker": "pip"
+    },
+    {
+      "id": "back",
+      "text": "Odell came home at dusk, sand in her shoes. She looked at the fire. Then at me, black to the elbows.",
+      "speaker": "pip"
+    },
+    {
+      "id": "tues",
+      "text": "\"Tuesdays,\" she said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So I don't care what lands on my letters...",
+      "speaker": "pip"
+    }
+  ]
+}

@@ -1,13 +1,14 @@
 # Lessons
 
 What we've learned about views, likes, swipes and full watches. **Read before pitching; apply every lesson.**
-Updated 2026-12-14 (8 AM IST run; no IG stats, vidIQ 1 credit); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
+Updated 2026-12-14 (12 PM IST run; IG stats and paid research are 8 AM only); rewritten 2026-12-05 from ~40 KB of run logs into one page. Judge by STATS.md "stayed" % first.
 Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
 **THE SCRIPT, from 2026-12-14 (owner said "yes, switch it"; top of STORY_GUIDE.md):** Pip causes the trouble, something can be lost for good, a clock runs, a planted detail pays off; 190-235 words, ~80 s, `plan` instead of opens/closes. This wins over every older length or loop rule on this page. Model: red-umbrella. Judge on 2026-12-27 by stayed % and average SECONDS watched against the ~45 s Pip Shorts.
 
+000000. **2026-12-14 12 PM IST run:** shipped glass-lane (THE SCRIPT #3: fire/glass/first afternoon off, clock = the pot cools in forty minutes, plant "dry first", payoff = Pip's one dry mailbag feeds the fire; Pip puts out a fire nobody may put out). New in the film: a visible clock (pot glow fades, hairline cracks grow, bell strikes), colour-free payoff (no umbrella-style colour list). Still no THE SCRIPT data (slack-rope was posted this morning, red-umbrella is not posted): judge all scripts on 2026-12-27 by stayed % and average SECONDS watched. Stats today unchanged for older Shorts (waving-hands 54% / 35 s is still the best Pip movie).
 00000. **2026-12-14 8 AM IST run:** shipped slack-rope (THE SCRIPT #2: tide/home/dog stakes, plant "plenty of slack", 73 s, Kokoro liam, YouTube full, scheduled 11:11 UTC; Reel posted). Stats today: Pip movies waving-hands 54% stayed / 35 s avg, cracked-step 55% / 16 s; no THE SCRIPT data yet (hypothesis: ~80 s only pays if avg seconds beat ~35 s). vidIQ balance 1: no IG stats. Judge scripts 2026-12-27 (red-umbrella is not posted, so slack-rope is the first real data point).
 0000. **2026-12-13 8 PM IST run:** shipped blue-doors (Pip, 41.9 s, Kokoro liam, YouTube split, scheduled 2026-12-14 07:11 UTC because the 3/day cap was full; its Reel is NOT posted yet: 3 Reels already went out today, post it tomorrow). First Short with an elder-memory reveal. Prompt still says Milo/80-115 words; guide (Pip, 135-160 words) followed. Stats: lone-shoes 955 views, waiting-bus 354 at ~3 h; stayed % still pending for every Pip/Milo Short. Dec 14 reach rules apply from the next story.
 000. **2026-12-13 4 PM IST run:** shipped waiting-bus (Pip, 43.5 s, Kokoro liam, YouTube FULL SCREEN https://youtube.com/shorts/4tVhO2HDfrU, IG Dg4vbgjBWFc): tribute-to-a-late-husband reveal (new reveal type vs shoes/letters/step). Written to the Dec 13 Pip rules (scene-1 'In our town' opening); Dec 14 reach rules (rule first, loop ending, question title) apply from the next day. Judge with lone-shoes on 2026-12-20. Instagram stats skipped (not the 8 AM run). The scheduled prompt still says Milo/80-115 words; the guide (Pip, 135-160 words) was followed.
