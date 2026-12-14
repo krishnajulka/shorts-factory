@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-14-slack-rope",
+  "title": "The Harbour of Slack Ropes",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can't anyone in this town pull a rope tight? ⚓",
+    "description": "Send this to the friend who ties everything too tight and needs a little slack. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "town", "harbour", "boat", "rope", "mystery"]
+  },
+  "logline": "Pip the mailman ties a boat's rope tight, the one thing nobody in the harbour may do, and the tide starts going out. He has until seven o'clock to free the boat before it hangs by its nose with Ada's dog aboard.",
+  "comment": "Who in your life needs a little more slack from you? ⚓",
+  "plan": {
+    "want": "Pip wants a tidy harbour after a loose rope trips him and spills his letters.",
+    "trouble": "Pip himself pulls the rope tight and double-knots it, in the second sentence.",
+    "stakes": "Ada's boat, her home, and her dog Biscuit aboard, hung by the rope as the sea drains away.",
+    "clock": "The tide goes out at seven, and the bell rings it.",
+    "plant": "plenty of slack"
+  },
+  "narrator": "liam",
+  "music": "mystery",
+  "keywords": ["rope", "tight", "tide", "boat", "ada", "slack", "knot", "harbour", "biscuit", "seven"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "ada": { "species": "bean", "color": "#3bc9db", "name": "Ada" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody in Yapton may pull a rope tight. Yesterday, I did.", "speaker": "pip" },
+    { "id": "harbour", "text": "Forty boats bob in Yapton harbour. Every rope hangs loose.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I open everything. I asked old Ada why. \"Plenty of slack, Pip,\" she said. \"For ropes, and mailmen.\"", "speaker": "pip", "catchphrase": "after" },
+    { "id": "trip", "text": "Then her rope tripped me. My letters went in the sea. So I hauled it tight. Double knot.", "speaker": "pip" },
+    { "id": "baker", "text": "I told the baker. He dropped his bread.", "speaker": "pip" },
+    { "id": "clock", "text": "\"Which boat?\" he whispered. \"Ada's.\" He looked at the clock. \"Tide goes out at seven. Run.\"", "speaker": "pip" },
+    { "id": "young", "text": "Long ago, young Ada tied her boat tight. It was her only home.", "speaker": "pip" },
+    { "id": "night", "text": "At midnight, the tide went out. The rope didn't. The boat hung by its nose, and tipped.", "speaker": "pip" },
+    { "id": "sank", "text": "Everything slid into the sea. Her bed. Her kettle. Her wedding dress.", "speaker": "pip" },
+    { "id": "loose", "text": "By morning, it was gone. Next day, every rope in Yapton was tied loose.", "speaker": "pip" },
+    { "id": "run", "text": "I ran. The water was draining fast. Biscuit, her dog, barked on the deck.", "speaker": "pip" },
+    { "id": "lean", "text": "The rope pulled straight. The bow lifted. The deck began to lean.", "speaker": "pip" },
+    { "id": "stuck", "text": "I tugged the knot. Stuck. The seven o'clock bell began.", "speaker": "pip" },
+    { "id": "saw", "text": "The rope had no slack. So I made some, with my letter opener.", "speaker": "pip" },
+    { "id": "snap", "text": "The last strand snapped. The boat dropped flat, and rocked.", "speaker": "pip" },
+    { "id": "ada", "text": "Ada came down the quay with her basket. She looked at the rope. At me.", "speaker": "pip" },
+    { "id": "blanket", "text": "\"Plenty of slack, Pip,\" she said, and held her blanket open.", "speaker": "pip" },
+    { "id": "end", "text": "So I don't care how messy it looks...", "speaker": "pip" }
+  ]
+}
