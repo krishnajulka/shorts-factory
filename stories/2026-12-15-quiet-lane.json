@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-15-quiet-lane",
+  "title": "The Lane of Wool Socks",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here whistle? 🐑",
+    "description": "Send this to the friend who is always the loudest one in the room. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "town", "sheep", "whistle", "mystery"]
+  },
+  "logline": "Pip the mailman pulls the sock off his kettle in the one town where nobody may whistle, and the shrill sound sends a shepherd's flock away from the market, with the bank's deadline an hour away.",
+  "comment": "Who is the loudest person you know? 🐑",
+  "plan": {
+    "want": "Pip wants his tea, so his kettle boils over and he pulls off its sock.",
+    "trouble": "The kettle's whistle is the loudest thing on Lamb Lane, so Tam's sheepdog leads sixty sheep away from the market.",
+    "stakes": "If the sheep miss the market, the bank takes Tam's barn for good.",
+    "clock": "The market gate shuts at the five o'clock bell.",
+    "plant": "loudest thing"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["whistle", "sheep", "kettle", "sock", "moss", "market", "barn", "loudest", "bridge", "bell"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "tam": { "species": "bean", "color": "#9fb0e8", "name": "Tam" },
+    "a": { "species": "bean", "color": "#c0a080", "name": "A" },
+    "b": { "species": "bean", "color": "#b79ad6", "name": "B" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may whistle. Yesterday, my kettle did.", "speaker": "pip" },
+    { "id": "lane", "text": "Every kettle on Lamb Lane wears a wool sock. Every Friday, sixty sheep walk past. In silence.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked Tam the shepherd why. She said, \"Pip, you're the loudest thing in Yapton,\" and handed me a sock.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "boil", "text": "Then my kettle boiled over. So I pulled the sock. Wheeee.", "speaker": "pip" },
+    { "id": "spin", "text": "Moss, her sheepdog, spun. Sixty sheep turned after him.", "speaker": "pip" },
+    { "id": "clock", "text": "\"The market shuts at five,\" she whispered. \"The bank takes my barn.\" And she ran.", "speaker": "pip" },
+    { "id": "boy", "text": "Ten years ago, a boy whistled for his puppy. Moss follows the loudest thing in the lane. Sixty sheep follow Moss.", "speaker": "pip" },
+    { "id": "hill", "text": "They went up the hill, and over it. Tam found them at dawn. The market had closed.", "speaker": "pip" },
+    { "id": "field", "text": "She lost her best field. The lane went quiet, and stayed quiet.", "speaker": "pip" },
+    { "id": "sock", "text": "I jammed the sock back on. Too late. They were climbing the hill, toward my kitchen.", "speaker": "pip" },
+    { "id": "quarter", "text": "The clock struck a quarter to five.", "speaker": "pip" },
+    { "id": "run", "text": "I ran, waving my arms. They flowed round me like water round a stone.", "speaker": "pip" },
+    { "id": "wall", "text": "So I climbed the bridge wall, and took the biggest breath of my life.", "speaker": "pip" },
+    { "id": "yell", "text": "\"MOSS!\" I yelled.", "speaker": "pip" },
+    { "id": "turn", "text": "He stopped. He turned to the loudest thing in Yapton. Me.", "speaker": "pip" },
+    { "id": "gate", "text": "They poured over the bridge, through the gate, as the bell struck five.", "speaker": "pip" },
+    { "id": "shut", "text": "Tam shut the gate. \"Not a word, Pip,\" she said.", "speaker": "pip" },
+    { "id": "end", "text": "So now I drink my tea cold, because...", "speaker": "pip" }
+  ]
+}
