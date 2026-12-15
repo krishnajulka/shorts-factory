@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-15-sun-wheel",
+  "title": "The Square of Borrowed Sun",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here move the sun? ☀️",
+    "description": "Send this to the friend who can never keep a secret. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "sun",
+      "lemon",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman nudges the wheel that aims a town's one circle of sun, and slides it off Mr. Oro's lemon tree, whose only bud in eleven years opens at one o'clock or never.",
+  "comment": "Who would wait eleven winters for one flower? 🍋",
+  "plan": {
+    "want": "Pip wants the glare off the postcard he is reading, so he nudges the sun wheel one notch.",
+    "trouble": "The circle of mirror sunlight slides off Mr. Oro's lemon tree, and the wheel spins free when Pip tries to turn it back.",
+    "stakes": "Mr. Oro's only bud in eleven winters opens in the sun at one o'clock or falls for good.",
+    "clock": "The sun leaves the mirror, and the church clock strikes one.",
+    "plant": "four hundred steps"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "sun",
+    "mirror",
+    "wheel",
+    "lemon",
+    "bud",
+    "oro",
+    "steps",
+    "bag",
+    "one",
+    "light"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "oro": {
+      "species": "bean",
+      "color": "#63c5da",
+      "name": "Oro"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may move the sun. Yesterday, I moved it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "square",
+      "text": "A barn-sized mirror on Needle Hill drops one circle of sun on our square. Eighty people stand in it, eyes shut.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked Mr. Oro why. \"Ask me when it blooms,\" he said.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "steps",
+      "text": "The mirror is four hundred steps up. I climb them daily, forty kilos on my back. I hate every one.",
+      "speaker": "pip"
+    },
+    {
+      "id": "glare",
+      "text": "Then the glare hit my postcard. So I turned the brass wheel. Squeak.",
+      "speaker": "pip"
+    },
+    {
+      "id": "slide",
+      "text": "The circle slid off the tree, up the church wall, and out.",
+      "speaker": "pip"
+    },
+    {
+      "id": "eyes",
+      "text": "Eighty people opened their eyes. The king, one.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "Mr. Oro stared at the clock. \"The bud opens at one. The sun leaves at one.\" And he ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "seed",
+      "text": "Eleven winters ago, he planted his grandmother's seed. The shadow froze every bud.",
+      "speaker": "pip"
+    },
+    {
+      "id": "haul",
+      "text": "So the town hauled a mirror up the hill. Ten winters, nothing. Now, one bud.",
+      "speaker": "pip"
+    },
+    {
+      "id": "spin",
+      "text": "I spun the wheel back.",
+      "speaker": "pip"
+    },
+    {
+      "id": "free",
+      "text": "It spun free. Nothing moved.",
+      "speaker": "pip"
+    },
+    {
+      "id": "half",
+      "text": "The clock struck half past twelve.",
+      "speaker": "pip"
+    },
+    {
+      "id": "climb",
+      "text": "Four hundred steps. I took them three at a time.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hook",
+      "text": "At the top, the rope had slipped its hook. I heaved. Nothing.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bag",
+      "text": "So I hung my mailbag on it. Forty kilos. Click.",
+      "speaker": "pip"
+    },
+    {
+      "id": "creep",
+      "text": "The circle crept back across the cobbles, toward the tree.",
+      "speaker": "pip"
+    },
+    {
+      "id": "one",
+      "text": "It touched the bud as the clock struck one. Yellow.",
+      "speaker": "pip"
+    },
+    {
+      "id": "ask",
+      "text": "Mr. Oro looked up the hill. \"Ask me,\" he said. I didn't.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So when the glare hits your postcard, remember...",
+      "speaker": "pip"
+    }
+  ]
+}
