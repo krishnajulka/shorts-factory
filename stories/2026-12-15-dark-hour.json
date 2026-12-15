@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-15-dark-hour",
+  "title": "The Street of Black Hats",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here switch on a light after nine? 🌌",
+    "description": "Send this to the friend who would sit in the dark for you. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "comet", "night", "town", "mystery"]
+  },
+  "logline": "Pip the mailman switches on the one light nobody may switch on, six minutes before the comet old Mrs. Orr has waited sixty years for crosses the sky. He has to put the light out before it passes.",
+  "comment": "Who would you sit in the dark for? 🌌",
+  "plan": {
+    "want": "Pip wants to read one last postcard, so he switches on the post office lamp.",
+    "trouble": "Pip himself breaks the rule in the second sentence.",
+    "stakes": "Mrs. Orr will miss the comet that comes back once in sixty years.",
+    "clock": "The comet crosses the gap in the hills at nine forty-two, six minutes away.",
+    "plant": "one light"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["light", "dark", "comet", "lamp", "stars", "sock", "postcard", "telescope", "sixty", "promise"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "orr": { "species": "bean", "color": "#d0a2f7", "name": "Mrs. Orr" },
+    "a": { "species": "bean", "color": "#c0a080", "name": "A" },
+    "b": { "species": "bean", "color": "#8fb996", "name": "B" },
+    "c": { "species": "bean", "color": "#74c0fc", "name": "C" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may switch on a light after nine. Last night, I did.", "speaker": "pip" },
+    { "id": "lamps", "text": "Ninety lamps on Moon Street wear black wool hats. Every window wears black paper.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked Mrs. Orr why. \"It only takes one light,\" she said, and gave me a sock for my lamp.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "click", "text": "Then I found one last postcard, too dark to read. So I switched on the post office lamp. Click.", "speaker": "pip" },
+    { "id": "card", "text": "\"Comet tonight,\" it said. \"Nine forty-two.\" I looked up. The stars above the lamp were gone.", "speaker": "pip" },
+    { "id": "peel", "text": "Every window peeled back its paper. On the hill, Mrs. Orr lowered her telescope.", "speaker": "pip" },
+    { "id": "clock", "text": "It was nine thirty-six. \"Six minutes,\" whispered the baker. \"Then it's gone.\"", "speaker": "pip" },
+    { "id": "girl", "text": "Sixty years ago, Mrs. Orr climbed that hill to see a comet. She was nine.", "speaker": "pip" },
+    { "id": "gone", "text": "The sky was black. The comet rose. Then someone switched on a lamp. It was gone.", "speaker": "pip" },
+    { "id": "swore", "text": "She made the whole street promise. Next time, no lights.", "speaker": "pip" },
+    { "id": "switch", "text": "I ran for the switch. It came off in my hand.", "speaker": "pip" },
+    { "id": "cap", "text": "Nine forty-one. I threw my cap. It bounced off.", "speaker": "pip" },
+    { "id": "sock", "text": "Then I remembered the sock. I climbed the mailbox, and pulled it over the lamp.", "speaker": "pip" },
+    { "id": "dark", "text": "Dark.", "speaker": "pip" },
+    { "id": "comet", "text": "Nine forty-two. Between the peaks, a small white smudge climbed, its tail behind it.", "speaker": "pip" },
+    { "id": "orr", "text": "Mrs. Orr didn't move. \"One light,\" she whispered.", "speaker": "pip" },
+    { "id": "look", "text": "She let me look. For one whole minute, I didn't say a word.", "speaker": "pip" },
+    { "id": "end", "text": "So I don't care how dark it gets...", "speaker": "pip" }
+  ]
+}
