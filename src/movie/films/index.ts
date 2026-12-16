@@ -8,6 +8,7 @@ import { film as f4 } from "./2026-12-14-slack-rope";
 import { film as f5 } from "./2026-12-15-dark-hour";
 import { film as f6 } from "./2026-12-15-quiet-lane";
 import { film as f7 } from "./2026-12-15-sun-wheel";
+import { film as f8 } from "./2026-12-16-slow-clock";
 
 export const films: Record<string, Film> = {
   "2026-12-13-lone-shoes-movie": f0,
@@ -18,4 +19,5 @@ export const films: Record<string, Film> = {
   "2026-12-15-dark-hour": f5,
   "2026-12-15-quiet-lane": f6,
   "2026-12-15-sun-wheel": f7,
+  "2026-12-16-slow-clock": f8,
 };

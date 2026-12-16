@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-16-slow-clock",
+  "title": "The Seven Minutes of Yapton",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here set the tower clock right? 🕔",
+    "description": "Send this to the friend who is always seven minutes late. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "clock",
+      "ferry",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman sets the town's tower clock right, the one thing nobody may do, and the last ferry will now leave seven minutes earlier than a girl with a violin expects. The only thing Pip has to give her is his big mouth.",
+  "comment": "Who do you know who would talk for seven minutes to save you? 🕔",
+  "plan": {
+    "want": "Pip wants to be on time for his own lunch, so he sets the tower clock right.",
+    "trouble": "Pip himself climbs the tower and sets the clock seven minutes forward.",
+    "stakes": "Wren loses her last ferry, and her only chance at tomorrow's audition across the water.",
+    "clock": "The tower strikes five in seven minutes and the ferry leaves on the dot.",
+    "plant": "never once interrupted"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "clock",
+    "tower",
+    "ferry",
+    "seven",
+    "minutes",
+    "five",
+    "wren",
+    "violin",
+    "brack",
+    "interrupted"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "brack": {
+      "species": "bean",
+      "color": "#4d8fd1",
+      "name": "Brack"
+    },
+    "wren": {
+      "species": "bean",
+      "color": "#f78fb3",
+      "name": "Wren"
+    },
+    "boy": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Boy"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may ever set the tower clock right. Yesterday, I set it right.",
+      "speaker": "pip"
+    },
+    {
+      "id": "tower",
+      "text": "Yapton's tower clock is seven minutes slow.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked Captain Brack why. I yapped for an hour. He never once interrupted. Then he said, \"Ask the baker.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "baker",
+      "text": "The baker said, \"Pip, you'd tell the gulls,\" and shut his door.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lunch",
+      "text": "Then the clock made me late for lunch. So I climbed up, and set it right. Tick.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The whole square looked up. The baker went white.",
+      "speaker": "pip"
+    },
+    {
+      "id": "five",
+      "text": "\"Ten to five,\" I said. \"The ferry leaves at five,\" he whispered. And he ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "boy",
+      "text": "Thirty years ago, a boy ran down this pier with a suitcase.",
+      "speaker": "pip"
+    },
+    {
+      "id": "dot",
+      "text": "The ferry left on the dot. He was one minute late.",
+      "speaker": "pip"
+    },
+    {
+      "id": "back",
+      "text": "Next morning, Brack climbed the tower, and turned the hands back seven minutes.",
+      "speaker": "pip"
+    },
+    {
+      "id": "wren",
+      "text": "Wren strolled down Hill Road with her violin. Her audition was tomorrow, across the water. This was the last ferry.",
+      "speaker": "pip"
+    },
+    {
+      "id": "stuck",
+      "text": "I climbed back. The hands wouldn't go back. The ferry horn blew.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pier",
+      "text": "I ran to the pier. Brack held the rope. Two minutes left.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cat",
+      "text": "\"Captain,\" I said. \"About my cat.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "yap",
+      "text": "I told him about my cat. My boots. Last Tuesday's soup.",
+      "speaker": "pip"
+    },
+    {
+      "id": "struck",
+      "text": "The tower struck five. Brack held the rope, and listened. He never once interrupted.",
+      "speaker": "pip"
+    },
+    {
+      "id": "seven",
+      "text": "At seven past, Wren ran down the pier, and jumped aboard.",
+      "speaker": "pip"
+    },
+    {
+      "id": "saying",
+      "text": "Brack cast off. \"You were saying, Pip?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So I don't care what my watch says...",
+      "speaker": "pip"
+    }
+  ]
+}

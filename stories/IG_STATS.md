@@ -1,6 +1,6 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-08: NOT refreshed (Instagram stats: skipped, no vidIQ credits; balance 1, resets 2026-12-25). Last real read 2026-11-30.
+Updated 2026-12-16: NOT refreshed (Instagram stats: skipped, no vidIQ credits; balance 1, resets 2026-12-25). Last real read 2026-11-30.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
