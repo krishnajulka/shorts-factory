@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-16-coin-fountain",
+  "title": "The Thousand Coins of Yapton",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here take a coin from the fountain? 🪙",
+    "description": "Send this to the friend who only borrows one little thing and never brings it back. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "fountain",
+      "coins",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman takes one coin from the fountain nobody may touch and loses it down a drain, half an hour before the town needs exactly one thousand of them to save the old mill. The only way to get it back runs through a cellar only he can open.",
+  "comment": "Who do you know who would dig through the dark for you? 🪙",
+  "plan": {
+    "want": "Pip wants his cart wheel fixed, so he uses a coin from the fountain as a screwdriver.",
+    "trouble": "Pip himself takes the coin, and it rolls down the drain.",
+    "stakes": "Tansy's mill is knocked down for good if the fountain holds even one coin less than a thousand at four.",
+    "clock": "Grice counts the coins at four o'clock; it is half past three.",
+    "plant": "fallen into most"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "coin",
+    "coins",
+    "fountain",
+    "thousand",
+    "drain",
+    "mill",
+    "tansy",
+    "grice",
+    "four",
+    "cellar",
+    "scratched",
+    "counted"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "tansy": {
+      "species": "bean",
+      "color": "#e9dcc3",
+      "name": "Tansy"
+    },
+    "grice": {
+      "species": "bean",
+      "color": "#868e96",
+      "name": "Grice"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may ever take a coin from the fountain. Yesterday, I took one.",
+      "speaker": "pip"
+    },
+    {
+      "id": "fountain",
+      "text": "A thousand coins lie in Yapton's fountain. Not one is ever spent.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked Tansy why. \"Count them,\" she said. I got to forty. Then I told her about my goose.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "cellars",
+      "text": "I know every cellar in Yapton. I've fallen into most.",
+      "speaker": "pip"
+    },
+    {
+      "id": "take",
+      "text": "My cart wheel fell off. The screw needed a coin. The fountain had a thousand. So I took one. Clink.",
+      "speaker": "pip"
+    },
+    {
+      "id": "drain",
+      "text": "The coin slipped, rolled across the square, and dropped down the drain.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The square went silent. \"Nine hundred ninety-nine,\" whispered the baker.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "Tansy looked at the clock. \"Grice counts at four.\" It was half past three.",
+      "speaker": "pip"
+    },
+    {
+      "id": "mill",
+      "text": "Last spring, a man named Grice bought Tansy's mill.",
+      "speaker": "pip"
+    },
+    {
+      "id": "year",
+      "text": "\"A thousand coins, counted at four, a year from today,\" he said. \"Or I knock it down.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "fridays",
+      "text": "So everyone dropped in a coin each Friday. Yesterday, the baker dropped the last.",
+      "speaker": "pip"
+    },
+    {
+      "id": "grate",
+      "text": "Half the town knelt at the drain. Every arm was too short.",
+      "speaker": "pip"
+    },
+    {
+      "id": "key",
+      "text": "The drain runs under the post office. I have the only key.",
+      "speaker": "pip"
+    },
+    {
+      "id": "plant",
+      "text": "I know every cellar in Yapton. I've fallen into most.",
+      "speaker": "pip"
+    },
+    {
+      "id": "dark",
+      "text": "The grate was packed with my lost letters. I dug.",
+      "speaker": "pip"
+    },
+    {
+      "id": "there",
+      "text": "The bell struck. There.",
+      "speaker": "pip"
+    },
+    {
+      "id": "count",
+      "text": "Grice was counting. Nine hundred ninety-nine. The bell struck four. I threw it. Plink.",
+      "speaker": "pip"
+    },
+    {
+      "id": "grice",
+      "text": "\"One thousand,\" said Grice. \"It's scratched.\" \"It's counted,\" said Tansy.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So no matter how loose my wheel gets...",
+      "speaker": "pip"
+    }
+  ]
+}
