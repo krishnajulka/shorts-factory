@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-16-chess-post",
+  "title": "The Chess Board of Plum Square",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here touch this chess board? ♟️",
+    "description": "Send this to the sibling you haven't talked to in far too long. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "chess",
+      "brothers",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman walks into the chess board nobody may touch, an hour before the brother who left forty years ago comes home to finish the game. The only thing Pip has to rebuild it is everything he shouldn't have read.",
+  "comment": "Who would you climb a hill with two cups of tea for? ♟️",
+  "plan": {
+    "want": "Pip wants to finish reading Teo's new postcard, so he reads it as he walks.",
+    "trouble": "Pip himself walks into a queen and knocks the whole board flat.",
+    "stakes": "If one piece is wrong when Teo comes home, the brothers' forty-year quarrel starts again.",
+    "clock": "Teo's bus arrives at four, and Mr. Olu is already climbing the hill with the tea.",
+    "plant": "not one finger"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "chess",
+    "board",
+    "brothers",
+    "bus",
+    "postcard",
+    "mailman",
+    "knight",
+    "teo",
+    "olu"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "olu": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "Olu"
+    },
+    "teo": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "Teo"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may touch the chess board. Yesterday, I knocked it flat.",
+      "speaker": "pip"
+    },
+    {
+      "id": "square",
+      "text": "Thirty wooden pieces stand in Plum Square. One game. Forty years.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked Mr. Olu why. He said, \"Not one finger, Pip. Especially yours.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "cards",
+      "text": "Postcards have no envelopes, so I read them all. Teo's newest said, \"Home on the four o'clock bus.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "crash",
+      "text": "I read it again, walking, straight into a queen. Crash.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hush",
+      "text": "The square went silent. The baker whispered, \"Twenty minutes.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "forty",
+      "text": "Forty years ago, brothers Olu and Teo were mid-game. Teo went for tea.",
+      "speaker": "pip"
+    },
+    {
+      "id": "knight",
+      "text": "He came back. A knight had moved. \"You cheated,\" said Teo. \"Not one finger,\" said Olu.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bus",
+      "text": "Teo took the four o'clock bus. Olu watched it go.",
+      "speaker": "pip"
+    },
+    {
+      "id": "guard",
+      "text": "So they play by postcard. And the town guards the board, so nobody can say a piece moved.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hill",
+      "text": "Mr. Olu was climbing Plum Hill with two cups of tea. The bus was coming.",
+      "speaker": "pip"
+    },
+    {
+      "id": "reset",
+      "text": "I stood them up like a new game. Wrong. The bus horn blew.",
+      "speaker": "pip"
+    },
+    {
+      "id": "recall",
+      "text": "Twelve cards. I had read every one.",
+      "speaker": "pip"
+    },
+    {
+      "id": "m1",
+      "text": "Pawn. Pawn. Knight. Knight.",
+      "speaker": "pip"
+    },
+    {
+      "id": "m2",
+      "text": "Bishop. Knight. Pawn. Pawn.",
+      "speaker": "pip"
+    },
+    {
+      "id": "m3",
+      "text": "Knight takes pawn. Knight takes knight.",
+      "speaker": "pip"
+    },
+    {
+      "id": "last",
+      "text": "Pawn. Knight, to the middle.",
+      "speaker": "pip"
+    },
+    {
+      "id": "arrive",
+      "text": "The bus stopped. A man in a grey coat stepped off.",
+      "speaker": "pip"
+    },
+    {
+      "id": "touch",
+      "text": "Teo stared at the board. \"Anyone touch it?\" \"Not one finger,\" I said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "sat",
+      "text": "Teo sat. Olu handed him tea. \"Your move,\" said Teo.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So whatever you do in Yapton...",
+      "speaker": "pip"
+    }
+  ]
+}
