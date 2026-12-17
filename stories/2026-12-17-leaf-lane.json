@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-17-leaf-lane",
+  "title": "The Leaves of Orchard Lane",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here sweep this lane? 🍂",
+    "description": "Send this to the friend who keeps your secrets better than Pip does. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "town", "autumn", "hedgehog", "mystery"]
+  },
+  "logline": "Pip the mailman sweeps the one pile of leaves nobody may touch, an hour before the first frost. The only thing he has to rebuild the nest is the bag of letters nobody could ever deliver.",
+  "comment": "Who would empty their whole bag to keep someone warm tonight? 🍂",
+  "plan": {
+    "want": "Pip wants his lost hat, so he sweeps the leaves to find it.",
+    "trouble": "Pip himself sweeps the lane and exposes the nest under the leaves.",
+    "stakes": "The first hedgehog to come back in twenty years would wake in the frost with no home, and leave for good.",
+    "clock": "The frost comes at five o'clock, and a white edge is creeping across the lane.",
+    "plant": "forty letters for nobody"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["leaves", "lane", "hedgehog", "frost", "letters", "nest", "mailman", "finch", "autumn"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "finch": { "species": "bean", "color": "#b08968", "name": "Finch" },
+    "a": { "species": "bean", "color": "#ff8787", "name": "A" },
+    "b": { "species": "bean", "color": "#b79ad6", "name": "B" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may sweep Orchard Lane. Yesterday, I swept it.", "speaker": "pip" },
+    { "id": "lane", "text": "Knee-deep leaves fill the lane. Gold, red, brown. Not one swept since October.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked old Finch why. He said, \"Last time I told you a secret, the goat knew by lunch.\"", "speaker": "pip", "catchphrase": "after" },
+    { "id": "bag", "text": "My bag was heavy. Forty letters for nobody. No address, and I can't bin them.", "speaker": "pip" },
+    { "id": "hat", "text": "Then the wind took my hat into the leaves. So I swept. Swish.", "speaker": "pip" },
+    { "id": "hush", "text": "The lane went quiet. The baker dropped his bread. Finch whispered, \"The frost comes at five.\"", "speaker": "pip" },
+    { "id": "past", "text": "Twenty years ago, a sweeper cleared this lane.", "speaker": "pip" },
+    { "id": "slept", "text": "Under the leaves, a hedgehog slept. The frost came. She woke, and her bed was gone.", "speaker": "pip" },
+    { "id": "left", "text": "She walked away, and never came back. The town stopped sweeping.", "speaker": "pip" },
+    { "id": "new", "text": "Until this autumn. A tiny one crept in, and curled up under the gold.", "speaker": "pip" },
+    { "id": "open", "text": "The nest lay open to the sky. Something small was shaking.", "speaker": "pip" },
+    { "id": "rake", "text": "I raked the leaves back. The wind blew them off. The bell rang four.", "speaker": "pip" },
+    { "id": "half", "text": "Half past four. The frost reached the gate.", "speaker": "pip" },
+    { "id": "nobody", "text": "Then I looked at my bag. Forty letters for nobody.", "speaker": "pip" },
+    { "id": "tuck", "text": "I tucked them round her, one by one. Then I pulled the leaves over the top.", "speaker": "pip" },
+    { "id": "snore", "text": "Frost covered the lane. White on every leaf. Under the pile, a tiny snore.", "speaker": "pip" },
+    { "id": "delivered", "text": "Finch picked up one envelope. \"To Nobody, Orchard Lane.\" He tucked it in. \"Delivered.\"", "speaker": "pip" },
+    { "id": "end", "text": "So I don't care how messy it gets...", "speaker": "pip" }
+  ]
+}
