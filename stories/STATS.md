@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-17 06:34 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 101 · total channel views: 117290 · videos: 145.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-17 10:35 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 101 · total channel views: 117290 · videos: 146.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -12,9 +12,9 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1296 | 48% | 10 | 1 | 63% | 19s | 1 | 2026-11-02-eagle-mountain | liam | dominoes | 2026-11-02 00:53 | [A snail raced an eagle up a mountain 🐌🦅 (Part 2)](https://youtube.com/shorts/pZqf7zlgxp0) |
 | 1295 | 44% | 15 | 0 | 84% | 26s | 2 | 2026-10-29-cat-cup | george | breakout | 2026-10-29 06:48 | [Why your cat pushes cups off tables 🐱🥛](https://youtube.com/shorts/lTJSjdtDLxI) |
 | 1285 | 49% | 6 | 1 | 58% | 25s | 2 | 2026-10-25-ghost-sings | jessica | rings | 2026-10-25 10:48 | [Something under his bed whimpered every midnight 👻🎺](https://youtube.com/shorts/C4JYNIc7OO8) |
-| 1272 | 45% | 14 | 0 | 47% | 16s | 1 | 2026-10-27-gnome-walks | callum | territory | 2026-10-27 10:48 | [The garden gnome creeps closer every night 🧙😨](https://youtube.com/shorts/NBmGvHy1gTA) |
+| 1273 | 45% | 14 | 0 | 47% | 16s | 1 | 2026-10-27-gnome-walks | callum | territory | 2026-10-27 10:48 | [The garden gnome creeps closer every night 🧙😨](https://youtube.com/shorts/NBmGvHy1gTA) |
 | 1272 | 44% | 20 | 0 | 61% | 19s | 3 | 2026-10-27-spider-prank | jessica | breakout | 2026-10-27 02:48 | [He pranked his sister 30 days. She waited. 🕷️😂](https://youtube.com/shorts/0XgtY0D88cs) |
-| 1265 | 48% | 11 | 0 | 49% | 16s | 4 | 2026-10-26-parrot-whistle | callum | plinko | 2026-10-26 02:50 | [Every dog in town howls at HIS house at 2 AM 🐕🌙](https://youtube.com/shorts/73KGEtWYnDM) |
+| 1266 | 48% | 11 | 0 | 49% | 16s | 4 | 2026-10-26-parrot-whistle | callum | plinko | 2026-10-26 02:50 | [Every dog in town howls at HIS house at 2 AM 🐕🌙](https://youtube.com/shorts/73KGEtWYnDM) |
 | 1261 | 41% | 16 | 0 | 63% | 18s | 1 | 2026-10-26-vacuum-race | liam | race | 2026-10-26 06:49 | [His robot vacuum sneaks out every night 🤖🏁](https://youtube.com/shorts/i6Eq3vQ2cM4) |
 | 1257 | 55% | 9 | 1 | 48% | 15s | 0 | 2026-12-11-cracked-step | liam | FULL SCREEN | 2026-12-11 11:09 | [In our town, nobody may fix the cracked step 🧱🥹](https://youtube.com/shorts/HOgNgI9ByTc) |
 | 1253 | 50% | 11 | 1 | 66% | 23s | 1 | 2026-12-08-friday-proposal | jessica | parkour | 2026-12-08 11:22 | [In my town, Joe proposes to his wife every Friday 💍🥹](https://youtube.com/shorts/bjJB1W5Zk6w) |
@@ -32,7 +32,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1108 | 51% | 12 | 1 | 93% | 54s | 0 | 2026-11-27-saver-spender | george | parkour | 2026-11-27 03:16 | [Saver vs Spender: who's richer in one year? 💰🍕](https://youtube.com/shorts/-ZbEF6vpn9g) |
 | 1094 | 62% | 11 | 1 | 52% | 29s | 0 | 2026-11-24-promise-rocks | brian | growball | 2026-11-24 07:00 | [In my town, broken promises turn into rocks 🪨😬](https://youtube.com/shorts/hvqIg04ztMM) |
 | 1090 | 44% | 8 | 1 | 64% | 18s | 3 | 2026-11-03-alarm-clock | jessica | obby | 2026-11-03 06:51 | [Ben hid an alarm under his sister's bed ⏰😈 (Part 4)](https://youtube.com/shorts/C_H54ZFi5U4) |
-| 1080 | — | 20 | 1 | — | — | — | 2026-12-16-coin-fountain | liam | FULL SCREEN | 2026-12-16 15:13 | [Why can nobody here take a coin from the fountain? 🪙](https://youtube.com/shorts/anAWwEi7sfU) |
+| 1083 | — | 20 | 1 | — | — | — | 2026-12-16-coin-fountain | liam | FULL SCREEN | 2026-12-16 15:13 | [Why can nobody here take a coin from the fountain? 🪙](https://youtube.com/shorts/anAWwEi7sfU) |
 | 1075 | 52% | 12 | 1 | 54% | 18s | 0 | 2026-12-08-nineteen-fails | jessica | FULL SCREEN | 2026-12-08 03:21 | [In my town, Mrs. Lim has failed her driving test nineteen times 🚗🥹](https://youtube.com/shorts/gQpOMFpODO8) |
 | 1073 | 45% | 15 | 0 | 77% | 25s | 3 | 2026-10-29-snail-race | liam | race | 2026-10-29 02:49 | [A snail challenged a cheetah to a race. He won. 🐌🏁](https://youtube.com/shorts/bF4ibGemgHw) |
 | 1072 | 55% | 11 | 1 | 48% | 16s | 1 | 2026-12-05-forgotten | jessica | FULL SCREEN | 2026-12-05 07:00 | [What if everyone forgot you the second you left? 🫥😂](https://youtube.com/shorts/D145qEWQDk4) |
@@ -56,6 +56,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1030 | 46% | 12 | 2 | 56% | 17s | 0 | 2026-12-08-doorstep-cat | jessica | FULL SCREEN | 2026-12-08 07:05 | [In my town, Pepper the cat sleeps on the neighbour's doorstep 🐱🥹](https://youtube.com/shorts/tDjAYSE7aBI) |
 | 1029 | 46% | 5 | 1 | 69% | 22s | 0 | 2026-11-03-rabbit-tower | liam | dominoes | 2026-11-03 00:52 | [A snail raced a rabbit up 100 floors 🐌🐇 (Part 3)](https://youtube.com/shorts/xzKwdmUnI0o) |
 | 1028 | 45% | 11 | 1 | 63% | 21s | 3 | 2026-11-04-puppy-chores | george | stack | 2026-11-04 02:51 | [He did 5 days of chores to earn a puppy 🐶🧹](https://youtube.com/shorts/92dmzQBv6Ok) |
+| 1025 | 59% | 10 | 1 | 34% | 14s | 3 | 2026-12-13-lone-shoes | liam | FULL SCREEN | 2026-12-13 07:10 | [In our town, nobody ever throws away a single shoe 👟🥹](https://youtube.com/shorts/_dPuHkuxaOw) |
 | 1025 | 40% | 13 | 0 | 83% | 28s | 1 | 2026-10-26-photo-stranger | brian | spiral | 2026-10-26 10:49 | [Every photo she takes has a stranger. Closer each time 📸😨](https://youtube.com/shorts/IXPt38YADJI) |
 | 1023 | 51% | 17 | 1 | 53% | 28s | 2 | 2026-11-27-brave-scaredy | jessica | parkour | 2026-11-27 11:21 | [Brave Bo vs Scaredy Pip: who survives the haunted house? 👻😱](https://youtube.com/shorts/fsoFtwduCzY) |
 | 1022 | 48% | 13 | 1 | 59% | 22s | 2 | 2026-11-13-late-reflection | brian | stack | 2026-11-13 10:55 | [Her reflection was 1 second LATE 🪞😨](https://youtube.com/shorts/5rjjfuVAqA8) |
@@ -63,7 +64,6 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 1019 | 52% | 13 | 1 | 63% | 32s | 3 | 2026-11-26-too-loud | brian | parkour | 2026-11-26 11:14 | [He was too loud to keep a job 📢😂](https://youtube.com/shorts/gEaa3uahsWU) |
 | 1017 | 53% | 17 | 2 | 52% | 18s | 0 | 2026-12-10-empty-spot | jessica | parkour | 2026-12-10 11:18 | [In my town, Mr. Silva rents a parking spot with no car 🅿️🥹](https://youtube.com/shorts/YP4tK8O9R4w) |
 | 1016 | 56% | 9 | 1 | 71% | 24s | 1 | 2026-12-04-reply-all | liam | FULL SCREEN | 2026-12-04 02:59 | [What if you replied all to every email? 📧😂](https://youtube.com/shorts/GrKS9psMobs) |
-| 1011 | 59% | 10 | 1 | 34% | 14s | 3 | 2026-12-13-lone-shoes | liam | FULL SCREEN | 2026-12-13 07:10 | [In our town, nobody ever throws away a single shoe 👟🥹](https://youtube.com/shorts/_dPuHkuxaOw) |
 | 1011 | 69% | 13 | 3 | 48% | 28s | 1 | 2026-11-25-thanks-table | jessica | parkour | 2026-11-25 02:54 | [In my town, Thanksgiving dinner never ends early 🦃😬](https://youtube.com/shorts/QnLheRdCxaE) |
 | 1008 | 46% | 9 | 1 | 74% | 21s | 0 | 2026-11-18-goldfish-memory | liam | dominoes | 2026-11-18 06:43 | [Why goldfish seem to forget everything 🐠🍕](https://youtube.com/shorts/tYUVeiBAUQ4) |
 | 1006 | 47% | 15 | 1 | 70% | 23s | 1 | 2026-12-05-energy-battery | jessica | parkour | 2026-12-05 03:01 | [What if your energy showed as a battery above your head? 🪫😴](https://youtube.com/shorts/JF9N9KWv66c) |
@@ -113,20 +113,21 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 836 | 55% | 8 | 1 | 51% | 43s | 2 | 2026-12-14-glass-lane | liam | FULL SCREEN | 2026-12-14 15:11 | [Why can nobody here put out this fire? 🔥](https://youtube.com/shorts/LCcuBpPON6A) |
 | 789 | 45% | 5 | 1 | 46% | 27s | 1 | 2026-11-28-planner-improviser | george | parkour | 2026-11-28 07:28 | [Planner vs Improviser: who wins one day at the theme park? 🎢📋](https://youtube.com/shorts/UkQcFC6CHRc) |
 | 704 | 26% | 6 | 1 | 38% | 15s | 0 | 2026-11-01-robot-letter | george | soap | 2026-11-01 10:42 | [A tiny robot had 90% battery to deliver ONE letter 🤖✉️](https://youtube.com/shorts/vhcChf9fh-s) |
-| 678 | — | 7 | 1 | — | — | — | 2026-12-15-dark-hour | liam | FULL SCREEN | 2026-12-15 11:12 | [Why can nobody here switch on a light after nine? 🌌](https://youtube.com/shorts/QBDkFWYkT1k) |
-| 639 | — | 6 | 1 | — | — | — | 2026-12-15-quiet-lane | liam | FULL SCREEN | 2026-12-15 15:12 | [Why can nobody here whistle? 🐑](https://youtube.com/shorts/t9_yh_K6zAc) |
+| 683 | — | 7 | 1 | — | — | — | 2026-12-15-dark-hour | liam | FULL SCREEN | 2026-12-15 11:12 | [Why can nobody here switch on a light after nine? 🌌](https://youtube.com/shorts/QBDkFWYkT1k) |
+| 652 | — | 6 | 1 | — | — | — | 2026-12-15-quiet-lane | liam | FULL SCREEN | 2026-12-15 15:12 | [Why can nobody here whistle? 🐑](https://youtube.com/shorts/t9_yh_K6zAc) |
 | 580 | 41% | 2 | 1 | 51% | 18s | 0 | 2026-11-09-rooster-sun | george | stack | 2026-11-09 10:53 | [Why roosters scream at the sun every morning 🐓☀️](https://youtube.com/shorts/-QoM6Fu03uM) |
-| 551 | 0% | 5 | 1 | 0% | 0s | 0 | 2026-12-14-hedge-gap | liam | FULL SCREEN | 2026-12-15 07:12 | [Why can nobody here mend the hole in this hedge? 🌿](https://youtube.com/shorts/RDJTAD_y63o) |
-| 540 | — | 3 | 1 | — | — | — | 2026-12-15-sun-wheel | liam | FULL SCREEN | 2026-12-16 07:13 | [Why can nobody here move the sun? ☀️](https://youtube.com/shorts/-SbMHfcM30E) |
-| 490 | 41% | 4 | 1 | 42% | 22s | 0 | 2026-12-13-lone-shoes-movie | liam | FULL SCREEN | 2026-12-13 14:42 | [Why does nobody here throw away a single shoe? 👟](https://youtube.com/shorts/d2I8VP9290w) |
+| 567 | — | 4 | 1 | — | — | — | 2026-12-15-sun-wheel | liam | FULL SCREEN | 2026-12-16 07:13 | [Why can nobody here move the sun? ☀️](https://youtube.com/shorts/-SbMHfcM30E) |
+| 557 | 0% | 5 | 1 | 0% | 0s | 0 | 2026-12-14-hedge-gap | liam | FULL SCREEN | 2026-12-15 07:12 | [Why can nobody here mend the hole in this hedge? 🌿](https://youtube.com/shorts/RDJTAD_y63o) |
+| 491 | 41% | 4 | 1 | 42% | 22s | 0 | 2026-12-13-lone-shoes-movie | liam | FULL SCREEN | 2026-12-13 14:42 | [Why does nobody here throw away a single shoe? 👟](https://youtube.com/shorts/d2I8VP9290w) |
 | 426 | 38% | 6 | 0 | 61% | 21s | 0 | 2026-10-28-last-pancake | liam | plinko | 2026-10-28 02:48 | [He relived the same Monday 41 times. The fix? 🥞⏰](https://youtube.com/shorts/DrDSaMhPCgU) |
 | 425 | 36% | 8 | 1 | 36% | 13s | 2 | 2026-11-07-tiny-rocket | george | obby | 2026-11-07 02:40 | [The tiny rocket was picked last on Diwali 🚀🪔](https://youtube.com/shorts/nwko6DfjkUY) |
-| 387 | — | 7 | 1 | — | — | — | 2026-12-16-slow-clock | liam | FULL SCREEN | 2026-12-16 11:13 | [Why can nobody here set the tower clock right? 🕔](https://youtube.com/shorts/BcCPP-GVKWo) |
+| 419 | — | 7 | 1 | — | — | — | 2026-12-16-slow-clock | liam | FULL SCREEN | 2026-12-16 11:13 | [Why can nobody here set the tower clock right? 🕔](https://youtube.com/shorts/BcCPP-GVKWo) |
 | 322 | 57% | 3 | 1 | 74% | 60s | 0 | 2026-12-14-slack-rope | liam | FULL SCREEN | 2026-12-14 11:11 | [Why can't anyone in this town pull a rope tight? ⚓](https://youtube.com/shorts/BF87jz_Urto) |
 | 321 | 33% | 5 | 0 | 38% | 17s | 0 | 2026-10-25-vending-machine-knows | brian | breakout | 2026-10-25 06:49 | [The vending machine never gives what he picks 🥤😨](https://youtube.com/shorts/XHeV9VH5Tzs) |
 | 268 | 43% | 7 | 0 | 59% | 22s | 1 | 2026-10-31-forgot-acorns | jessica | stack | 2026-10-31 02:53 | [He buried 100 acorns. Then forgot where. 🐿️🌳](https://youtube.com/shorts/8a86eiZrPHo) |
 | 236 | 43% | 3 | 0 | 46% | 21s | 0 | 2026-10-25-last-moth | liam | race | 2026-10-25 02:43 | [10,000 moths raced to one light. He came last. 🦋💡](https://youtube.com/shorts/aMExlWBjoUA) |
 | 51 | 20% | 2 | 1 | 52% | 19s | 0 | 2026-11-10-paper-boat | george | dominoes | 2026-11-10 06:53 | [A paper boat had one day to reach the sea ⛵🌊](https://youtube.com/shorts/_zoGbI-c6qk) |
+| 46 | — | 0 | 1 | — | — | — | 2026-12-16-chess-post | liam | FULL SCREEN | 2026-12-17 07:14 | [Why can nobody here touch this chess board? ♟️](https://youtube.com/shorts/jHYiuskPnxU) |
 | 26 | 65% | 1 | 1 | 52% | 16s | 0 | 2026-11-03-gray-crayon | brian | soap | 2026-11-03 10:52 | [Nobody ever picked the gray crayon 🖍️⛈️](https://youtube.com/shorts/CCd6q3OmWec) |
 | 24 | 17% | 1 | 0 | 80% | 28s | 0 | 2026-10-26-grandma-chair | jessica | wheel | 2026-10-26 14:49 | [Grandma has NEVER lost hide and seek 👵🙈](https://youtube.com/shorts/KBAvLz8TtYQ) |
 | 20 | 35% | 1 | 0 | 62% | 24s | 0 | 2026-10-30-snow-globe-sign | jessica | soap | 2026-10-30 15:41 | [She shook her snow globe every night. Day 6: a sign 🔮🪧](https://youtube.com/shorts/EtC1uch9EEo) |
@@ -151,5 +152,5 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 3 | 33% | 1 | 1 | 14% | 4s | 0 | 2026-11-04-pigeon-mail | liam | dominoes | 2026-11-04 00:53 | [A snail raced a pigeon across the country 🐌🕊️ (Part 4)](https://youtube.com/shorts/Z1xut2-nRsc) |
 | 2 | 50% | 1 | 1 | 93% | 29s | 0 | 2026-11-06-diwali-wind | liam | stack | 2026-11-06 16:50 | [A snail raced a rabbit: last Diwali lamp burning wins 🪔💨 (Part 6)](https://youtube.com/shorts/K2abhOojeWg) |
 | 2 | 50% | 1 | 1 | 54% | 18s | 0 | 2026-11-05-diwali-sky | liam | dominoes | 2026-11-05 00:53 | [A snail raced a rabbit to light up Diwali night 🪔🐌 (Part 5)](https://youtube.com/shorts/1RBEgfmkBkU) |
+| 0 | — | 0 | 0 | — | — | — | 2026-12-17-rope-bridge | liam | FULL SCREEN | 2026-12-17 07:27 | [Why can nobody here walk in step? 🥁](https://youtube.com/shorts/npGrR3wVORk) |
 | 0 | — | 0 | 0 | — | — | — | 2026-12-17-leaf-lane | liam | FULL SCREEN | 2026-12-17 02:58 | [Why can nobody here sweep this lane? 🍂](https://youtube.com/shorts/P4NjY3YHAZA) |
-| 0 | — | 0 | 0 | — | — | — | 2026-12-16-chess-post | liam | FULL SCREEN | 2026-12-16 11:09 | [Why can nobody here touch this chess board? ♟️](https://youtube.com/shorts/jHYiuskPnxU) |

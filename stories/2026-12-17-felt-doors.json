@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-17-felt-doors",
+  "title": "The Town of Slow Doors",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here slam a door? 🚪",
+    "description": "Send this to the friend who slams every door they close. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "town", "door", "matchsticks", "mystery"]
+  },
+  "logline": "Pip the mailman kicks a shop door shut in the one town where nobody may slam a door, and a matchstick Yapton on the table starts to lean. The glue sets at five, the same minute a boy's bus leaves.",
+  "comment": "Who do you know that slams every single door? 🚪",
+  "plan": {
+    "want": "Pip wants to get his wet parcels out of the rain, so he kicks the shop door shut.",
+    "trouble": "Pip himself slams the door that shakes Pell's matchstick town and makes its bell tower lean.",
+    "stakes": "Pell's three-year matchstick Yapton for his grandson Ody falls apart on the day Ody leaves, for good.",
+    "clock": "The glue is wet until five, and Ody's bus leaves at five.",
+    "plant": "ready the day you go"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["door", "doors", "slam", "slammed", "pell", "ody", "glue", "tower", "bus", "five", "rubber", "bands"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "pell": { "species": "bean", "color": "#a5d8ff", "name": "Pell" },
+    "ody": { "species": "bean", "color": "#ffd43b", "name": "Ody" },
+    "a": { "species": "bean", "color": "#c0a080", "name": "A" },
+    "b": { "species": "bean", "color": "#8fb996", "name": "B" },
+    "c": { "species": "bean", "color": "#b79ad6", "name": "C" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may slam a door. Yesterday, I slammed one.", "speaker": "pip" },
+    { "id": "doors", "text": "Four hundred doors in Yapton. Each one closes slowly, by hand. Never a bang.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. Forty rubber bands on my arm. I asked the baker why. \"Chew,\" he said, and stuffed in a roll.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "bang", "text": "Then it rained on my parcels. I ran into Pell's shop, and kicked the door shut. Bang.", "speaker": "pip" },
+    { "id": "shiver", "text": "Pell dropped his tweezers. On his table, a tiny Yapton shivered. The bell tower leaned.", "speaker": "pip" },
+    { "id": "glue", "text": "\"The glue is wet until five,\" Pell whispered. \"And Ody's bus leaves at five.\"", "speaker": "pip" },
+    { "id": "ask", "text": "Three years ago, Pell's grandson Ody asked, \"When I move away, where will Yapton be?\"", "speaker": "pip" },
+    { "id": "night", "text": "Pell started gluing that night. \"Ready the day you go,\" he said.", "speaker": "pip" },
+    { "id": "fell", "text": "The first tower fell when a door slammed three streets away. So the town stopped slamming doors.", "speaker": "pip" },
+    { "id": "lean", "text": "Now the tower leaned. A hair. A thumb. The clock said four.", "speaker": "pip" },
+    { "id": "held", "text": "I held it. My hands shook. It leaned anyway.", "speaker": "pip" },
+    { "id": "honk", "text": "Outside, the bus honked. Twice.", "speaker": "pip" },
+    { "id": "bands", "text": "Then I looked at my arm. Forty rubber bands.", "speaker": "pip" },
+    { "id": "hook", "text": "I hooked one on the tower. One on each corner. Stretch. Snap. Hold.", "speaker": "pip" },
+    { "id": "five", "text": "The tower stopped. Five o'clock. The glue went hard.", "speaker": "pip" },
+    { "id": "ready", "text": "Pell set the last roof. \"Ready the day you go,\" he said.", "speaker": "pip" },
+    { "id": "bus", "text": "Ody carried it onto the bus like an egg. Nobody slammed the door.", "speaker": "pip" },
+    { "id": "end", "text": "So no matter how hard it rains...", "speaker": "pip" }
+  ]
+}
