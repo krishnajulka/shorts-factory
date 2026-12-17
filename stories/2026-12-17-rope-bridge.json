@@ -1,0 +1,203 @@
+{
+  "id": "2026-12-17-rope-bridge",
+  "title": "The Bridge Where Nobody Marches",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here walk in step? 🥁",
+    "description": "Send this to the friend who has never once walked in a straight line. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "town",
+      "bridge",
+      "wedding",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman counts a wedding band onto the one bridge where nobody may walk in step. He has twenty beats before the ropes go, and the only thing that can break a march is the way he walks.",
+  "comment": "Who do you know that walks like a hen? 🐔",
+  "plan": {
+    "want": "Pip wants to help the drummer, so he counts the wedding band in.",
+    "trouble": "Pip himself starts the march across the bridge nobody may cross in step.",
+    "stakes": "The whole wedding, the baker's bride and little Wren in the middle, on a bridge that can tear in half again.",
+    "clock": "Twenty beats of the drum, and the swing grows every beat.",
+    "plant": "walk like a hen"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "bridge",
+    "march",
+    "step",
+    "wedding",
+    "band",
+    "hen",
+    "rope",
+    "drum",
+    "baker"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "hook": {
+      "species": "bean",
+      "color": "#b08968",
+      "name": "Hook"
+    },
+    "mae": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "Mae"
+    },
+    "wren": {
+      "species": "bean",
+      "color": "#ffd43b",
+      "name": "Wren"
+    },
+    "drum": {
+      "species": "bean",
+      "color": "#868e96",
+      "name": "Drummer"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "C"
+    },
+    "d": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "D"
+    },
+    "e": {
+      "species": "bean",
+      "color": "#e599f7",
+      "name": "E"
+    },
+    "f": {
+      "species": "bean",
+      "color": "#ffc078",
+      "name": "F"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may walk in step. Yesterday, I started a march.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bridge",
+      "text": "Two hundred people cross Rope Bridge daily. Hop. Shuffle. Skip. Never together.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked the baker why. He said, \"You walk like a hen, Pip. Have a bun.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "wedding",
+      "text": "Then the baker got married. The town followed the band to the bridge. The drummer needed a count.",
+      "speaker": "pip"
+    },
+    {
+      "id": "count",
+      "text": "I'm the loudest man in Yapton. So I yelled, \"One, two, three, four!\" Boom.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The band stepped onto the bridge. Left, right, left, right. Everyone froze.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "Old Hook, the toll-keeper, dropped his keys. \"Twenty beats,\" he whispered. \"Then the ropes go.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "parade",
+      "text": "Sixty years ago, a parade crossed in step. Drums. Horns. A hundred boots.",
+      "speaker": "pip"
+    },
+    {
+      "id": "swing",
+      "text": "The bridge began to swing. A little. Then more. Then the ropes tore.",
+      "speaker": "pip"
+    },
+    {
+      "id": "winter",
+      "text": "Half of it fell in the river. All winter, no child reached school, and no letter crossed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "now",
+      "text": "The planks swung again. Five beats. Ten. The baker held his bride. Little Wren held the rings.",
+      "speaker": "pip"
+    },
+    {
+      "id": "stop",
+      "text": "I yelled, \"Stop!\" The drum was louder. The tuba knocked me flat.",
+      "speaker": "pip"
+    },
+    {
+      "id": "fifteen",
+      "text": "Fifteen.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hen",
+      "text": "I got up. And I walked like a hen.",
+      "speaker": "pip"
+    },
+    {
+      "id": "through",
+      "text": "Straight down the middle. Flapping. Hopping. Bumping every boot.",
+      "speaker": "pip"
+    },
+    {
+      "id": "broke",
+      "text": "Boots tangled. The drummer tripped. The beat broke.",
+      "speaker": "pip"
+    },
+    {
+      "id": "still",
+      "text": "The swinging slowed. Slower. Slower. Still.",
+      "speaker": "pip"
+    },
+    {
+      "id": "baker",
+      "text": "The baker looked at me. \"Walk like a hen, Pip,\" he said. \"All the way home.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So I don't care how loud the band plays...",
+      "speaker": "pip"
+    }
+  ]
+}
