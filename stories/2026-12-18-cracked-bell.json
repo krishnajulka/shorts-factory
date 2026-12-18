@@ -1,0 +1,186 @@
+{
+  "id": "2026-12-18-cracked-bell",
+  "title": "The Bell That Must Stay Cracked",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here fix the cracked bell? 🔔",
+    "description": "Send this to the friend who keeps fixing things that were never broken. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "bell",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman pulls the iron band off the one bell nobody may fix, minutes before the baker's wife walks home across the misty marsh, listening for the ugly sound that tells her which way is Yapton.",
+  "comment": "Who gave you something ugly that you would never throw away? 🧣",
+  "plan": {
+    "want": "Pip wants the donk to stop hurting his ears, so he pulls the iron band off the cracked bell.",
+    "trouble": "Pip himself fixes the bell, so now it rings as sweet as Marlow's.",
+    "stakes": "Bea is walking the marsh road in the mist and cannot tell Yapton's bell from Marlow's, and she cannot swim.",
+    "clock": "Mist is rolling over the marsh at five o'clock, with Bea's lantern inside it.",
+    "plant": "ugliest scarf"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "bell",
+    "cracked",
+    "donk",
+    "ding",
+    "marsh",
+    "marlow",
+    "mist",
+    "scarf",
+    "ugliest",
+    "bea",
+    "five",
+    "lantern"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "dunn": {
+      "species": "bean",
+      "color": "#a5d8ff",
+      "name": "Dunn"
+    },
+    "bea": {
+      "species": "bean",
+      "color": "#f783ac",
+      "name": "Bea"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may fix the cracked bell. Yesterday, I fixed it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "tower",
+      "text": "Yapton's bell has one crack and one iron band. At five, it goes donk. Never ding.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked old Mr. Dunn, the ringer, why.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "scarf",
+      "text": "\"You talk too much,\" he said, and tied his ugliest scarf over my mouth.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pull",
+      "text": "But the donk hurt my ears. So I climbed up and pulled the band off. Ding.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hush",
+      "text": "The whole square went silent.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "\"Five o'clock,\" the baker whispered. \"Bea's on the marsh road. She can't swim.\" And he ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "twins",
+      "text": "Forty years ago, Marlow's bell and ours were twins. Same bell. Same note.",
+      "speaker": "pip"
+    },
+    {
+      "id": "coach",
+      "text": "One misty night, the king's coach steered for ours. It was Marlow's.",
+      "speaker": "pip"
+    },
+    {
+      "id": "sank",
+      "text": "It sank to its axles in the marsh, and sat there until sunrise.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cracked",
+      "text": "So the town cracked our bell on purpose. Ours would never sound like Marlow's again.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lantern",
+      "text": "From the tower, I saw a lantern on the marsh, walking toward Marlow's bell. Mist was rolling in behind her.",
+      "speaker": "pip"
+    },
+    {
+      "id": "band",
+      "text": "I jammed the band back on. It slid off, and fell.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lost",
+      "text": "The mist swallowed the lantern. Then the lantern stopped.",
+      "speaker": "pip"
+    },
+    {
+      "id": "only",
+      "text": "I had no band. No hammer. Only my ugliest scarf.",
+      "speaker": "pip"
+    },
+    {
+      "id": "wrap",
+      "text": "I wrapped it round the crack, and swung the rope. Donk.",
+      "speaker": "pip"
+    },
+    {
+      "id": "turn",
+      "text": "Far away, the lantern turned around.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bea",
+      "text": "Bea walked in, muddy to her knees. \"Ugliest scarf in Yapton,\" she said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So now, when our bell goes donk, I say...",
+      "speaker": "pip"
+    }
+  ]
+}
