@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-18-radio-dial",
+  "title": "The Radio in the Barber's Window",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here touch the dial on Odo's radio? 📻",
+    "description": "Send this to the brother or sister you still haven't called. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "wholesome", "town", "radio", "mystery"]
+  },
+  "logline": "Pip the mailman turns the dial of the one radio nobody may touch, minutes before the barber's brother, far away on a rock in the sea, speaks for the last time. Pip has five minutes to find the voice again.",
+  "comment": "Who would you finally talk to if you only had five minutes? 📻",
+  "plan": {
+    "want": "Pip wants a song instead of that endless hiss, so he turns the taped-down dial.",
+    "trouble": "Pip himself loses the one thin spot on the dial where Ned's voice comes through.",
+    "stakes": "Odo's last chance to answer his brother, who goes off the air for good tonight.",
+    "clock": "Ned's broadcast starts at six and lasts five minutes; the wall clock ticks it down.",
+    "plant": "blue letter"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["radio", "dial", "odo", "ned", "hiss", "tape", "gull", "rock", "blue", "letter", "clock", "minutes", "static", "evening", "signal"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "odo": { "species": "bean", "color": "#4dabf7", "name": "Odo" },
+    "ned": { "species": "bean", "color": "#ffd43b", "name": "Ned" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may touch the dial on Odo's radio. Yesterday, I turned it.", "speaker": "pip" },
+    { "id": "window", "text": "One radio sits in Odo's barber window. Eleven strips of tape hold its dial. It only hisses.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked Odo why. He said, \"You'd tell the whole town,\" and sold me a comb.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "bag", "text": "I had a blue letter for him, from Gull Rock. It stayed in my bag.", "speaker": "pip" },
+    { "id": "turn", "text": "That hiss drove me mad. So I reached over, and turned the dial. Click.", "speaker": "pip" },
+    { "id": "song", "text": "A song poured out. Odo's scissors hit the floor. Nobody said a word.", "speaker": "pip" },
+    { "id": "clock", "text": "Odo looked at the clock. \"Six o'clock,\" he whispered. \"Five minutes.\" And he grabbed the dial.", "speaker": "pip" },
+    { "id": "rock", "text": "Ten years ago, Odo's brother Ned went to mind the weather station on Gull Rock.", "speaker": "pip" },
+    { "id": "dont", "text": "Odo said, \"Don't.\" Ned went anyway.", "speaker": "pip" },
+    { "id": "voice", "text": "One night, Odo found Ned's voice on the radio. \"Good evening, Yapton.\" Odo said nothing.", "speaker": "pip" },
+    { "id": "tape", "text": "So he taped the dial down. Every Friday at six, Ned said hello.", "speaker": "pip" },
+    { "id": "last", "text": "Tonight was the last one. After that, the station goes dark.", "speaker": "pip" },
+    { "id": "spin", "text": "Odo spun the dial. A choir. Static. I tried too. Three minutes left.", "speaker": "pip" },
+    { "id": "mailbag", "text": "My mailbag. The blue letter.", "speaker": "pip" },
+    { "id": "open", "text": "I tore it open. Four numbers, in Ned's hand. \"If it slips: fourteen-ninety.\"", "speaker": "pip" },
+    { "id": "creep", "text": "I crept the dial to fourteen-ninety.", "speaker": "pip" },
+    { "id": "hiss", "text": "Hiss.", "speaker": "pip" },
+    { "id": "evening", "text": "\"Good evening, Yapton,\" said a faraway voice.", "speaker": "pip" },
+    { "id": "mic", "text": "Odo took the microphone. \"Evening, Ned,\" he said. \"Your signal's terrible.\"", "speaker": "pip" },
+    { "id": "end", "text": "So if you ever visit Yapton, remember...", "speaker": "pip" }
+  ]
+}
