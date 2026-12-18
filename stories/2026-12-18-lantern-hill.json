@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-18-lantern-hill",
+  "title": "The Hill Nobody Looks At",
+  "format": "movie",
+  "youtube": {
+    "title": "Why does nobody here look at Lantern Hill at dusk? 🌄",
+    "description": "Send this to the friend who only sings when nobody is listening. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "singing",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman turns round to look at Lantern Hill, and four hundred neighbours turn with him, in front of the shy girl who sings there. She has until the seven o'clock bell to come back and sing in the square, her last night in Yapton.",
+  "comment": "Who would turn their back for you, just so you could sing? 🎤",
+  "plan": {
+    "want": "Pip wants to know that nobody is hurt when a tray crashes behind him.",
+    "trouble": "Pip turns to look at Lantern Hill, and the whole square turns with him.",
+    "stakes": "Mara's last chance to sing for Yapton: her family leaves at dawn.",
+    "clock": "The tower clock reaches seven; the bell starts the song.",
+    "plant": "sing to my back"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "hill",
+    "lantern",
+    "dusk",
+    "backs",
+    "mara",
+    "sing",
+    "seven",
+    "faces",
+    "again",
+    "turn",
+    "looked"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "mara": {
+      "species": "bean",
+      "color": "#f783ac",
+      "name": "Mara"
+    },
+    "dad": {
+      "species": "bean",
+      "color": "#4dabf7",
+      "name": "Dad"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "C"
+    },
+    "d": {
+      "species": "bean",
+      "color": "#ffd43b",
+      "name": "D"
+    },
+    "dog": {
+      "emoji": "🐕"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may look at Lantern Hill at dusk. Yesterday, I looked.",
+      "speaker": "pip"
+    },
+    {
+      "id": "backs",
+      "text": "Every evening, four hundred people turn their backs to it. Even the dogs.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked the baker why. He spun me round by the ears. \"Other front, Pip.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "crash",
+      "text": "Then, behind me, a tray crashed. What if somebody was hurt? I turned. Just once.",
+      "speaker": "pip"
+    },
+    {
+      "id": "heads",
+      "text": "Four hundred heads turned with mine. Up on the hill stood a girl, holding her music.",
+      "speaker": "pip"
+    },
+    {
+      "id": "ran",
+      "text": "Her music fell. She ran down the hill, and the singing stopped.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "\"Mara,\" the baker whispered. \"Tonight she sings in the square. Seven o'clock. Her family leaves at dawn.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "faces",
+      "text": "Two years ago, Mara sang in this square. She opened her eyes. Four hundred faces.",
+      "speaker": "pip"
+    },
+    {
+      "id": "father",
+      "text": "She stopped, mid-note. Her father said, \"Sing to my back.\" He turned around. So did the street.",
+      "speaker": "pip"
+    },
+    {
+      "id": "door",
+      "text": "I ran to her house and shouted through the door. \"I saw nothing!\" \"You saw everything, Pip,\" said the door.",
+      "speaker": "pip"
+    },
+    {
+      "id": "tower",
+      "text": "The tower said quarter to seven. For once, my mouth had nothing left.",
+      "speaker": "pip"
+    },
+    {
+      "id": "back",
+      "text": "So I turned my back to her door. And I said it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "sing2",
+      "text": "\"Sing to my back.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "latch",
+      "text": "A long time. Then, the latch.",
+      "speaker": "pip"
+    },
+    {
+      "id": "square",
+      "text": "The bell struck seven. Four hundred backs stood in the square, and mine stood in front.",
+      "speaker": "pip"
+    },
+    {
+      "id": "sing",
+      "text": "Mara climbed the bandstand. She opened her eyes. And she sang.",
+      "speaker": "pip"
+    },
+    {
+      "id": "again",
+      "text": "\"Again,\" said the baker. He didn't turn around.",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So if you ever hear singing, don't look...",
+      "speaker": "pip"
+    }
+  ]
+}
