@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-19-burned-loaf",
+  "title": "The Burned Loaf",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here eat the burned loaf? 🍞",
+    "description": "Send this to the friend who would never ask for help. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "bread",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman eats the burned loaf nobody may touch, minutes before the proud boy it was left for comes to take it. He has until the six o'clock bell to put a loaf in the boy's hands.",
+  "comment": "Who has quietly looked after you without ever letting you say thank you? 🍞",
+  "plan": {
+    "want": "Pip wants breakfast, so he eats the warm loaf on the sill.",
+    "trouble": "Pip himself eats the one loaf nobody may eat.",
+    "stakes": "Proud Nico takes bread only if it looks thrown away; an empty sill and he never comes back.",
+    "clock": "The bell strikes six and Nico walks down the lane; the oven needs forty minutes.",
+    "plant": "who'd eat that"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "bread",
+    "loaf",
+    "burned",
+    "baker",
+    "nico",
+    "sill",
+    "six",
+    "parcel",
+    "sign",
+    "postcards"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "nico": {
+      "species": "bean",
+      "color": "#4dabf7",
+      "name": "Nico"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    },
+    "c": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "C"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may eat the burned loaf. Yesterday, I ate it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "sill",
+      "text": "One black loaf sits on the bakery sill. Three hundred walk past. Nobody looks.",
+      "speaker": "pip"
+    },
+    {
+      "id": "shout",
+      "text": "\"Burned again!\" the baker shouts. \"Who'd eat that?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I asked him why. \"Mind your letters,\" he said.",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "bite",
+      "text": "I'd skipped breakfast. The loaf was warm. So I took a bite. Crunch.",
+      "speaker": "pip"
+    },
+    {
+      "id": "inside",
+      "text": "Soft. White. Perfect inside. I ate every crumb.",
+      "speaker": "pip"
+    },
+    {
+      "id": "caught",
+      "text": "The baker came out. He stared at the empty sill. \"What time is it?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "clock",
+      "text": "Quarter to six. \"He comes at six,\" he whispered. \"The oven needs forty minutes.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "ago",
+      "text": "A hundred days ago, the baker offered a boy named Nico a loaf. He shook his head.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cards",
+      "text": "Nico took nothing from anyone. Only his mum's postcards. \"Sign here,\" I'd say. He signed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "burned",
+      "text": "So the baker burned a loaf. He left it on the sill. A small hand took it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "fear",
+      "text": "\"If it's empty,\" he whispered, \"he won't come back.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "free",
+      "text": "I grabbed a plain loaf. \"Free bread!\" He shook his head, and walked away.",
+      "speaker": "pip"
+    },
+    {
+      "id": "bag",
+      "text": "I looked in my bag. Brown paper. String. A pen.",
+      "speaker": "pip"
+    },
+    {
+      "id": "gardens",
+      "text": "I wrapped the loaf, and ran through nine back gardens. The baker ran behind me.",
+      "speaker": "pip"
+    },
+    {
+      "id": "parcel",
+      "text": "\"Parcel for Nico,\" I said. \"From: nobody.\" He frowned. \"Sign here.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "signed",
+      "text": "He signed, in his best handwriting. And took it.",
+      "speaker": "pip"
+    },
+    {
+      "id": "eat",
+      "text": "He tore the paper. Steam. White. \"Burned again,\" he said. \"Who'd eat that?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So now, whenever I see a black loaf, I know...",
+      "speaker": "pip"
+    }
+  ]
+}
