@@ -17,6 +17,24 @@ narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
 
+## OWNER DECISION 2026-12-19: SHORTER, ONE A DAY, NEW TITLES (overrides the lengths below)
+
+The ~80 s scripts held people better at the start (53-63% stayed, up from ~50%), but viewers
+watched only 40-59 s, so most left before the payoff. Views fell from ~1,000 a Short to 300-700,
+and the Shorts from Dec 17-19 got 22-560. The owner said yes to three changes:
+
+1. **About 45 seconds: 120-150 words, 10-16 scenes** (narration 40-50 s). Keep all eight beats
+   below, but squeeze them: beat 2 is one line, beat 6 (the past) is 3-4 short lines, beat 7 has
+   one failed try, not two. The payoff must land by about 40 s.
+2. **One Short a day**, not three.
+3. **Every title is asked a new way.** Never start with "Why can nobody here", "Why does nobody
+   here" or "Why can't anyone". The first three words may not match any of the last seven
+   titles. Still a plain, searchable question with the rule's key word, ending in "?" and an
+   emoji: "What happens if you close an umbrella here? ☂️", "Who is the town's ice house for? 🧊",
+   "Should I have eaten the burned loaf? 🍞".
+
+`make.mjs --check` enforces 1 and 3 for every story dated 2026-12-20 or later.
+
 ## OWNER DECISION 2026-12-14: THE SCRIPT (overrides every story rule below)
 
 The owner asked why our scripts were so bad, watched "The Street of Open Umbrellas" and said
@@ -29,7 +47,7 @@ viewer, and the answer was always "they were being kind". The animated story Sho
 1.4M to 3.7M views that we read do the opposite: the storyteller is in trouble, something big
 can be lost, it gets worse against a clock, and a small detail from early on returns at the end.
 
-### The eight beats (190-235 words, 14-22 scenes, about 70-85 seconds)
+### The eight beats (from 2026-12-20: 120-150 words, 10-16 scenes, about 45 seconds; the model is longer)
 
 1. **The rule, and Pip breaks it.** Two short sentences: "Nobody here may ever close an
    umbrella. Yesterday, I closed one." The second says what HE did. Never "In our town".
@@ -107,9 +125,9 @@ no lesson) · **Fresh** (nothing like the model or LOG.md).
   ("I climbed. ... I hit it"), time the action on a different word.
 - The eyes look for the thing: cut blue, yellow, green, then hold on the closed red one.
 
-Judge on 2026-12-27 with the movie style: stayed % and average seconds watched. These run ~80 s,
-so compare SECONDS watched with the 45 s Shorts, not only the percentage. If most viewers leave
-before 40 s in 4 or more of them, tell the owner and suggest a shorter cut.
+Judged early, on 2026-12-19: the ~80 s scripts lost most viewers before the payoff (see the
+2026-12-19 decision above). Judge the ~45 s cut on 2026-12-27: views per Short, stayed %, and
+the share who watch to the end.
 
 ## OWNER DECISION 2026-12-13 (evening): THE MOVIE STYLE, AND ONLY THE MOVIE STYLE (overrides everything below)
 

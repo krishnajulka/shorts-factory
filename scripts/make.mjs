@@ -60,6 +60,12 @@ const SCRIPT_START = "2026-12-14";
 const isScriptStory = (story) => isMovieStory(story) && /^20\d\d-\d\d-\d\d-/.test(String(story.id ?? "")) && String(story.id) >= SCRIPT_START;
 const SCRIPT_WORDS = [190, 235]; // the model has 221 words and runs 81 s
 const SCRIPT_SCENES = [14, 22]; // a one-word line ("Red.") is a scene of its own
+// Owner decision 2026-12-19: the ~80 s scripts were watched 40-59 s, so most viewers left
+// before the payoff and views fell from ~1,000 to 300-700. Same beats, told in ~45 s.
+const SHORT_START = "2026-12-20";
+const isShortScript = (story) => isScriptStory(story) && String(story.id) >= SHORT_START;
+const SHORT_WORDS = [120, 150];
+const SHORT_SCENES = [10, 16];
 const FILMS = join(root, "src/movie/films");
 const filmPath = (id) => join(FILMS, `${id}.tsx`);
 
@@ -100,8 +106,19 @@ const validate = (story) => {
   const script = isScriptStory(story);
   if (script) {
     const n = story.scenes?.length ?? 0;
-    need(totalWords >= SCRIPT_WORDS[0] && totalWords <= SCRIPT_WORDS[1], `narration is ${totalWords} words; keep it ${SCRIPT_WORDS.join("-")} (about 70-85 seconds)`);
-    need(n >= SCRIPT_SCENES[0] && n <= SCRIPT_SCENES[1], `${n} scenes; use ${SCRIPT_SCENES.join("-")} (a one-word line is a scene of its own)`);
+    const [W, S, secs] = isShortScript(story) ? [SHORT_WORDS, SHORT_SCENES, "40-50"] : [SCRIPT_WORDS, SCRIPT_SCENES, "70-85"];
+    need(totalWords >= W[0] && totalWords <= W[1], `narration is ${totalWords} words; keep it ${W.join("-")} (about ${secs} seconds)`);
+    need(n >= S[0] && n <= S[1], `${n} scenes; use ${S.join("-")} (a one-word line is a scene of its own)`);
+    if (isShortScript(story)) {
+      // Owner decision 2026-12-19: every title began "Why can nobody here...", three a day.
+      const title = String(story.youtube?.title ?? "");
+      const first3 = (t) => String(t).toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 3).join(" ");
+      need(!/^why (can|does|do|can't|won't|will) (nobody|no one|anyone|anybody)\b/i.test(title), `the title may not start "Why can nobody / Why does nobody / Why can't anyone": every title sounded the same. Ask the question a new way, e.g. "What happens if you close an umbrella here? ☂️" (has "${title}")`);
+      const recent = readdirSync(join(root, "stories")).filter((x) => /^20\d\d-\d\d-\d\d-.*\.json$/.test(x) && x !== `${story.id}.json`).sort().slice(-7)
+        .map((x) => { try { return JSON.parse(readFileSync(join(root, "stories", x), "utf8")).youtube?.title ?? ""; } catch { return ""; } });
+      const clash = recent.find((t) => t && first3(t) === first3(title));
+      need(!clash, `the title starts with the same three words as a recent title ("${clash}"): open it differently`);
+    }
     const plan = story.plan ?? {};
     for (const [key, what] of Object.entries({
       want: "what Pip wants at the start",
@@ -385,7 +402,7 @@ const story = {
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
 console.log(`✓ ${movie ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-const [minS, maxS] = isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
+const [minS, maxS] = isShortScript(spec) ? [38, 54] : isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
 if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);
