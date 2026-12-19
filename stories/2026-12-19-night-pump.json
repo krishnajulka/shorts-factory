@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-19-night-pump",
+  "title": "The Night Pump",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here stop pumping the ferry? ⛴️",
+    "description": "Send this to the friend who falls asleep at the worst possible moment. #shorts #story #animation #yapton",
+    "tags": [
+      "shorts",
+      "story",
+      "animation",
+      "storytime",
+      "wholesome",
+      "town",
+      "ferry",
+      "mystery"
+    ]
+  },
+  "logline": "Pip the mailman dozes off on the night shift at the ferry pump nobody may leave, and wakes with the water past the red line. He has until the six o'clock bell to get the ferry dry.",
+  "comment": "Who do you know who has fallen asleep at the worst possible moment? ⛴️",
+  "plan": {
+    "want": "Pip wants to rest his eyes after two nights without sleep.",
+    "trouble": "Pip himself falls asleep at the pump and lets the ferry fill.",
+    "stakes": "Captain Ines sold her house for the ferry; if it sinks she loses it for good.",
+    "clock": "The water climbs to the deck before the six o'clock bell, when the planks swell shut.",
+    "plant": "who's awake"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": [
+    "ferry",
+    "pump",
+    "pumping",
+    "water",
+    "ines",
+    "baker",
+    "six",
+    "awake",
+    "planks",
+    "names"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    },
+    "ines": {
+      "species": "bean",
+      "color": "#e599f7",
+      "name": "Ines"
+    },
+    "alf": {
+      "species": "bean",
+      "color": "#74c0fc",
+      "name": "Alf"
+    },
+    "aki": {
+      "species": "bean",
+      "color": "#ff8787",
+      "name": "Aki"
+    },
+    "fish": {
+      "species": "bean",
+      "color": "#8fb996",
+      "name": "Fisher"
+    },
+    "a": {
+      "species": "bean",
+      "color": "#c0a080",
+      "name": "A"
+    },
+    "b": {
+      "species": "bean",
+      "color": "#b79ad6",
+      "name": "B"
+    }
+  },
+  "scenes": [
+    {
+      "id": "rule",
+      "text": "Nobody here may stop pumping the ferry. Yesterday, I stopped.",
+      "speaker": "pip"
+    },
+    {
+      "id": "board",
+      "text": "Forty names are chalked by the quay. All night, one pumps.",
+      "speaker": "pip"
+    },
+    {
+      "id": "pip",
+      "text": "I'm Pip, the mailman. I know who's awake. I asked the baker why. \"Less talking, Pip,\" he said. \"More pumping.\"",
+      "speaker": "pip",
+      "catchphrase": "after"
+    },
+    {
+      "id": "nod",
+      "text": "My shift was four to six. I'd been up two nights. So I rested my head on the handle. Thunk.",
+      "speaker": "pip"
+    },
+    {
+      "id": "quiet",
+      "text": "The pump stopped. Below, the water kept climbing.",
+      "speaker": "pip"
+    },
+    {
+      "id": "wake",
+      "text": "I woke at five. The water was past the red line. The bell rings at six.",
+      "speaker": "pip"
+    },
+    {
+      "id": "ines",
+      "text": "Captain Ines stared at the line. \"I sold my house for her,\" she whispered.",
+      "speaker": "pip"
+    },
+    {
+      "id": "built",
+      "text": "Forty years ago, Yapton built a ferry. New planks are dry. Dry planks leak.",
+      "speaker": "pip"
+    },
+    {
+      "id": "third",
+      "text": "For three nights, the town pumped. On the third, the pumper slept.",
+      "speaker": "pip"
+    },
+    {
+      "id": "mud",
+      "text": "By morning, she sat in the mud, paint still wet.",
+      "speaker": "pip"
+    },
+    {
+      "id": "shout",
+      "text": "Three pumps stood empty. I shouted at the dark windows. Nobody woke.",
+      "speaker": "pip"
+    },
+    {
+      "id": "know",
+      "text": "Then I stopped. Forty doors was too many. I only needed four.",
+      "speaker": "pip"
+    },
+    {
+      "id": "doors",
+      "text": "I know who's awake. Alf, the milkman. The fishermen. Mrs. Aki, and her baby.",
+      "speaker": "pip"
+    },
+    {
+      "id": "run",
+      "text": "They ran out in slippers. Four handles. The water began to fall.",
+      "speaker": "pip"
+    },
+    {
+      "id": "line",
+      "text": "Five to six. The red line climbed out of the water.",
+      "speaker": "pip"
+    },
+    {
+      "id": "drink",
+      "text": "The planks drank. The leaks closed. Ines laid a hand on the hull.",
+      "speaker": "pip"
+    },
+    {
+      "id": "chalk",
+      "text": "Ines chalked a forty-first name. The baker handed me the handle. \"Less talking, Pip. More pumping.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "end",
+      "text": "So now the whole town knows, and that is why...",
+      "speaker": "pip"
+    }
+  ]
+}
