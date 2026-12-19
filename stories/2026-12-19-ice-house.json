@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-19-ice-house",
+  "title": "The Ice House",
+  "format": "movie",
+  "youtube": {
+    "title": "Why can nobody here open the ice house? 🧊",
+    "description": "Send this to the friend who can't keep a secret. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "wholesome", "town", "snow", "mystery"]
+  },
+  "logline": "Pip the mailman opens the one door nobody may open, to cool off on the hottest day of July. The snow behind it was saved for seven winters for a girl's eighth birthday, and the party is at five.",
+  "comment": "Who do you know who can't keep a secret? 🧊",
+  "plan": {
+    "want": "Pip wants one minute of cold on a ninety-six degree day.",
+    "trouble": "Pip himself pulls the ice house door open and the latch snaps, so the snow starts melting.",
+    "stakes": "Seven winters of snow were saved for Dalia's eighth birthday; she has never seen snow and the party is today.",
+    "clock": "The snow melts away before the five o'clock bell.",
+    "plant": "not a word"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["snow", "ice", "house", "dalia", "orr", "sled", "july", "birthday", "secret", "baker"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "dalia": { "species": "bean", "color": "#f783ac", "name": "Dalia" },
+    "mum": { "species": "bean", "color": "#ffd43b", "name": "Mum" },
+    "orr": { "species": "bean", "color": "#adb5bd", "name": "Orr" },
+    "a": { "species": "bean", "color": "#c0a080", "name": "A" },
+    "b": { "species": "bean", "color": "#b79ad6", "name": "B" },
+    "c": { "species": "bean", "color": "#74c0fc", "name": "C" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may open the ice house. Yesterday, I opened it.", "speaker": "pip" },
+    { "id": "hill", "text": "Ninety-one steps climb to a frosty stone hut. In July.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked the baker why. \"Not a word,\" he said.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "heat", "text": "It was ninety-six degrees. I wanted one minute of cold.", "speaker": "pip" },
+    { "id": "pull", "text": "I pulled the door. Creak. The latch snapped. Crack.", "speaker": "pip" },
+    { "id": "clock", "text": "Down in the square, the baker dropped his tray. Dalia's mum checked the clock. \"Five o'clock,\" she whispered, and ran.", "speaker": "pip" },
+    { "id": "born", "text": "Seven summers ago, Dalia was born in a heat wave. \"Snow,\" her grandfather promised. \"When you're eight.\"", "speaker": "pip" },
+    { "id": "sled", "text": "Snow never reaches Yapton. So every winter, old Orr sledded a load down from Cold Gate and packed it in straw.", "speaker": "pip" },
+    { "id": "knees", "text": "Seven winters. Then his knees quit, and he gave me his sled.", "speaker": "pip" },
+    { "id": "melt", "text": "Now seven winters were running down the steps.", "speaker": "pip" },
+    { "id": "bag", "text": "I shoveled slush into my bag and ran. By the bakery: a wet bag.", "speaker": "pip" },
+    { "id": "quarter", "text": "A quarter to four. I looked up at Cold Gate. Only my route goes there.", "speaker": "pip" },
+    { "id": "climb", "text": "I climbed an hour. Snow, in July. I loaded the sled till it creaked.", "speaker": "pip" },
+    { "id": "ride", "text": "Then I let go. Down past the sheep, the mill, the baker's cart. The bell rang five.", "speaker": "pip" },
+    { "id": "square", "text": "I slid into the square in a spray of white. Everyone froze.", "speaker": "pip" },
+    { "id": "dalia", "text": "Dalia scooped a handful. \"It's colder than I thought,\" she said.", "speaker": "pip" },
+    { "id": "who", "text": "\"Who brought it?\" she asked. \"Not a word,\" I said.", "speaker": "pip" },
+    { "id": "end", "text": "Orr looked at his sled and said nothing. That's why...", "speaker": "pip" }
+  ]
+}
