@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-20-red-door",
+  "title": "The Red Door at School",
+  "format": "movie",
+  "youtube": {
+    "title": "What happens if you open the school's red door? 🚪",
+    "description": "Send this to the friend who can't resist one little peek. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "wholesome", "town", "school", "mystery"]
+  },
+  "logline": "Pip the mailman peeks behind the one door at school nobody may open, and his mailbag knocks out the lamp keeping the last twelve eggs of a rare hen warm. The bulb is forty minutes away; the eggs have twenty.",
+  "comment": "Who do you know who can't resist one little peek? 🥚",
+  "plan": {
+    "want": "Pip wants one nosy peek at what Mrs. Lund hides behind the red door.",
+    "trouble": "His swinging mailbag knocks the heat lamp out.",
+    "stakes": "The last twelve Speckled hen eggs go cold for good, as last spring's did.",
+    "clock": "The bulb is forty minutes away in Marlow; the eggs stay warm for twenty.",
+    "plant": "twelve scarves"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["door", "red", "school", "open", "lamp", "eggs", "scarves", "peek", "bulb"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "lund": { "species": "bean", "color": "#b197fc", "name": "Mrs. Lund" },
+    "boy": { "species": "bean", "color": "#74c0fc", "name": "Boy" },
+    "pal": { "species": "bean", "color": "#ffd43b", "name": "Pal" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may open the red door at school. Yesterday, I opened it.", "speaker": "pip" },
+    { "id": "lamp", "text": "A lamp glows behind it. Twenty-one days.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked Mrs. Lund why. \"Deliver your twelve scarves,\" she said.", "speaker": "pip", "catchphrase": "after" },
+    { "id": "peek", "text": "So I peeked. One peek. My mailbag hit the lamp. Crash.", "speaker": "pip" },
+    { "id": "bike", "text": "Mrs. Lund grabbed her bicycle. \"A bulb from Marlow. Forty minutes.\"", "speaker": "pip" },
+    { "id": "twenty", "text": "She looked at the eggs. \"They've got twenty.\"", "speaker": "pip" },
+    { "id": "spring", "text": "Last spring, a boy opened that door for his friend.", "speaker": "pip" },
+    { "id": "cold", "text": "The cold came in. Twelve eggs. Not one hatched.", "speaker": "pip" },
+    { "id": "last", "text": "These are the last Speckled eggs there'll ever be.", "speaker": "pip" },
+    { "id": "try", "text": "I shut the door. I stuffed my cap in the crack. Still falling.", "speaker": "pip" },
+    { "id": "scarves", "text": "Twelve scarves.", "speaker": "pip" },
+    { "id": "wrap", "text": "I wrapped every egg, and sat tight.", "speaker": "pip" },
+    { "id": "tap", "text": "Something went tap.", "speaker": "pip" },
+    { "id": "back", "text": "Mrs. Lund returned, and lit the lamp. \"Don't get up yet,\" she said.", "speaker": "pip" },
+    { "id": "end", "text": "So don't ask me what's behind the red door...", "speaker": "pip" }
+  ]
+}
