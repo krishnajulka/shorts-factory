@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-21-quill-window",
+  "title": "Quill's Shut Window",
+  "format": "movie",
+  "youtube": {
+    "title": "Who is Quill's shut window for? 🪟",
+    "description": "Send this to the friend who never waits for anything. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "wedding", "town", "window", "mystery"]
+  },
+  "logline": "Pip the mailman opens the one window nobody may open, and the wind scatters forty wet wedding pages across the square. The wedding is at six, and it is Quill's own.",
+  "comment": "Who do you know who never waits for anything? 💌",
+  "plan": {
+    "want": "Pip wants a little air in the hot print shop and can't be bothered to wait to be let in.",
+    "trouble": "He lifts the latch and the wind blows forty wet wedding pages into the muddy square.",
+    "stakes": "Quill's own wedding: with no pages, nobody knows where it is, and the church stays empty again.",
+    "clock": "The wedding starts at six, and the last paper in Yapton is already printed.",
+    "plant": "knock twice"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["window", "quill", "pages", "wedding", "wait", "church", "latch", "joss", "doors"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "quill": { "species": "bean", "color": "#f783ac", "name": "Quill" },
+    "joss": { "species": "bean", "color": "#4dabf7", "name": "Joss" },
+    "baker": { "species": "bean", "color": "#ff922b", "name": "Baker" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "King" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may open Quill's window. Yesterday, I opened it.", "speaker": "pip" },
+    { "id": "pages", "text": "Forty wet pages hang behind it. Always shut.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked why. Quill said, \"Knock twice, Pip. Then wait.\"", "speaker": "pip", "catchphrase": "after" },
+    { "id": "latch", "text": "I never wait. It was hot. I lifted the latch. Whoosh.", "speaker": "pip" },
+    { "id": "wind", "text": "Forty pages flew into the square. Quill went white.", "speaker": "pip" },
+    { "id": "six", "text": "\"My wedding sheets,\" she whispered. \"Last paper in Yapton. Church at six.\"", "speaker": "pip" },
+    { "id": "past", "text": "Forty years ago, the wind took her first ones.", "speaker": "pip" },
+    { "id": "empty", "text": "At six, the church was empty. Except Joss.", "speaker": "pip" },
+    { "id": "try", "text": "I chased pages. I caught three. Mud.", "speaker": "pip" },
+    { "id": "run", "text": "So I ran. Door to door. \"Quill's wedding. Six.\"", "speaker": "pip" },
+    { "id": "doors", "text": "Forty doors. I yapped at every one.", "speaker": "pip" },
+    { "id": "door", "text": "At six, Quill stood at the church door. \"Knock twice,\" I said. \"Then wait.\"", "speaker": "pip" },
+    { "id": "full", "text": "She knocked. Twice. The doors opened. Every pew was full.", "speaker": "pip" },
+    { "id": "joss", "text": "\"Mind the window,\" said Joss.", "speaker": "pip" },
+    { "id": "end", "text": "So don't ever ask me to open that window...", "speaker": "pip" }
+  ]
+}
