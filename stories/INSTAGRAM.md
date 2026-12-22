@@ -57,3 +57,4 @@ checks this list so a story is never posted twice.
 - 2026-12-15 — 2026-12-15-dark-hour — https://www.instagram.com/reel/Dg9CRspMfl6/ (full screen movie)
 - 2026-12-15 — 2026-12-15-quiet-lane — https://www.instagram.com/reel/Dg9eOWcp_Dv/ (full screen movie)
 - 2026-12-22 — 2026-12-23-king-voice — https://www.instagram.com/reel/DhPyq0WIT4b/ (full screen movie)
+- 2026-12-22 — 2026-12-24-cake-sneeze — https://www.instagram.com/reel/DhQscqfKojp/ (full screen movie)

@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-24-cake-sneeze",
+  "title": "The Cake That Sneezed",
+  "format": "movie",
+  "youtube": {
+    "title": "Why did the wedding cake sneeze? 🎂",
+    "description": "Send this to the person who always eats your snacks. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "The groom ate half of his own wedding cake and is hiding inside it, so Pip wheels him in as the cake, until the bride comes with the knife.",
+  "comment": "Who do you know who would eat the whole cake? 🎂",
+  "plan": {
+    "kind": "secret",
+    "trouble": "the wedding cake is gone and Pip passes the groom off as the cake",
+    "stakes": "the wedding is ruined in front of the whole town",
+    "clock": "the wedding starts in two minutes",
+    "payoff": "the bride's veil flies off: she ate the other half"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": [
+    "cake",
+    "sneezed",
+    "groom",
+    "bride",
+    "bottom",
+    "cream",
+    "veil"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "groom": {
+      "species": "bean",
+      "color": "#5cc8e8",
+      "name": "Groom"
+    },
+    "bride": {
+      "species": "bean",
+      "color": "#ffd166",
+      "name": "Bride"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    }
+  },
+  "scenes": [
+    {
+      "id": "sneeze",
+      "text": "The wedding cake just sneezed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lift",
+      "text": "I lifted the top, and the groom was inside.",
+      "speaker": "pip"
+    },
+    {
+      "id": "ate",
+      "text": "\"I got hungry,\" he whispered. \"I ate the top half.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "half",
+      "text": "So who ate the bottom half?",
+      "speaker": "pip"
+    },
+    {
+      "id": "late",
+      "text": "No time. The wedding starts in two minutes.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cream",
+      "text": "So I covered him in cream and wheeled him in.",
+      "speaker": "pip"
+    },
+    {
+      "id": "clap",
+      "text": "The whole town clapped. The cake waved back.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cut",
+      "text": "Then the bride came to cut the cake.",
+      "speaker": "pip"
+    },
+    {
+      "id": "run",
+      "text": "The cake screamed and ran.",
+      "speaker": "pip"
+    },
+    {
+      "id": "veil",
+      "text": "She ran after him, and her veil flew off.",
+      "speaker": "pip"
+    },
+    {
+      "id": "face",
+      "text": "She had cream all over her face. \"I ate the bottom half.\"",
+      "speaker": "pip"
+    }
+  ]
+}
