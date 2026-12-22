@@ -1,7 +1,7 @@
 # Writing a story Short
 
-**From 2026-12-14 every Short is a movie with a real script: read "THE SCRIPT" first, then
-"THE MOVIE STYLE". Where anything below disagrees with them, they win.**
+**Read "OWNER DECISION 2026-12-22" first: from 2026-12-23 it wins over everything below it.
+Then read "THE MOVIE STYLE" for how to draw and film.**
 
 Each Short is one JSON file in `stories/<id>.json`. `node scripts/make.mjs stories/<id>.json`
 turns it into `out/shorts/<id>/<id>.mp4` (plus preview stills and `upload.txt`).
@@ -16,6 +16,70 @@ argue. The channels breaking out in our exact style (bean-body cartoon character
 narration, captions) post 45-75 second stories with one recipe. Ricks Clips got 167M
 views on 15 Shorts with it; GreenBroRants got a 6.35M median with first-person
 "rule world" stories. Use this recipe for every Short.
+
+## OWNER DECISION 2026-12-22: 30-35 SECONDS, A DIFFERENT STORY EVERY DAY, NO BLANK PICTURES
+
+| Posted | Length | Median views | Stayed |
+|---|---|---|---|
+| Dec 6-12 | 33 s | 1,032 | 51% |
+| Dec 14-16 | 84 s | 655 | 59% |
+| Dec 17-19 | 84 s | 162 | 49% |
+
+Views fell when the videos got long, and again once every Short opened "Nobody here may ...
+Yesterday, I ...", "I'm Pip, the mailman. I asked why." The timing fits; it is not proven. The
+"~45 s" cut still came out at 52-56 s. The owner also said the videos "has gone so blank".
+
+### The rules (from 2026-12-23; `make.mjs` enforces 1 to 4)
+
+1. **The finished video is 30-35 seconds.** 70-90 words, 7-11 scenes. `make.mjs` stops if the
+   finished video would be longer than 35 s: cut words, never speed up the voice.
+2. **A different kind of story every day.** `plan.kind` is one of bet, plan, secret, contest,
+   chase, mixup, mystery, favour, prank, rescue, and not one used in the last 3 Shorts.
+   No town-rule stories ("Nobody here may ...").
+3. **Open on the strangest moment, already happening.** The first sentence (10 words or fewer)
+   makes a stranger say "wait, what?". No "Yesterday, I", no "I'm Pip", no "I asked why", no
+   catchphrase. Nobody is introduced: his cap and mailbag show who he is.
+4. **`plan`** has kind, trouble, stakes, clock and payoff. No `want` or `plant` needed, and no
+   loop ending needed. End on the surprise or the funniest line, then stop.
+5. **A stranger must follow it on the first watch.** Whole, plain sentences. One problem, at most
+   3 characters, no names to remember except the king and the baker, no flashback. "Twelve
+   scarves. Something went tap." was impossible to follow. Tell the story in three sentences
+   first; if that is confusing, pick another story.
+6. **Make them feel something**: laugh out loud, or a lump in the throat. Pip gets in deeper
+   because of who he is (loud, nosy, can't stop talking). Every line makes things worse or
+   funnier. Never a museum label ("It rings once a year, at noon. Nobody lifts it.").
+
+### No blank pictures
+
+Our frames were mostly one character standing in front of a bare wall, with the top half empty.
+
+- **Fill the frame.** Someone or something important fills at least half of it. The top half
+  always has something that matters: a balcony, a crowd in windows, a falling thing, a face.
+- **Three layers in wide shots:** something big near the lens (a shoulder, a curtain, a mailbag),
+  the action, and a busy place behind it (shop fronts, washing lines, stalls, people doing things).
+- **Every line has a physical event you could follow with the sound off:** something breaks,
+  flies, falls, spills, chases, hides, or someone's face changes completely. Never "stands and talks".
+- **Reactions:** at least two characters in most shots, reacting differently. Big poses: lean,
+  jump, duck, run (`rot`, `y`, `step`, `mood`).
+- **A cut or a new event about every 2 seconds.**
+- After the draft, `make.mjs` lists BLANK and STILL seconds. Fix each one or say why it is right.
+
+These replace movie-style rules 4 and 6 (2 or 3 rich places beat 4 bare ones; no loop shot needed)
+and the catchphrase in rule 1. All the other movie-style rules stay.
+
+### What a script should feel like (an example only: never make this one)
+
+> The king is hiding inside my mailbag. / His birthday speech is in ten minutes, and he's lost
+> his voice. / I'm the loudest man in Yapton. / So the king stood on his balcony and moved his
+> lips. / I hid behind the curtain and yelled. / The whole town cheered. / So I kept going. / I
+> gave away his horse. I gave away his boat. / Then the wind took the curtain. / The king stared
+> at me. And he laughed so hard, his voice came back. / His first words? "I want my horse back."
+
+### The test
+
+Dec 23 to 27, one Short a day. **Judge on 2026-12-30** (48 h of data each): median views against
+1,032 and 162, then stayed %. Back near 1,000: length or repetition was the problem, so keep
+this. Not back: the cause is the channel or the look, so tell the owner and test that next.
 
 ## OWNER DECISION 2026-12-19: SHORTER, ONE A DAY, NEW TITLES (overrides the lengths below)
 

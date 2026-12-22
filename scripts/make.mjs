@@ -66,6 +66,22 @@ const SHORT_START = "2026-12-20";
 const isShortScript = (story) => isScriptStory(story) && String(story.id) >= SHORT_START;
 const SHORT_WORDS = [120, 150];
 const SHORT_SCENES = [10, 16];
+// Owner decision 2026-12-22: back to 30-35 s. Median views were 1,032 at 33 s, 655 at 84 s,
+// then 162 once every Short also opened "Nobody here may... Yesterday, I...". The finished
+// video is measured, a different kind of story opens each day, and Pip doesn't introduce himself.
+const LEAN_START = "2026-12-23";
+const isLeanStory = (story) => isScriptStory(story) && String(story.id) >= LEAN_START;
+const LEAN_WORDS = [70, 90]; // 93 words in 11 scenes came out at 35.8 s
+const LEAN_SCENES = [7, 11];
+const LEAN_MAX_SECONDS = 35;
+const LEAN_KINDS = ["bet", "plan", "secret", "contest", "chase", "mixup", "mystery", "favour", "prank", "rescue"];
+// The newest stories before this one, newest last.
+const recentStories = (id, n) => readdirSync(join(root, "stories")).filter((x) => /^20\d\d-\d\d-\d\d-.*\.json$/.test(x) && x !== `${id}.json` && x.slice(0, 10) <= String(id).slice(0, 10)).sort().slice(-n)
+  .flatMap((x) => { try { return [JSON.parse(readFileSync(join(root, "stories", x), "utf8"))]; } catch { return []; } });
+const firstWords = (t, n) => String(t ?? "").toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean).slice(0, n).join(" ");
+// Length of the finished video: must match movieMetadata in src/movie/StoryMovie.tsx
+// (0.35 s after each line, 1.15 s for the catchphrase, 1 s at the end).
+const movieSeconds = (scenes) => scenes.reduce((n, x) => n + x.duration + 0.35 + (x.catchphrase === "after" ? 1.15 : 0), 0) + 1;
 const FILMS = join(root, "src/movie/films");
 const filmPath = (id) => join(FILMS, `${id}.tsx`);
 
@@ -104,7 +120,34 @@ const validate = (story) => {
   const totalWords = (story.scenes ?? []).reduce((n, s) => n + (s.text ?? "").split(/\s+/).filter(Boolean).length, 0);
   const growth = isGrowthStory(story);
   const script = isScriptStory(story);
-  if (script) {
+  const lean = isLeanStory(story);
+  if (lean) {
+    const n = story.scenes?.length ?? 0;
+    const all = (story.scenes ?? []).map((x) => x.text ?? "").join(" ");
+    need(totalWords >= LEAN_WORDS[0] && totalWords <= LEAN_WORDS[1], `narration is ${totalWords} words; keep it ${LEAN_WORDS.join("-")} (the finished video must be 30-${LEAN_MAX_SECONDS} s)`);
+    need(n >= LEAN_SCENES[0] && n <= LEAN_SCENES[1], `${n} scenes; use ${LEAN_SCENES.join("-")}`);
+    const plan = story.plan ?? {};
+    for (const [key, what] of Object.entries({
+      trouble: "what goes wrong, and Pip's part in it",
+      stakes: "what someone loses if it isn't fixed",
+      clock: "what is about to happen and when it is too late",
+      payoff: "the surprise at the end, and why it is funny or touching",
+    }))
+      need(typeof plan[key] === "string" && plan[key].trim().length >= 15, `plan.${key} is required (15+ characters): ${what}`);
+    need(LEAN_KINDS.includes(plan.kind), `plan.kind must be one of ${LEAN_KINDS.join("|")}`);
+    const before = recentStories(story.id, 5);
+    need(!before.slice(-3).some((x) => x.plan?.kind === plan.kind), `plan.kind "${plan.kind}" was used in the last 3 Shorts: tell a different kind of story`);
+    const opening = story.scenes?.[0]?.text ?? "";
+    need(!/^(nobody|no one|no-one|everyone|everybody) (here|in)\b|\b(may|can|must) (never|ever|not)\b/i.test(opening), `don't open on a town rule: every Short sounded the same. Open on the strangest moment of this story, e.g. "The king is hiding inside my mailbag."`);
+    const same = before.find((x) => firstWords(x.scenes?.[0]?.text, 2) === firstWords(opening, 2));
+    need(!same, `the opening starts with the same two words as "${same?.id}": open it differently`);
+    need(!/yesterday, i\b/i.test(opening), `don't open with "Yesterday, I...": it was in every Short`);
+    need(!/\bI'?m Pip\b|\bI am Pip\b|\basked (\w+ ){0,3}why\b/i.test(all), `no "I'm Pip" and no "I asked why": both were in every Short and slow the start`);
+    const title = story.youtube?.title;
+    const clash = before.find((x) => firstWords(x.youtube?.title, 3) === firstWords(title, 3));
+    need(!clash, `the title starts with the same three words as "${clash?.youtube?.title}": open it differently`);
+    need(!/^why (can|does|do|can't|won't|will) (nobody|no one|anyone|anybody)\b/i.test(String(title ?? "")), `the title may not start "Why can nobody / Why does nobody / Why can't anyone"`);
+  } else if (script) {
     const n = story.scenes?.length ?? 0;
     const [W, S, secs] = isShortScript(story) ? [SHORT_WORDS, SHORT_SCENES, "40-50"] : [SCRIPT_WORDS, SCRIPT_SCENES, "70-85"];
     need(totalWords >= W[0] && totalWords <= W[1], `narration is ${totalWords} words; keep it ${W.join("-")} (about ${secs} seconds)`);
@@ -154,7 +197,9 @@ const validate = (story) => {
   // for "What if"). Odd day of the month = "What if ...?", even day = "In my town, ...".
   const isWhatIf = /^what if\b/i.test(firstSentence) && firstSentence.endsWith("?");
   const isMyTown = /^in (my|our) town\b/i.test(firstSentence);
-  if (reach) {
+  if (lean) {
+    // Checked above: a different opening every day, not one fixed formula.
+  } else if (reach) {
     // Reach plan 2026-12-13: no lead-in. The first words ARE the strange rule.
     need(!/^(in (our|my|this) town|in yapton|here in yapton|what if|i'm pip|i am pip|hi\b|hey\b)/i.test(firstSentence), `start with the strange rule itself, no lead-in (no "In our town", "In Yapton", "What if" or "I'm Pip"): e.g. "Nobody here throws away a single shoe." (has "${firstSentence}")`);
     need(/[.!]$/.test(firstSentence), `the first sentence states the rule as a fact and ends with "." or "!" (has "${firstSentence}")`);
@@ -201,8 +246,8 @@ const validate = (story) => {
       need(movie || strange, `scene 1: the strange thing must already be happening at frame 0: give an actor other than Pip an "action" (not idle or enter) with NO "at", e.g. the shoe "float" or "spin"`);
       // Searchable title: the question the Short answers, in plain words.
       const title = String(story.youtube?.title ?? "");
-      need(/\?/.test(title) && !/^(in (our|my) town|what if)/i.test(title), `the YouTube title is the question the Short answers, in plain searchable words, ending with "?": e.g. "Why does nobody here throw away a single shoe? 👟" (has "${title}")`);
-      need([...keyWords(title)].some((w) => ruleWords.has(w)), `the YouTube title must use the rule's own key word from the first sentence, so people searching for it find it`);
+      need(lean || /\?/.test(title) && !/^(in (our|my) town|what if)/i.test(title), `the YouTube title is the question the Short answers, in plain searchable words, ending with "?": e.g. "Why does nobody here throw away a single shoe? 👟" (has "${title}")`);
+      need([...keyWords(title)].some((w) => (lean ? keyWords((story.scenes ?? []).map((x) => x.text).join(" ")) : ruleWords).has(w)), `the YouTube title must use the rule's own key word from the first sentence, so people searching for it find it`);
       // Shares: the description sends it to a kind of person, the comment asks who.
       need(/^send this to /i.test(String(story.youtube?.description ?? "")), `the description starts "Send this to ..." and names the kind of person the rule is about, e.g. "Send this to the friend who always loses one sock."`);
       need(/^who\b/i.test(String(story.comment ?? "").trim()) && /\?/.test(String(story.comment ?? "")), `"comment" asks who the viewer knows, e.g. "Who do you know who would break this rule first? 👟"`);
@@ -210,7 +255,7 @@ const validate = (story) => {
       const last = story.scenes?.at(-1) ?? {};
       const ending = String(last.text ?? "").trim().toLowerCase().replace(/["”'’]+$/, "").replace(/(\.\.\.|…|—|-|,)$/, "").trim();
       const endsOpen = (script && /(\.\.\.|…)["”']*$/.test(String(last.text ?? "").trim())) || (!/[.!?]$/.test(ending) && LOOP_ENDS.some((e) => ending.endsWith(` ${e}`) || ending === e));
-      need(endsOpen, `loop ending: the last line stops on unfinished words that run straight into the first line when the Short restarts, e.g. "...and that's why…" before "Nobody here throws away a single shoe." End on one of: ${LOOP_ENDS.join(", ")} (no full stop)`);
+      need(lean || endsOpen, `loop ending: the last line stops on unfinished words that run straight into the first line when the Short restarts, e.g. "...and that's why…" before "Nobody here throws away a single shoe." End on one of: ${LOOP_ENDS.join(", ")} (no full stop)`);
       need(last.catchphrase === undefined, `loop ending: no catchphrase on the last scene, so the Short restarts straight into the rule`);
     }
     need(movie || typeof story.followCard === "string" && story.followCard.length >= 8 && story.followCard.length <= 40 && /follow/i.test(story.followCard), `"followCard" is required (8-40 characters with FOLLOW), shown over the last 1.5 s: e.g. "FOLLOW FOR TOMORROW'S STORY 🗣️"`);
@@ -269,7 +314,8 @@ const validate = (story) => {
   }
   const phraseScenes = (story.scenes ?? []).filter((s) => s.catchphrase !== undefined);
   for (const s of phraseScenes) need([true, "before", "after"].includes(s.catchphrase), `scene "${s.id}": catchphrase must be true, "before" or "after"`);
-  if (script) need(phraseScenes.length === 1 && phraseScenes[0].catchphrase === "after" && (story.scenes ?? []).indexOf(phraseScenes[0]) <= 3, `"catchphrase": "after" goes on exactly one scene: the one where Pip introduces himself (within the first 4)`);
+  if (lean) need(phraseScenes.length === 0, `no catchphrase: it cost over a second and sat in every Short`);
+  else if (script) need(phraseScenes.length === 1 && phraseScenes[0].catchphrase === "after" && (story.scenes ?? []).indexOf(phraseScenes[0]) <= 3, `"catchphrase": "after" goes on exactly one scene: the one where Pip introduces himself (within the first 4)`);
   need(phraseScenes.length <= 2, `catchphrase is on ${phraseScenes.length} scenes; use it at most twice (the first scene and the last)`);
   const ids = new Set();
   for (const s of story.scenes ?? []) {
@@ -402,7 +448,16 @@ const story = {
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
 console.log(`✓ ${movie ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
-const [minS, maxS] = isShortScript(spec) ? [38, 54] : isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
+if (isLeanStory(spec)) {
+  const total = movieSeconds(story.scenes);
+  console.log(`✓ Finished video: ${total.toFixed(1)} s`);
+  if (total > LEAN_MAX_SECONDS) {
+    console.error(`✗ The finished video would be ${total.toFixed(1)} s; the limit is ${LEAN_MAX_SECONDS} s (owner decision 2026-12-22). Cut about ${Math.ceil((total - LEAN_MAX_SECONDS) * 3) + 2} words and run again.`);
+    process.exit(6);
+  }
+  if (total < 28) console.warn(`⚠ The finished video would be ${total.toFixed(1)} s; aim for 30-${LEAN_MAX_SECONDS} s`);
+}
+const [minS, maxS] = isLeanStory(spec) ? [22, 34] : isShortScript(spec) ? [38, 54] : isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
 if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);
@@ -417,6 +472,7 @@ const propsArg = `--props=${relative(root, propsPath)}`;
 const seconds = story.scenes.reduce((sum, s) => sum + Math.min(s.duration, (s.words.at(-1)?.start ?? s.duration) + 0.7), 0);
 const stills = [0.05, 0.2, 0.35, 0.5, 0.65, 0.8, 0.95].map((p) => Math.floor(seconds * 30 * p));
 // One picture per second of a finished film, 8 to a sheet, to look the whole film over.
+const BLANK_LIMIT = 30; // our emptiest shots measured 28-33%, full ones 5-19%
 const contactSheets = async (mp4) => {
   const frames = join(outDir, "frames");
   for (const d of [frames, join(outDir, "stills")]) {
@@ -430,6 +486,21 @@ const contactSheets = async (mp4) => {
     const tiles = await Promise.all(shots.slice(i, i + 8).map(async (f, k) => ({ input: await sharp(join(frames, f)).resize(400, 711).toBuffer(), left: (k % 4) * 405, top: Math.floor(k / 4) * 716 })));
     await sharp({ create: { width: 1620, height: 1432, channels: 3, background: "#fff" } }).composite(tiles).jpeg({ quality: 85 }).toFile(join(outDir, "stills", `sheet-${String(i / 8 + 1).padStart(2, "0")}-from-${i}s.jpg`));
   }
+  // Blank or still pictures (owner, 2026-12-22: "our videos has gone so blank").
+  const grey = await Promise.all(shots.map((f) => sharp(join(frames, f)).resize(108, 192).greyscale().raw().toBuffer()));
+  const flat = grey.map((b) => {
+    let n = 0;
+    for (let y = 0; y < 16; y++) for (let x = 0; x < 9; x++) {
+      let lo = 255, hi = 0;
+      for (let j = 0; j < 12; j++) for (let i = 0; i < 12; i++) { const v = b[(y * 12 + j) * 108 + x * 12 + i]; lo = Math.min(lo, v); hi = Math.max(hi, v); }
+      if (hi - lo < 25) n++;
+    }
+    return Math.round((100 * n) / 144);
+  });
+  const blank = flat.flatMap((p, i) => (p > BLANK_LIMIT ? [`${i}s (${p}%)`] : []));
+  if (blank.length) console.warn(`⚠ BLANK pictures, more than ${BLANK_LIMIT}% bare wall, sky or floor: ${blank.join(", ")}. Move the camera closer or fill the set.`);
+  const still = grey.flatMap((b, i) => (i && b.reduce((n, v, k) => n + Math.abs(v - grey[i - 1][k]), 0) / b.length < 2 ? [`${i}s`] : []));
+  if (still.length) console.warn(`⚠ STILL pictures, almost the same as the second before: ${still.join(", ")}. Make something happen there.`);
   console.log(`✓ ${shots.length} pictures, about one per second, on the sheets in ${relative(root, join(outDir, "stills"))}`);
 };
 if (movie && stillsOnly) {
