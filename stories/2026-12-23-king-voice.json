@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-23-king-voice",
+  "title": "The King's Voice",
+  "format": "movie",
+  "youtube": {
+    "title": "The king lost his voice, so I did his speech 👑",
+    "description": "Send this to the friend who never stops talking. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "The king loses his voice minutes before his birthday speech, so loud Pip yells it from behind a curtain, gets carried away and is caught.",
+  "comment": "Who do you know who would keep talking? 👑",
+  "plan": {
+    "kind": "plan",
+    "trouble": "Pip gets carried away and gives away the king's things",
+    "stakes": "the king is shamed in front of his whole town",
+    "clock": "the birthday speech starts in ten minutes",
+    "payoff": "the laugh brings the king's voice back, and he wants his horse"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": [
+    "king",
+    "voice",
+    "loudest",
+    "yelled",
+    "horse",
+    "boat",
+    "curtain"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ffa94d",
+      "name": "Baker"
+    }
+  },
+  "scenes": [
+    {
+      "id": "bag",
+      "text": "The king is hiding inside my mailbag.",
+      "speaker": "pip"
+    },
+    {
+      "id": "voice",
+      "text": "His birthday speech is in ten minutes, and he's lost his voice.",
+      "speaker": "pip"
+    },
+    {
+      "id": "loud",
+      "text": "I'm the loudest man in Yapton.",
+      "speaker": "pip"
+    },
+    {
+      "id": "lips",
+      "text": "So the king stood on his balcony and moved his lips.",
+      "speaker": "pip"
+    },
+    {
+      "id": "yell",
+      "text": "I hid behind the curtain and yelled.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cheer",
+      "text": "The whole town cheered.",
+      "speaker": "pip"
+    },
+    {
+      "id": "going",
+      "text": "So I kept going.",
+      "speaker": "pip"
+    },
+    {
+      "id": "gifts",
+      "text": "I gave away his horse. I gave away his boat.",
+      "speaker": "pip"
+    },
+    {
+      "id": "wind",
+      "text": "Then the wind took the curtain.",
+      "speaker": "pip"
+    },
+    {
+      "id": "laugh",
+      "text": "The king stared at me. And he laughed so hard, his voice came back.",
+      "speaker": "pip"
+    },
+    {
+      "id": "horse",
+      "text": "His first words? \"I want my horse back.\"",
+      "speaker": "pip"
+    }
+  ]
+}
