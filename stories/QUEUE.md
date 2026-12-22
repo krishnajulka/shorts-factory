@@ -1,0 +1,127 @@
+# Script queue
+
+Finished scripts, written with the owner on 2026-12-23. **The daily run makes the first one
+marked READY instead of pitching its own.** Keep the words as they are (cut a few only if the
+finished video is over 35 s). Then change READY to "DONE <id>" and commit this file with the story.
+If the `kind` was used in the last 3 Shorts, take the next READY one. No READY left: pitch as usual,
+to the same standard.
+
+## 1. The quiet bet — READY
+- kind: bet
+- title: He bet I couldn't stay quiet for one hour 🤐
+- description: Send this to the friend who can't stay quiet for one minute. #shorts #story #animation
+- comment: Who do you know who would lose this bet in one minute? 🤐
+- trouble: Pip bet he can stay silent, and now the baker's hat is on fire and he can't tell him
+- stakes: Pip's house if he says one word, the baker's bakery if he doesn't
+- clock: one hour on the bakery clock, the fire climbing from the hat to the curtain
+- payoff: Pip wins, and the soaked baker shouts the one thing he should not ask
+- first frame: Pip's cheeks bulging, both hands clamped over his mouth, the baker's grinning face right against his, a huge clock above them
+- places: the bakery (ovens, bread racks, shop window with faces pressed to it)
+
+> The baker bet I can't stay quiet for one hour.
+> If I win, free bread for life. If I talk, he gets my house.
+> Ten minutes in, his hat caught fire.
+> I pointed. "Nice try," he said.
+> I jumped up and down. "Nice try."
+> So I drew him a picture of the fire. "Lovely colours."
+> One minute left. The curtain caught fire.
+> So I threw the soup at him.
+> The fire went out. The clock rang. I won.
+> The baker wiped his eyes. "Why didn't you SAY something?"
+
+## 2. Catch yourself — READY
+- kind: mystery
+- title: My boss paid me to catch the thief. It was me 🍪
+- description: Send this to the person who eats your food and blames someone else. #shorts #story #animation
+- comment: Who do you know who would blame the goose? 🪿
+- trouble: Pip has been eating cookies out of the parcels, and his boss hires him to find out who
+- stakes: Pip's job
+- clock: he has until five o'clock
+- payoff: the boss has been eating them too, so they blame the goose
+- first frame: a shiny detective badge being pinned on Pip, crumbs all round his mouth, his eyes huge, the boss leaning over him
+- places: the post office (sorting shelves full of parcels), the market street
+- picture notes: plant the goose early, walking past in the first post office shot; last shot, the goose looks into the camera
+
+> My boss just paid me to catch myself.
+> Someone was eating the cookies out of the parcels.
+> It was me.
+> He gave me a badge. "Find the thief by five, or you're fired."
+> So I questioned the baker. I searched a baby. I followed a goose.
+> At five, my boss locked the door.
+> "There are crumbs on your badge," he said.
+> I shut my eyes.
+> He opened his drawer. It was full of stolen cookies.
+> He wiped his mouth. "So we agree. It was the goose."
+
+## 3. The king's million — READY
+- kind: mixup
+- title: The bank gave me a million coins by mistake 💰
+- description: Send this to the friend who would spend it all by lunch. #shorts #story #animation
+- comment: Who do you know who would spend it all by lunch? 💰
+- trouble: Pip spends money that was sent to him by mistake, and it belongs to the king
+- stakes: jail
+- clock: every coin back by five o'clock
+- payoff: one coin is missing, and the king pays exactly one coin for the donkey's hat
+- first frame: Pip buried to the chest in gold coins that are still pouring out of his mailbag, his mouth open
+- places: the market (stalls, harbour behind), the king's counting room
+- picture notes: the donkey's hat must be absurd and seen in close-up early, because it is the ending; Pip wears it when he is dragged in
+
+> The bank gave me the king's money by mistake.
+> One million coins, in my mailbag.
+> By lunch I had a boat, a donkey, and a hat for the donkey.
+> Then a letter came. "Bring it all back by five, or go to jail."
+> I sold the boat. I sold the donkey.
+> The king counted every coin.
+> One was missing.
+> The guards grabbed my arms.
+> Then the king saw the donkey's hat. He tried it on.
+> "How much?" he whispered.
+> "One coin."
+
+## 4. Sold — READY
+- kind: plan
+- title: My neighbour sold my house while I was in the bath 🛁
+- description: Send this to the neighbour who sings too loud. #shorts #story #animation
+- comment: Who do you know who sings way too loud? 🎤
+- trouble: the neighbour, sick of Pip's singing, sells Pip's house behind his back
+- stakes: Pip's home
+- clock: out by noon
+- payoff: the neighbour never read the papers: he sold his own house, and now he needs a bed at Pip's
+- first frame: Pip in a bubble bath, scrubbing brush for a microphone, a whole family with suitcases staring at him from the doorway
+- places: Pip's bathroom, the street with houses number six and nine side by side
+- picture notes: both door numbers are big in every street shot, so the twist is fair
+
+> My neighbour sold my house while I was inside.
+> I was in the bath when the new family walked in.
+> "Out by noon," he said. "You sing too loud."
+> They carried out my bed. They carried out the bath. I was still in it.
+> Then their little girl read the papers.
+> "This says number nine."
+> I live at number six.
+> He lives at number nine.
+> That night, somebody knocked. "Can I sleep here?" he said.
+> I said, "Only if you like singing."
+
+## 5. Empty envelopes — READY
+- kind: favour
+- title: She paid me to deliver empty envelopes ✉️
+- description: Send this to someone who always checks on you. #shorts #story #animation
+- comment: Who always knocks on your door? ✉️
+- trouble: Pip is ordered to stop the only visit an old lady gets
+- stakes: she will be alone every day
+- clock: Friday is the last delivery
+- payoff: on Saturday there is no envelope, and he knocks anyway
+- first frame: a tiny old lady pushing a coin into Pip's hand while he holds an open envelope upside down and shakes it: nothing falls out
+- places: the old lady's front door and kitchen, the post office
+- picture notes: two cups on the table in the Friday shot. The last shot is quiet: her face when the door opens, no words over it
+
+> This old lady pays me to deliver empty envelopes.
+> One every day. To her own house.
+> My boss found out. "Stop wasting time. Friday is the last one."
+> On Friday, it rained, and the envelope fell open.
+> There was nothing inside. Not one word.
+> She had two cups of tea on the table.
+> "You're the only one who knocks," she said.
+> On Saturday, there was no envelope.
+> I stood at her door with an empty bag.
+> And I knocked.

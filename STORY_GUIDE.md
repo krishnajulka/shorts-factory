@@ -49,6 +49,30 @@ Yesterday, I ...", "I'm Pip, the mailman. I asked why." The timing fits; it is n
    because of who he is (loud, nosy, can't stop talking). Every line makes things worse or
    funnier. Never a museum label ("It rings once a year, at noon. Nobody lifts it.").
 
+### Fewer swipes: how the story starts (owner, 2026-12-23: "focus on decreasing the swipe rate and make more good scripts")
+
+**First look in `stories/QUEUE.md`: make the first READY script there, word for word.** These rules
+are how those were written and how to write new ones when the queue is empty.
+
+What our own numbers say (121 Shorts with 300+ views; "stayed" = did not swipe; formats and dates
+differ, so these are signs, not proof): small sibling pranks 39%, a named stranger 48%, a town
+rule 54%, "I" in the first sentence 53%. Stories about money or public shame got the most likes
+per view. The first two 30-35 s Reels were skipped by 39% and 36%, against about 27% before:
+an odd sight alone ("The wedding cake just sneezed") may not be enough. Narrated Shorts with
+0.7-3 million views that we read open on an ordinary person being wronged or embarrassed.
+
+1. **The first sentence is a problem anyone has had, made ridiculous, and it is happening to Pip:**
+   cheated, blamed, caught, broke, embarrassed. A listener should think "what would I do?"
+   "My neighbour sold my house while I was inside." Not a strange object. Not scenery.
+2. **By the end of the second line we know what he loses.** His house, his job, jail. In plain words.
+3. **The first frame already shows the trouble, with the sound off.** Pip's face is big and in the
+   trouble (not calm, not entering), and one object explains it. Never start on an empty place.
+4. **Somebody is being unfair or is about to be found out**, so the viewer stays to see them get it.
+5. **Try, fail, try, fail**, each try sillier than the last. Three quick ones beat one long one.
+6. **The last line is the best line**, said by a character, and it flips something said earlier.
+   Stop there. If a viewer could guess it halfway, change it.
+7. Read it aloud once. Cut any line that would not be missed.
+
 ### No blank pictures
 
 Our frames were mostly one character standing in front of a bare wall, with the top half empty.

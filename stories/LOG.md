@@ -1,5 +1,12 @@
 # Story log
 
+**PINNED (owner, 2026-12-23): fewer swipes and better scripts.** Before pitching, open
+`stories/QUEUE.md` and make the first script marked READY, word for word, instead of pitching 6 of
+your own. Mark it "DONE <id>" and commit QUEUE.md with the story (a script whose story is already in
+this log is done too: never make one twice). Follow its "first frame" and
+"picture notes". If none is READY, pitch as usual with "Fewer swipes: how the story starts" in
+STORY_GUIDE.md. Everything else about the run stays the same.
+
 One line per published story: date — id — category — premise (settings) [bottom].
 Before writing a new one: use a category not in the last 3 lines, a different hero type,
 and a different bottom than the last 2.
