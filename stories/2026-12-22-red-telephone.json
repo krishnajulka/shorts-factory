@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-22-red-telephone",
+  "title": "The Red Telephone",
+  "format": "movie",
+  "youtube": {
+    "title": "Who rings the red telephone once a year? 📞",
+    "description": "Send this to the friend whose voice carries across any room. #shorts #story #animation #yapton",
+    "tags": ["shorts", "story", "animation", "storytime", "telephone", "harbour", "town", "mystery"]
+  },
+  "logline": "Pip the mailman answers the one telephone nobody may answer, and the caller hangs up on the day his ship sails for a year. Pip has until ten past noon to get his mother's voice across the water.",
+  "comment": "Who do you know whose voice carries across any room? 📞",
+  "plan": {
+    "want": "Pip wants the ringing to stop, because he can't bear a ringing thing.",
+    "trouble": "He lifts the red telephone and chirps 'Yapton Post!' and the caller hangs up.",
+    "stakes": "Mrs. Hale's one call from her son Arlo this year; the Gannet sails with him for a year.",
+    "clock": "The Gannet sails at ten past noon and is already sliding away from the pier.",
+    "plant": "from the harbour"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["telephone", "red", "answer", "gannet", "arlo", "harbour", "pier", "noon", "year", "hung"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "baker": { "species": "bean", "color": "#ff922b", "name": "Baker" },
+    "hale": { "species": "bean", "color": "#b197fc", "name": "Mrs. Hale" },
+    "arlo": { "species": "bean", "color": "#4dabf7", "name": "Arlo" },
+    "a": { "species": "bean", "color": "#c0a080", "name": "A" },
+    "b": { "species": "bean", "color": "#8fb996", "name": "B" },
+    "c": { "species": "bean", "color": "#f783ac", "name": "C" }
+  },
+  "scenes": [
+    { "id": "rule", "text": "Nobody here may answer the red telephone. Yesterday, I answered it.", "speaker": "pip" },
+    { "id": "rings", "text": "It rings once a year, at noon. Nobody lifts it.", "speaker": "pip" },
+    { "id": "pip", "text": "I'm Pip, the mailman. I asked why. The baker said, \"They can hear you from the harbour, Pip.\"", "speaker": "pip", "catchphrase": "after" },
+    { "id": "click", "text": "At noon, it rang. I can't bear ringing. So I lifted it. \"Yapton Post!\" Click.", "speaker": "pip" },
+    { "id": "ten", "text": "Mrs. Hale dropped her basket. \"The Gannet sails at ten past. For a year.\"", "speaker": "pip" },
+    { "id": "past", "text": "Last spring, a stranger lifted it. Her boy Arlo, the cook, hung up. The Gannet sailed.", "speaker": "pip" },
+    { "id": "hum", "text": "I lifted it again. Only a hum. In the bay, the Gannet's horn blew.", "speaker": "pip" },
+    { "id": "pier", "text": "On the pier, Mrs. Hale called, \"Arlo!\" Her voice was tiny.", "speaker": "pip" },
+    { "id": "yell", "text": "I took a breath. \"ARLO! IT'S YOUR MUM!\"", "speaker": "pip" },
+    { "id": "rail", "text": "A cook ran to the rail. \"Did you eat?\" she called. \"Twice!\" he called.", "speaker": "pip" },
+    { "id": "baker", "text": "\"They can hear you from the harbour,\" said the baker.", "speaker": "pip" },
+    { "id": "end", "text": "So next noon, I'll sit on my hands, because...", "speaker": "pip" }
+  ]
+}
