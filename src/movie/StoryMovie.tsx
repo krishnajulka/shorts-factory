@@ -18,6 +18,9 @@ loadFont({ family: "Montserrat", url: staticFile("fonts/montserrat-latin.woff2")
 loadFont({ family: captionFont, url: staticFile("fonts/LuckiestGuy-Regular.ttf"), weight: "400" });
 
 const CATCHPHRASE = 1.15; // "Yap! Yap! YAP!" (public/sfx/catchphrase.wav, 0.96 s) plus a beat
+// About 10 dB under the voice: clearly heard, never over the words (owner, 2026-12-22; 0.08 was inaudible).
+// The mystery tune is recorded louder than the other two.
+const MUSIC_VOLUME = { playful: 0.25, mystery: 0.19, tense: 0.25 };
 const sceneSeconds = (s: RenderScene) => s.duration + TAIL + (s.catchphrase === "after" ? CATCHPHRASE : 0);
 
 export const movieMetadata: CalculateMetadataFunction<{ story: RenderStory }> = ({ props }) => ({
@@ -86,6 +89,7 @@ const beatSounds = (film: Film, scene: RenderScene): { at: number; sound: string
 export const StoryMovie: React.FC<{ story: RenderStory }> = ({ story }) => {
   const film = films[story.id];
   if (!film) throw new Error(`No film for "${story.id}" in src/movie/films/`);
+  const music = story.music ?? "mystery";
   const { durationInFrames } = useVideoConfig();
   let from = 0;
   const items = story.scenes.map((scene) => {
@@ -114,7 +118,7 @@ export const StoryMovie: React.FC<{ story: RenderStory }> = ({ story }) => {
           ))}
         </Sequence>
       ))}
-      {story.music === "none" ? null : <Audio src={staticFile(`music/${story.music ?? "mystery"}.wav`)} loop volume={0.08} />}
+      {music === "none" ? null : <Audio src={staticFile(`music/${music}.wav`)} loop volume={MUSIC_VOLUME[music]} />}
     </AbsoluteFill>
   );
 };
