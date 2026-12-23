@@ -18,7 +18,7 @@
 // Exit code 3 = not set up yet (caller should skip, not fail).
 import { createServer } from "node:http";
 import { exec } from "node:child_process";
-import { existsSync, readFileSync, readdirSync, statSync, writeFileSync, createReadStream } from "node:fs";
+import { existsSync, readFileSync, readdirSync, realpathSync, statSync, writeFileSync, createReadStream } from "node:fs";
 import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -514,6 +514,9 @@ const trends = async () => {
   console.log(`✓ Wrote stories/TRENDS.md (${rows.length} trending Shorts, median ${median}s)`);
 };
 
+// learn.mjs borrows the sign-in; the commands below run only when this file is started directly.
+export { accessToken };
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
 const [command, arg] = process.argv.slice(2);
 try {
   if (command === "trends") await trends();
@@ -529,4 +532,5 @@ try {
 } catch (err) {
   console.error(`✗ ${err.message}`);
   process.exit(1);
+}
 }

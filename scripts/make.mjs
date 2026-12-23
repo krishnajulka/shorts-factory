@@ -74,6 +74,7 @@ const isLeanStory = (story) => isScriptStory(story) && String(story.id) >= LEAN_
 const LEAN_WORDS = [70, 90]; // 93 words in 11 scenes came out at 35.8 s
 const LEAN_SCENES = [7, 11];
 const LEAN_MAX_SECONDS = 35;
+const LEAN_HOOKS = ["caught", "wronged", "windfall", "impossible-job", "quiet-secret", "odd-sight"];
 const LEAN_KINDS = ["bet", "plan", "secret", "contest", "chase", "mixup", "mystery", "favour", "prank", "rescue"];
 // The newest stories before this one, newest last.
 const recentStories = (id, n) => readdirSync(join(root, "stories")).filter((x) => /^20\d\d-\d\d-\d\d-.*\.json$/.test(x) && x !== `${id}.json` && x.slice(0, 10) <= String(id).slice(0, 10)).sort().slice(-n)
@@ -135,6 +136,8 @@ const validate = (story) => {
     }))
       need(typeof plan[key] === "string" && plan[key].trim().length >= 15, `plan.${key} is required (15+ characters): ${what}`);
     need(LEAN_KINDS.includes(plan.kind), `plan.kind must be one of ${LEAN_KINDS.join("|")}`);
+    // How the story opens, in one word: scripts/learn.mjs compares these to learn what works.
+    need(LEAN_HOOKS.includes(plan.hook), `plan.hook must be one of ${LEAN_HOOKS.join("|")} (what each means is in stories/PLAYBOOK.md and scripts/learn.mjs)`);
     const before = recentStories(story.id, 5);
     need(!before.slice(-3).some((x) => x.plan?.kind === plan.kind), `plan.kind "${plan.kind}" was used in the last 3 Shorts: tell a different kind of story`);
     const opening = story.scenes?.[0]?.text ?? "";

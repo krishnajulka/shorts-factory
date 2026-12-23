@@ -7,6 +7,15 @@ this log is done too: never make one twice). Follow its "first frame" and
 "picture notes". If none is READY, pitch as usual with "Fewer swipes: how the story starts" in
 STORY_GUIDE.md. Everything else about the run stays the same.
 
+**PINNED (owner, 2026-12-23): the learning system.** Every run, right after `youtube.mjs stats`, run
+`node scripts/learn.mjs` (about a minute; if it fails, go on and put the error in the report), then
+read `stories/PLAYBOOK.md`: it replaces the experiment in LESSONS.md. Give the story file
+`plan.hook`. Before scoring a script, check it line by line against "Mistakes we keep making" and
+name in the report what you changed because of it. Also commit `stories/PLAYBOOK.md`,
+`stories/learn/data.json` and `stories/QUEUE.md`: that is the system's memory. In LESSONS.md add only what
+the numbers can't see (drawing and pacing notes), 3 lines at most. Start the report with the mistake
+we repeat most, what you did about it, and the monetization table.
+
 One line per published story: date — id — category — premise (settings) [bottom].
 Before writing a new one: use a category not in the last 3 lines, a different hero type,
 and a different bottom than the last 2.

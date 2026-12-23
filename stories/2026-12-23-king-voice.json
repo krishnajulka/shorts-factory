@@ -14,6 +14,7 @@
   "logline": "The king loses his voice minutes before his birthday speech, so loud Pip yells it from behind a curtain, gets carried away and is caught.",
   "comment": "Who do you know who would keep talking? 👑",
   "plan": {
+    "hook": "impossible-job",
     "kind": "plan",
     "trouble": "Pip gets carried away and gives away the king's things",
     "stakes": "the king is shamed in front of his whole town",

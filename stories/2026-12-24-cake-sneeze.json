@@ -14,6 +14,7 @@
   "logline": "The groom ate half of his own wedding cake and is hiding inside it, so Pip wheels him in as the cake, until the bride comes with the knife.",
   "comment": "Who do you know who would eat the whole cake? 🎂",
   "plan": {
+    "hook": "odd-sight",
     "kind": "secret",
     "trouble": "the wedding cake is gone and Pip passes the groom off as the cake",
     "stakes": "the wedding is ruined in front of the whole town",

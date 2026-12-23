@@ -6,6 +6,11 @@ finished video is over 35 s). Then change READY to "DONE <id>" and commit this f
 If the `kind` was used in the last 3 Shorts, take the next READY one. No READY left: pitch as usual,
 to the same standard.
 
+**Put `hook` in the story file as `plan.hook`**: it is how scripts/learn.mjs learns which openings work.
+**Keep at least 3 READY.** After posting, if fewer are left, add ONE new script at the end, in this
+same format, marked "READY (robot)": use the hook PLAYBOOK.md asks for, avoid its repeated mistakes
+and everything REJECTED, and score it as in step 4 of the run. The owner can reject it before its turn.
+
 ## 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it
 - kind: bet
 - title: He bet I couldn't stay quiet for one hour 🤐
@@ -30,6 +35,7 @@ to the same standard.
 > The baker wiped his eyes. "Why didn't you SAY something?"
 
 ## 2. Catch yourself — READY
+- hook: caught
 - kind: mystery
 - title: My boss paid me to catch the thief. It was me 🍪
 - description: Send this to the person who eats your food and blames someone else. #shorts #story #animation
@@ -54,6 +60,7 @@ to the same standard.
 > He wiped his mouth. "So we agree. It was the goose."
 
 ## 3. The king's million — READY
+- hook: windfall
 - kind: mixup
 - title: The bank gave me a million coins by mistake 💰
 - description: Send this to the friend who would spend it all by lunch. #shorts #story #animation
@@ -79,6 +86,7 @@ to the same standard.
 > "One coin."
 
 ## 4. Sold — READY
+- hook: wronged
 - kind: plan
 - title: My neighbour sold my house while I was in the bath 🛁
 - description: Send this to the neighbour who sings too loud. #shorts #story #animation
@@ -103,6 +111,7 @@ to the same standard.
 > I said, "Only if you like singing."
 
 ## 5. Empty envelopes — READY
+- hook: quiet-secret
 - kind: favour
 - title: She paid me to deliver empty envelopes ✉️
 - description: Send this to someone who always checks on you. #shorts #story #animation
