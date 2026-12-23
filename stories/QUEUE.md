@@ -6,7 +6,7 @@ finished video is over 35 s). Then change READY to "DONE <id>" and commit this f
 If the `kind` was used in the last 3 Shorts, take the next READY one. No READY left: pitch as usual,
 to the same standard.
 
-## 1. The quiet bet — READY
+## 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it
 - kind: bet
 - title: He bet I couldn't stay quiet for one hour 🤐
 - description: Send this to the friend who can't stay quiet for one minute. #shorts #story #animation
