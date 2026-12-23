@@ -1,6 +1,6 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-23 05:01 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-23 06:34 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
@@ -11,7 +11,7 @@ Written by `node scripts/learn.mjs` on 2026-12-23 05:01 UTC. Don't edit by hand:
 
 ## Mistakes we keep making (last 10 Shorts with full data)
 
-- **STALLED: 8 of 10.** People who saw it often stayed, but YouTube stopped showing it. The cause isn't known; what these share is long scripts and look-alike openings, so be clearly different from the last five: story, first line, title, place.
+- **STALLED: 8 of 10.** People who saw it often stayed, but YouTube stopped showing it. The cause isn't known. Be clearly different from the last five: story, first line, title, place.
 - **SWIPED: 3 of 10.** Start with the trouble itself: Pip's face in it, what he can lose said by line 2.
 - **LOST THE MIDDLE: 1 of 10.** Every middle line must be a new try or a new problem. Cut the line named above, or make it an action.
 - **NOT PASSED ON: 1 of 10.** Few likes: end on a line people would repeat to a friend, about someone they know.
@@ -38,7 +38,7 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 **Worse**
 - **hook type: sibling-prank** -5.1 points of stayed, +2% views (21 Shorts, solid)
-- **posted (UTC): 09:00-14:00** -2.5 points of stayed, -4% views (20 Shorts, clue)
+- **posted (UTC): 09:00-14:00** -2.5 points of stayed, -3% views (20 Shorts, clue)
 
 **Rejected by the owner (never make these, or anything close)**
 - 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it

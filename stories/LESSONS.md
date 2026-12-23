@@ -112,3 +112,6 @@ the last scene; the validator enforces it for stories from 2026-12-11. Judge it 
   previous question (with its key word), the next question grows out of that answer, and
   the ending lands back on the opening's question. Unconnected new loops confused viewers.
   The validator now checks the chain.
+
+- 2026-12-23 (hypothesis, 1 Short): beans at s~2.2 with the camera at z 1.2-1.3 and cam.y near G-450 keep faces above the caption band; a green lid circle clipped over each eye reads as "eyes shut" and avoids a black blank frame.
+- 2026-12-23: a goose or other new animal must be drawn by hand (species are only bean/cat/frog/pigeon); a front-facing head with the cookie in its beak makes the last shot land.

@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-23 04:57 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 123287 · videos: 160.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-23 06:34 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 123287 · videos: 160.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -85,8 +85,8 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 972 | 41% | 5 | 1 | 65% | 20s | 1 | 2026-11-05-simon-says | jessica | obby | 2026-11-05 06:53 | [Ben played Simon Says with his sister 🗣️😈 (Part 6)](https://youtube.com/shorts/WDcg9ZzixkQ) |
 | 970 | 41% | 10 | 1 | 61% | 18s | 1 | 2026-11-12-floor-lava | jessica | stack | 2026-11-12 10:50 | [Ben yelled 'the floor is LAVA' at Mia 🌋😈 (Part 15)](https://youtube.com/shorts/sl2b1lT6Guo) |
 | 960 | 47% | 11 | 1 | 45% | 14s | 2 | 2026-11-08-toys-closer | callum | dominoes | 2026-11-08 06:52 | [Every night, Jo's toys crept closer to his bed 🧸😨](https://youtube.com/shorts/J8pZft59oas) |
+| 956 | — | 8 | 1 | — | — | — | 2026-12-23-king-voice | liam | FULL SCREEN | 2026-12-22 10:20 | [The king lost his voice, so I did his speech 👑](https://youtube.com/shorts/2jJ5ROiPJtE) |
 | 956 | 35% | 3 | 1 | 81% | 21s | 1 | 2026-11-04-beach-hole | jessica | soap | 2026-11-04 06:53 | [Ben dug a trap for his sister at the beach 🕳️😈 (Part 5)](https://youtube.com/shorts/V2z6QgjoYTc) |
-| 954 | — | 8 | 1 | — | — | — | 2026-12-23-king-voice | liam | FULL SCREEN | 2026-12-22 10:20 | [The king lost his voice, so I did his speech 👑](https://youtube.com/shorts/2jJ5ROiPJtE) |
 | 953 | 34% | 11 | 2 | 66% | 17s | 2 | 2026-11-08-diwali-lamps | jessica | obby | 2026-11-08 02:51 | [Ben blew out Mia's Diwali lamps 🪔😈 (Part 8)](https://youtube.com/shorts/mASfWXVvgsQ) |
 | 949 | 39% | 12 | 2 | 51% | 15s | 2 | 2026-10-31-candy-tax | jessica | obby | 2026-10-31 06:57 | [Ben taxed Mia's Halloween candy 🎃🌶️ (Part 2)](https://youtube.com/shorts/sar3PMsNJaA) |
 | 948 | 42% | 7 | 1 | 57% | 19s | 2 | 2026-11-18-ice-cream-truck | jessica | stack | 2026-11-18 06:52 | [Ben said the ice cream truck was SOLD OUT 🍦😈 (Part 18)](https://youtube.com/shorts/Z_dp6zw-eQU) |
@@ -97,7 +97,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 936 | 44% | 5 | 1 | 48% | 15s | 0 | 2026-12-12-bottom-shelf | liam | FULL SCREEN | 2026-12-12 11:05 | [In our town, the grocer's bottom shelf never runs empty 🍞🥹](https://youtube.com/shorts/nbUKQaikV7Q) |
 | 936 | 51% | 10 | 0 | 45% | 24s | 3 | duck-doorstep | brian | FULL SCREEN | 2026-10-24 17:20 | [Someone left a duck on her doorstep for 400 days 🦆](https://youtube.com/shorts/ssowpmlm8cA) |
 | 933 | 33% | 15 | 1 | 64% | 19s | 1 | 2026-11-07-wet-paint | jessica | dominoes | 2026-11-07 06:52 | [Ben put a fake WET PAINT sign on the sofa 🎨😈 (Part 7)](https://youtube.com/shorts/9077upeWUno) |
-| 925 | — | 3 | 1 | — | — | — | 2026-12-24-cake-sneeze | liam | FULL SCREEN | 2026-12-22 18:25 | [Why did the wedding cake sneeze? 🎂](https://youtube.com/shorts/88AzMXJwDF4) |
+| 930 | — | 3 | 1 | — | — | — | 2026-12-24-cake-sneeze | liam | FULL SCREEN | 2026-12-22 18:25 | [Why did the wedding cake sneeze? 🎂](https://youtube.com/shorts/88AzMXJwDF4) |
 | 923 | 47% | 14 | 0 | 49% | 18s | 2 | 2026-10-28-elevator-buttons | callum | spiral | 2026-10-28 10:51 | [His elevator grows ONE new button every night 🛗😨](https://youtube.com/shorts/oblZwk-IGWU) |
 | 921 | 33% | 4 | 1 | 52% | 16s | 0 | 2026-11-09-radio-ghost | jessica | dominoes | 2026-11-09 06:51 | [Ben whispered 'ghost' messages to scare Mia 👻📻 (Part 10)](https://youtube.com/shorts/HX9I560YYto) |
 | 914 | 27% | 7 | 1 | 68% | 21s | 1 | 2026-11-08-fort-rules | jessica | stack | 2026-11-08 10:55 | [Ben built a fort with 5 rules against Mia 🏰😈 (Part 9)](https://youtube.com/shorts/LnR4adlaLZI) |
@@ -138,7 +138,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 159 | 32% | 2 | 1 | 393% | 333s | 0 | 2026-12-19-ice-house | liam | FULL SCREEN | 2026-12-20 07:17 | [Why can nobody here open the ice house? 🧊](https://youtube.com/shorts/i07I9_pFE2U) |
 | 95 | 42% | 3 | 1 | 43% | 37s | 0 | 2026-12-18-radio-dial | liam | FULL SCREEN | 2026-12-18 15:15 | [Why can nobody here touch the dial on Odo's radio? 📻](https://youtube.com/shorts/dDmt7LM2ek4) |
 | 90 | 40% | 3 | 1 | 62% | 51s | 0 | 2026-12-19-night-pump | liam | FULL SCREEN | 2026-12-19 15:16 | [Why can nobody here stop pumping the ferry? ⛴️](https://youtube.com/shorts/Gj5wnxogR84) |
-| 73 | — | 1 | 1 | 0% | 0s | 0 | 2026-12-21-quill-window | liam | FULL SCREEN | 2026-12-21 07:00 | [Who is Quill's shut window for? 🪟](https://youtube.com/shorts/iZzlOqFTKQk) |
+| 74 | — | 1 | 1 | 0% | 0s | 0 | 2026-12-21-quill-window | liam | FULL SCREEN | 2026-12-21 07:00 | [Who is Quill's shut window for? 🪟](https://youtube.com/shorts/iZzlOqFTKQk) |
 | 62 | 34% | 0 | 1 | 32% | 26s | 0 | 2026-12-18-lantern-hill | liam | FULL SCREEN | 2026-12-19 07:16 | [Why does nobody here look at Lantern Hill at dusk? 🌄](https://youtube.com/shorts/FrIvbF3XgOQ) |
 | 51 | 20% | 2 | 1 | 52% | 19s | 0 | 2026-11-10-paper-boat | george | dominoes | 2026-11-10 06:53 | [A paper boat had one day to reach the sea ⛵🌊](https://youtube.com/shorts/_zoGbI-c6qk) |
 | 26 | 65% | 1 | 1 | 52% | 16s | 0 | 2026-11-03-gray-crayon | brian | soap | 2026-11-03 10:52 | [Nobody ever picked the gray crayon 🖍️⛈️](https://youtube.com/shorts/CCd6q3OmWec) |

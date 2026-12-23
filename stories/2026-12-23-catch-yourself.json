@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-23-catch-yourself",
+  "title": "Catch Yourself",
+  "format": "movie",
+  "youtube": {
+    "title": "My boss paid me to catch the thief. It was me 🍪",
+    "description": "Send this to the person who eats your food and blames someone else. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Pip has been eating the cookies in the parcels, so his boss pins a badge on him and orders him to find the thief by five. The boss has been eating them too, so they blame the goose.",
+  "comment": "Who do you know who would blame the goose? 🪿",
+  "plan": {
+    "hook": "caught",
+    "kind": "mystery",
+    "trouble": "Pip has been eating cookies out of the parcels, and his boss hires him to find out who",
+    "stakes": "Pip loses his job at the post office",
+    "clock": "he has until five o'clock",
+    "payoff": "the boss has been eating them too, so they blame the goose"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["boss", "cookies", "parcels", "badge", "thief", "crumbs", "drawer", "goose"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "boss": { "species": "bean", "color": "#4dabf7", "name": "Boss" },
+    "baker": { "species": "bean", "color": "#ffa94d", "name": "Baker" },
+    "baby": { "species": "bean", "color": "#ffa8d2", "name": "Baby" }
+  },
+  "scenes": [
+    { "id": "badge", "text": "My boss paid me to catch myself.", "speaker": "pip" },
+    { "id": "cookies", "text": "Someone was eating the cookies in the parcels.", "speaker": "pip" },
+    { "id": "me", "text": "It was me.", "speaker": "pip" },
+    { "id": "fired", "text": "He gave me a badge. \"Find the thief by five, or you're fired.\"", "speaker": "pip" },
+    { "id": "search", "text": "So I questioned the baker. I searched a baby. I followed a goose.", "speaker": "pip" },
+    { "id": "five", "text": "At five, the boss locked the door.", "speaker": "pip" },
+    { "id": "crumbs", "text": "\"Crumbs on your badge,\" he said.", "speaker": "pip" },
+    { "id": "eyes", "text": "I shut my eyes.", "speaker": "pip" },
+    { "id": "drawer", "text": "He opened his drawer. It was full of cookies.", "speaker": "pip" },
+    { "id": "goose", "text": "He wiped his mouth. \"So we agree. It was the goose.\"", "speaker": "pip" }
+  ]
+}

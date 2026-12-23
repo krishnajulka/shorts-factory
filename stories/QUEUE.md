@@ -34,7 +34,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > The fire went out. The clock rang. I won.
 > The baker wiped his eyes. "Why didn't you SAY something?"
 
-## 2. Catch yourself — READY
+## 2. Catch yourself — DONE 2026-12-23-catch-yourself
 - hook: caught
 - kind: mystery
 - title: My boss paid me to catch the thief. It was me 🍪
