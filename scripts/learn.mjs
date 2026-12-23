@@ -153,7 +153,7 @@ const worstLine = (v) => {
 };
 const normal = med(aged.map((v) => v.v48)); // what a Short of ours usually gets in 48 h
 const FIX = {
-  STALLED: "People who saw it often stayed, but YouTube stopped showing it. The cause isn't known; what these share is long scripts and look-alike openings, so be clearly different from the last five: story, first line, title, place.",
+  STALLED: "People who saw it often stayed, but YouTube stopped showing it. The cause isn't known. Be clearly different from the last five: story, first line, title, place.",
   SWIPED: "Start with the trouble itself: Pip's face in it, what he can lose said by line 2.",
   "SLOW START": "Cut the set-up. The second and third lines must each make it worse, never explain the place.",
   "LOST THE MIDDLE": "Every middle line must be a new try or a new problem. Cut the line named above, or make it an action.",
