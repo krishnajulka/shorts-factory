@@ -1,11 +1,11 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-23 06:34 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-23 17:56 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
 
-- **Try this hook: caught** (Pip did it, and he is about to be found out). Never tried, so we learn the most from it. A READY script in QUEUE.md goes first; use this when writing a new one.
+- **Try this hook: wronged** (someone cheats, blames or robs Pip). Never tried, so we learn the most from it. A READY script in QUEUE.md goes first; use this when writing a new one.
 - Put the hook's name in the story file as `plan.hook` (one of: caught, wronged, windfall, impossible-job, quiet-secret, odd-sight). Without it nothing is learned.
 - Change only that. Everything else stays as in the last Short, or we can't tell what worked.
 
@@ -47,10 +47,10 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-14 | 20 | 436 | 1,086 | 56% |
-| 2026-12-07 | 19 | 1,013 | 1,192 | 52% |
-| 2026-11-30 | 17 | 1,011 | 1,183 | 50% |
-| 2026-11-23 | 19 | 1,007 | 1,153 | 53% |
+| 2026-12-14 | 18 | 376 | 1,086 | 57% |
+| 2026-12-07 | 20 | 977 | 1,192 | 53% |
+| 2026-11-30 | 18 | 1,004 | 1,183 | 50% |
+| 2026-11-23 | 20 | 1,009 | 1,153 | 52% |
 
 **Does a lower swipe rate go with more views here?** Link: 0.32 over all 125 Shorts, 0.10 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
