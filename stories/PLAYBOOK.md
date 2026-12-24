@@ -1,6 +1,6 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-24 06:34 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-24 16:51 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
@@ -13,13 +13,14 @@ Written by `node scripts/learn.mjs` on 2026-12-24 06:34 UTC. Don't edit by hand:
 
 - **STALLED: 8 of 10.** People who saw it often stayed, but YouTube stopped showing it. The cause isn't known. Be clearly different from the last five: story, first line, title, place.
 - **SWIPED: 3 of 10.** Start with the trouble itself: Pip's face in it, what he can lose said by line 2.
-- **LOST THE MIDDLE: 1 of 10.** Every middle line must be a new try or a new problem. Cut the line named above, or make it an action.
+- **LOST THE MIDDLE: 2 of 10.** Every middle line must be a new try or a new problem. Cut the line named above, or make it an action.
+- **SLOW START: 1 of 10.** Cut the set-up. The second and third lines must each make it worse, never explain the place.
 - **NOT PASSED ON: 1 of 10.** Few likes: end on a line people would repeat to a friend, about someone they know.
 
 ## Short by short
 
 - **2026-12-22-red-telephone** 883 views, 63% stayed. No clear mistake.
-- **2026-12-20-red-door** 418 views, 27% stayed. STALLED: 413 views in 48 h, usual is 952; SWIPED: 73% swiped away.
+- **2026-12-20-red-door** 418 views, 27% stayed. STALLED: 413 views in 48 h, usual is 952; SWIPED: 73% swiped away; SLOW START: 23% left between second 1 and second 6; LOST THE MIDDLE: about 33% left around line 2: "A lamp glows behind it. Twenty-one days.".
 - **2026-12-19-burned-loaf** 572 views, 55% stayed. STALLED: 570 views in 48 h, usual is 952.
 - **2026-12-18-cracked-bell** 343 views, 45% stayed. STALLED: 338 views in 48 h, usual is 952; SWIPED: 55% swiped away.
 - **2026-12-17-felt-doors** 611 views, 49% stayed. STALLED: 594 views in 48 h, usual is 952; SWIPED: 51% swiped away; LOST THE MIDDLE: about 27% left around line 2: "Four hundred doors in Yapton. Each one closes slowly, by hand. Never a bang.".
@@ -47,10 +48,10 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-15 | 18 | 376 | 1,086 | 57% |
-| 2026-12-08 | 19 | 961 | 1,192 | 53% |
-| 2026-12-01 | 18 | 1,004 | 1,183 | 51% |
-| 2026-11-24 | 20 | 1,021 | 1,153 | 52% |
+| 2026-12-15 | 16 | 296 | 1,086 | 55% |
+| 2026-12-08 | 20 | 891 | 1,192 | 55% |
+| 2026-12-01 | 18 | 1,026 | 1,183 | 51% |
+| 2026-11-24 | 19 | 1,011 | 1,153 | 51% |
 
 **Does a lower swipe rate go with more views here?** Link: 0.30 over all 126 Shorts, 0.07 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
