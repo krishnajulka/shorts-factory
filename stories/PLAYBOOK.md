@@ -1,6 +1,6 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-23 17:56 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-24 06:34 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
@@ -18,8 +18,9 @@ Written by `node scripts/learn.mjs` on 2026-12-23 17:56 UTC. Don't edit by hand:
 
 ## Short by short
 
-- **2026-12-20-red-door** 418 views, 28% stayed. STALLED: 413 views in 48 h, usual is 952; SWIPED: 72% swiped away.
-- **2026-12-19-burned-loaf** 572 views, 54% stayed. STALLED: 570 views in 48 h, usual is 952.
+- **2026-12-22-red-telephone** 883 views, 63% stayed. No clear mistake.
+- **2026-12-20-red-door** 418 views, 27% stayed. STALLED: 413 views in 48 h, usual is 952; SWIPED: 73% swiped away.
+- **2026-12-19-burned-loaf** 572 views, 55% stayed. STALLED: 570 views in 48 h, usual is 952.
 - **2026-12-18-cracked-bell** 343 views, 45% stayed. STALLED: 338 views in 48 h, usual is 952; SWIPED: 55% swiped away.
 - **2026-12-17-felt-doors** 611 views, 49% stayed. STALLED: 594 views in 48 h, usual is 952; SWIPED: 51% swiped away; LOST THE MIDDLE: about 27% left around line 2: "Four hundred doors in Yapton. Each one closes slowly, by hand. Never a bang.".
 - **2026-12-16-chess-post** 254 views, 57% stayed. STALLED: 254 views in 48 h, usual is 952; NOT PASSED ON: 0 likes from 254 views.
@@ -27,7 +28,6 @@ Written by `node scripts/learn.mjs` on 2026-12-23 17:56 UTC. Don't edit by hand:
 - **2026-12-16-slow-clock** 459 views, 53% stayed. STALLED: 459 views in 48 h, usual is 952.
 - **2026-12-15-sun-wheel** 597 views, 58% stayed. STALLED: 595 views in 48 h, usual is 952.
 - **2026-12-15-quiet-lane** 655 views, 61% stayed. STALLED: 653 views in 48 h, usual is 952.
-- **2026-12-15-dark-hour** 686 views, 57% stayed. No clear mistake.
 
 ## What has worked and what hasn't
 
@@ -38,7 +38,7 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 **Worse**
 - **hook type: sibling-prank** -5.1 points of stayed, +2% views (21 Shorts, solid)
-- **posted (UTC): 09:00-14:00** -2.5 points of stayed, -3% views (20 Shorts, clue)
+- **posted (UTC): 09:00-14:00** -2.6 points of stayed, -3% views (20 Shorts, clue)
 
 **Rejected by the owner (never make these, or anything close)**
 - 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it
@@ -47,20 +47,20 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-14 | 18 | 376 | 1,086 | 57% |
-| 2026-12-07 | 20 | 977 | 1,192 | 53% |
-| 2026-11-30 | 18 | 1,004 | 1,183 | 50% |
-| 2026-11-23 | 20 | 1,009 | 1,153 | 52% |
+| 2026-12-15 | 18 | 376 | 1,086 | 57% |
+| 2026-12-08 | 19 | 961 | 1,192 | 53% |
+| 2026-12-01 | 18 | 1,004 | 1,183 | 51% |
+| 2026-11-24 | 20 | 1,021 | 1,153 | 52% |
 
-**Does a lower swipe rate go with more views here?** Link: 0.32 over all 125 Shorts, 0.10 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
+**Does a lower swipe rate go with more views here?** Link: 0.30 over all 126 Shorts, 0.07 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
-**Is this system any good?** Too early: 0 of its predictions can be checked so far (5 needed).
+**Is this system any good?** Too early: 1 of its predictions can be checked so far (5 needed).
 
 ## Road to monetization
 
 | | now | first tier | full ads |
 |---|---|---|---|
 | subscribers | 103 | 500 | 1,000 |
-| Shorts views in 90 days | 120,417 | 3,000,000 | 10,000,000 |
+| Shorts views in 90 days | 120,531 | 3,000,000 | 10,000,000 |
 
-About 1,909 views a day lately (53% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.
+About 1,693 views a day lately (53% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.

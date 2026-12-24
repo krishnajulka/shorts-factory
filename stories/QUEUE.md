@@ -59,7 +59,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > He opened his drawer. It was full of stolen cookies.
 > He wiped his mouth. "So we agree. It was the goose."
 
-## 3. The king's million — READY
+## 3. The king's million — DONE 2026-12-24-kings-million
 - hook: windfall
 - kind: mixup
 - title: The bank gave me a million coins by mistake 💰
@@ -134,3 +134,29 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > On Saturday, there was no envelope.
 > I stood at her door with an empty bag.
 > And I knocked.
+
+## 6. The bucket crown — READY (robot)
+- hook: impossible-job
+- kind: chase
+- title: A seagull stole the king's crown ten minutes before the parade 👑
+- description: Send this to the friend who loses something every single day. #shorts #story #animation
+- comment: Who do you know who would wear a bucket to save their job? 🪣
+- trouble: Pip loses the king's crown and a seagull is wearing it
+- stakes: Pip's job and the king's parade
+- clock: ten minutes until the trumpets
+- payoff: Pip leads the parade in a bucket, the king puts it on, and by Sunday the whole town wears one
+- first frame: a seagull on a lamp post with the gold crown on its head, Pip below it with a net, a huge clock behind them at ten to twelve
+- places: the market (stalls, fish crates), the clock tower, the parade street with crowds
+- picture notes: the bucket is bright red and seen in the market scene early; the crowd's buckets appear in the last shot
+
+> I lost the king's crown ten minutes before the parade.
+> A seagull was wearing it.
+> I chased it through the market. It ate my lunch.
+> I chased it up the clock tower. It sat on the hands.
+> Then the trumpets blew.
+> So I put a bucket on my head and led the parade.
+> The king stared. "Where is my crown?"
+> "Here, your majesty." I held out the bucket.
+> He put it on. The crowd gasped.
+> By Sunday, everyone in Yapton wore a bucket.
+

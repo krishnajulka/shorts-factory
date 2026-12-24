@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+**2026-12-24 run (hypothesis, one Short):** kings-million (mixup, windfall): a huge number banner and a coin stream make a readable first frame; a sombrero with a feather reads at any size, so the plant object must be loud and visible in 3 shots; guards flanking a lifted hero look static, lift him higher next time. ElevenLabs voice varies 1-2 s per take, so trim to ~72-78 words to land under 35 s.
+
 **30-35 s AND A DIFFERENT KIND OF STORY EVERY DAY, Dec 23 to 27 (owner said yes, 2026-12-22; top of STORY_GUIDE.md).** Judge on 2026-12-30 by median views (1,032 at 33 s on Dec 6-12; 162 on Dec 17-19), then stayed %. Correction: the claim that long scripts lost viewers before the payoff is wrong; second by second they kept as many to the end as the 33 s ones. This replaces the older note below.
 
 **THE SCRIPT, from 2026-12-14 (owner said "yes, switch it"; top of STORY_GUIDE.md):** Pip causes the trouble, something can be lost for good, a clock runs, a planted detail pays off; 190-235 words, ~80 s, `plan` instead of opens/closes. This wins over every older length or loop rule on this page. Model: red-umbrella. Judge on 2026-12-27 by stayed % and average SECONDS watched against the ~45 s Pip Shorts.

@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-24-kings-million",
+  "title": "The King's Million",
+  "format": "movie",
+  "youtube": {
+    "title": "The bank gave me a million coins by mistake 💰",
+    "description": "Send this to the friend who would spend it all by lunch. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "The bank hands Pip the king's million coins by mistake. He spends them by lunch, has to buy them back by five, and is one coin short, until the king falls for the donkey's hat.",
+  "comment": "Who do you know who would spend it all by lunch? 💰",
+  "plan": {
+    "hook": "windfall",
+    "kind": "mixup",
+    "trouble": "Pip spends money that was sent to him by mistake, and it belongs to the king",
+    "stakes": "Pip goes to jail if one coin is missing",
+    "clock": "every coin back by five o'clock",
+    "payoff": "one coin is missing, and the king pays exactly one coin for the donkey's hat"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["coins", "bank", "mailbag", "boat", "donkey", "hat", "king", "jail"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "King" },
+    "guard": { "species": "bean", "color": "#868e96", "name": "Guard" }
+  },
+  "scenes": [
+    { "id": "coins", "text": "The bank gave me the king's money by mistake.", "speaker": "pip" },
+    { "id": "million", "text": "A million coins, in my mailbag.", "speaker": "pip" },
+    { "id": "lunch", "text": "By lunch I had a boat, a donkey, and its hat.", "speaker": "pip" },
+    { "id": "letter", "text": "A letter came. \"Back by five, or go to jail.\"", "speaker": "pip" },
+    { "id": "sell", "text": "I sold the boat. I sold the donkey.", "speaker": "pip" },
+    { "id": "count", "text": "The king counted each coin.", "speaker": "pip" },
+    { "id": "missing", "text": "One was missing.", "speaker": "pip" },
+    { "id": "grab", "text": "The guards grabbed me.", "speaker": "pip" },
+    { "id": "hat", "text": "The king saw the hat. He tried it on.", "speaker": "pip" },
+    { "id": "much", "text": "\"How much?\" he whispered.", "speaker": "pip" },
+    { "id": "one", "text": "\"One coin.\"", "speaker": "pip" }
+  ]
+}

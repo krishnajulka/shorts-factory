@@ -59,3 +59,4 @@ checks this list so a story is never posted twice.
 - 2026-12-22 — 2026-12-23-king-voice — https://www.instagram.com/reel/DhPyq0WIT4b/ (full screen movie)
 - 2026-12-22 — 2026-12-24-cake-sneeze — https://www.instagram.com/reel/DhQscqfKojp/ (full screen movie)
 - 2026-12-23 — 2026-12-23-catch-yourself — https://www.instagram.com/reel/DhSCymuiLN1/ (full screen movie)
+- 2026-12-24 — 2026-12-24-kings-million — https://www.instagram.com/reel/DhUnQL_M6Fm/ (full screen movie)
