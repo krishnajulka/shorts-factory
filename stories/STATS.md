@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-26 16:13 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 126482 · videos: 163.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-26 16:29 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 126482 · videos: 164.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -115,7 +115,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 886 | 40% | 8 | 1 | 67% | 22s | 1 | 2026-11-20-fast-clock | jessica | stack | 2026-11-20 06:52 | [Ben set Mia's clock one hour FAST every day ⏰😈 (Part 21)](https://youtube.com/shorts/x9MsIsF7E6Y) |
 | 852 | 46% | 9 | 1 | 46% | 15s | 1 | 2026-12-11-sunday-letters | liam | parkour | 2026-12-11 06:54 | [In our town, everyone writes old Mr. Abel a letter every Sunday ✉️🥹](https://youtube.com/shorts/OJf2MsIn8QA) |
 | 851 | 27% | 4 | 1 | 43% | 14s | 0 | 2026-11-10-whoopee-cushion | jessica | obby | 2026-11-10 02:52 | [Ben hid a toot cushion on Mia's chair 5 days 💨🪑 (Part 11)](https://youtube.com/shorts/7U5I1Vcb1wM) |
-| 847 | — | 8 | 1 | — | — | — | ? | ? | ? | 2026-12-25 07:15 | [She paid me to deliver empty envelopes ✉️](https://youtube.com/shorts/lZzoyVb6hBg) |
+| 847 | — | 8 | 1 | — | — | — | 2026-12-25-empty-envelopes | liam | FULL SCREEN | 2026-12-25 07:15 | [She paid me to deliver empty envelopes ✉️](https://youtube.com/shorts/lZzoyVb6hBg) |
 | 837 | 55% | 8 | 1 | 48% | 40s | 3 | 2026-12-14-glass-lane | liam | FULL SCREEN | 2026-12-14 15:11 | [Why can nobody here put out this fire? 🔥](https://youtube.com/shorts/LCcuBpPON6A) |
 | 789 | 45% | 5 | 1 | 46% | 27s | 1 | 2026-11-28-planner-improviser | george | parkour | 2026-11-28 07:28 | [Planner vs Improviser: who wins one day at the theme park? 🎢📋](https://youtube.com/shorts/UkQcFC6CHRc) |
 | 704 | 26% | 6 | 1 | 38% | 15s | 0 | 2026-11-01-robot-letter | george | soap | 2026-11-01 10:42 | [A tiny robot had 90% battery to deliver ONE letter 🤖✉️](https://youtube.com/shorts/vhcChf9fh-s) |
@@ -169,3 +169,4 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 3 | 33% | 1 | 1 | 14% | 4s | 0 | 2026-11-04-pigeon-mail | liam | dominoes | 2026-11-04 00:53 | [A snail raced a pigeon across the country 🐌🕊️ (Part 4)](https://youtube.com/shorts/Z1xut2-nRsc) |
 | 2 | 50% | 1 | 1 | 93% | 29s | 0 | 2026-11-06-diwali-wind | liam | stack | 2026-11-06 16:50 | [A snail raced a rabbit: last Diwali lamp burning wins 🪔💨 (Part 6)](https://youtube.com/shorts/K2abhOojeWg) |
 | 2 | 50% | 1 | 1 | 54% | 18s | 0 | 2026-11-05-diwali-sky | liam | dominoes | 2026-11-05 00:53 | [A snail raced a rabbit to light up Diwali night 🪔🐌 (Part 5)](https://youtube.com/shorts/1RBEgfmkBkU) |
+| 0 | — | 0 | 1 | — | — | — | 2026-12-26-sold-house | liam | FULL SCREEN | 2026-12-26 16:24 | [My neighbour sold my house while I was in the bath 🛁](https://youtube.com/shorts/1XqoK2rxs-s) |

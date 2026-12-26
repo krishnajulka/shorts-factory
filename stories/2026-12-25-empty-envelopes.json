@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-25-empty-envelopes",
+  "title": "Empty Envelopes",
+  "format": "movie",
+  "youtube": {
+    "title": "She paid me to deliver empty envelopes ✉️",
+    "description": "Send this to someone who always checks on you. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "An old lady pays Pip to deliver empty envelopes to her own house. His boss orders him to stop, and Pip finds out why she needs them.",
+  "comment": "Who always knocks on your door? ✉️",
+  "plan": {
+    "hook": "quiet-secret",
+    "kind": "favour",
+    "trouble": "Pip is ordered to stop the only visit an old lady gets",
+    "stakes": "she will be alone every day",
+    "clock": "Friday is the last delivery",
+    "payoff": "on Saturday there is no envelope, and he knocks anyway"
+  },
+  "note": "Rebuilt 2026-12-26 from the script queue and the run's log, for the learning system: the run stopped before saving its files. Already posted. The film was lost, so never render or upload this.",
+  "narrator": "liam",
+  "keywords": [
+    "empty",
+    "envelopes",
+    "knocked"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    }
+  },
+  "scenes": [
+    {
+      "id": "lady",
+      "text": "This old lady pays me to deliver empty envelopes.",
+      "speaker": "pip"
+    },
+    {
+      "id": "daily",
+      "text": "One every day. To her own house.",
+      "speaker": "pip"
+    },
+    {
+      "id": "boss",
+      "text": "My boss found out. \"Friday is the last one.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "rain",
+      "text": "On Friday, it rained. The envelope fell open.",
+      "speaker": "pip"
+    },
+    {
+      "id": "nothing",
+      "text": "Nothing inside. Not one single word.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cups",
+      "text": "Two cups of tea on the table.",
+      "speaker": "pip"
+    },
+    {
+      "id": "only",
+      "text": "\"You're the only one who knocks,\" she said.",
+      "speaker": "pip"
+    },
+    {
+      "id": "saturday",
+      "text": "On Saturday, there was no envelope.",
+      "speaker": "pip"
+    },
+    {
+      "id": "door",
+      "text": "I stood at her door with an empty bag.",
+      "speaker": "pip"
+    },
+    {
+      "id": "knock",
+      "text": "And I knocked.",
+      "speaker": "pip"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-26 16:13 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-26 16:29 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
 
-- **Try this hook: wronged** (someone cheats, blames or robs Pip). Never tried, so we learn the most from it. A READY script in QUEUE.md goes first; use this when writing a new one.
+- **Try this hook: windfall** (Pip gets something huge that isn't his). Used 1 time, +1.0 points so far. A READY script in QUEUE.md goes first; use this when writing a new one.
 - Put the hook's name in the story file as `plan.hook` (one of: caught, wronged, windfall, impossible-job, quiet-secret, odd-sight). Without it nothing is learned.
 - Change only that. Everything else stays as in the last Short, or we can't tell what worked.
 
