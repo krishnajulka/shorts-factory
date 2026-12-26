@@ -110,7 +110,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > That night, somebody knocked. "Can I sleep here?" he said.
 > I said, "Only if you like singing."
 
-## 5. Empty envelopes — READY
+## 5. Empty envelopes — DONE 2026-12-25-empty-envelopes
 - hook: quiet-secret
 - kind: favour
 - title: She paid me to deliver empty envelopes ✉️
