@@ -25,6 +25,13 @@ action before the line ends: the cut now comes 0.1 s after it (see rule 1 of 202
 STORY_GUIDE.md). In the report, say how many seconds the finished video is. When judging the Dec 23-27
 test, count Shorts from 2026-12-26 apart: they are the first ones without the gaps.
 
+**PINNED (owner, 2026-12-26): the learning system now also sees watch time and Instagram skips.** After
+writing `stories/IG_STATS.md`, run `node scripts/learn.mjs` ONCE MORE and read PLAYBOOK.md again: that
+is the version to follow. Keep the columns of IG_STATS.md as they are and every Reel's permalink, and
+keep the Reel links in INSTAGRAM.md: that is how a Reel is matched to its story. Treat "NOT WATCHED"
+(people who stayed left early) and "SKIPPED ON INSTAGRAM" like the other mistakes. Always commit the
+story file and its film, also when a later step fails: a Short without its story file teaches nothing.
+
 One line per published story: date — id — category — premise (settings) [bottom].
 Before writing a new one: use a category not in the last 3 lines, a different hero type,
 and a different bottom than the last 2.
