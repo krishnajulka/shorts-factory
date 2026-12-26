@@ -53,13 +53,14 @@ const pauses = (s) => {
 };
 
 // Returns the tightened samples plus a function mapping old seconds → new seconds.
-export const squeeze = (s) => {
+// `between`: seconds that stay of each pause between words.
+export const squeeze = (s, between = KEEP) => {
   const cuts = []; // [start, end) sample ranges to drop
   for (const [a, b] of pauses(s)) {
     if (a === 0) cuts.push([0, Math.max(0, b - LEAD * RATE)]);
     else if (b >= s.length) cuts.push([Math.min(s.length, a + TAIL * RATE), s.length]);
     else {
-      const keep = (KEEP * RATE) / 2;
+      const keep = (between * RATE) / 2;
       if (b - a > 2 * keep) cuts.push([Math.round(a + keep), Math.round(b - keep)]);
     }
   }
@@ -99,9 +100,9 @@ export const catchphrase = (root) => {
 // Tightens one scene's voice file (and adds the catchphrase "before" or
 // "after" the narration); writes public/voice/<id>/<scene>.tight.wav and
 // returns the scene with new file, duration and word starts.
-export const tightenScene = (root, scene, phrase) => {
+export const tightenScene = (root, scene, phrase, between = KEEP) => {
   const src = join(root, "public", scene.file);
-  const { samples, map } = squeeze(decode(src, join(root, "public/voice")));
+  const { samples, map } = squeeze(decode(src, join(root, "public/voice")), between);
   let words = scene.words.map((w) => ({ word: w.word, start: Math.round(map(w.start) * 1000) / 1000 }));
   let audio = samples;
   const where = scene.catchphrase === true ? "after" : scene.catchphrase;

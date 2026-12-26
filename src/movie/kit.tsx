@@ -10,7 +10,7 @@ import { Cobbles, Fence, GROUND, LampPost, Notice, Sky, Skyline } from "./sets";
 // STORY_GUIDE.md and the model film films/2026-12-13-lone-shoes-movie.tsx.
 
 export const FPS = 30;
-export const TAIL = 0.35; // seconds of picture after each line before the cut
+export const TAIL = 0.35; // seconds of picture after each line before the cut; Shorts from 2026-12-27 use 0.1 (scene.tail, set by make.mjs)
 
 export type Cam = { x: number; y: number; z: number }; // world point at the centre of the frame, and zoom
 export type Shot = { cam: Cam; set: React.ReactNode; actors: React.ReactNode; fx?: React.ReactNode; shake?: number; warm?: boolean; grey?: boolean; sepia?: boolean };

@@ -21,7 +21,7 @@ const CATCHPHRASE = 1.15; // "Yap! Yap! YAP!" (public/sfx/catchphrase.wav, 0.96 
 // About 10 dB under the voice: clearly heard, never over the words (owner, 2026-12-22; 0.08 was inaudible).
 // The mystery tune is recorded louder than the other two.
 const MUSIC_VOLUME = { playful: 0.25, mystery: 0.19, tense: 0.25 };
-const sceneSeconds = (s: RenderScene) => s.duration + TAIL + (s.catchphrase === "after" ? CATCHPHRASE : 0);
+const sceneSeconds = (s: RenderScene) => s.duration + (s.tail ?? TAIL) + (s.catchphrase === "after" ? CATCHPHRASE : 0);
 
 export const movieMetadata: CalculateMetadataFunction<{ story: RenderStory }> = ({ props }) => ({
   durationInFrames: Math.ceil(props.story.scenes.reduce((n, s) => n + sceneSeconds(s), 0) * FPS) + FPS,

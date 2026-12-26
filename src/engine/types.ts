@@ -101,5 +101,5 @@ export type StorySpec = {
 };
 
 export type TimedWord = { word: string; start: number };
-export type RenderScene = SceneSpec & { file: string; duration: number; words: TimedWord[] };
+export type RenderScene = SceneSpec & { file: string; duration: number; words: TimedWord[]; tail?: number };
 export type RenderStory = Omit<StorySpec, "scenes"> & { scenes: RenderScene[] };

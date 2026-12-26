@@ -71,8 +71,17 @@ const SHORT_SCENES = [10, 16];
 // video is measured, a different kind of story opens each day, and Pip doesn't introduce himself.
 const LEAN_START = "2026-12-23";
 const isLeanStory = (story) => isScriptStory(story) && String(story.id) >= LEAN_START;
-const LEAN_WORDS = [70, 90]; // 93 words in 11 scenes came out at 35.8 s
+// Owner decision 2026-12-26: the films felt slow. About 12 of 35 seconds were silent (over 1 s
+// between lines), so from here the voice's dead air is cut and the next line comes after about
+// a third of a second. The voice itself is never sped up.
+const FAST_START = "2026-12-27";
+const isFastStory = (story) => isLeanStory(story) && String(story.id) >= FAST_START;
+const FAST_TAIL = 0.1; // seconds of picture after each line (0.35 in older films), on top of the 0.1 s kept in the voice file
+const FAST_PAUSE = 0.2; // what stays of a pause between two sentences of one line
+const LEAN_WORDS = [70, 90]; // 93 words in 11 scenes came out at 35.8 s with the old gaps
+const FAST_WORDS = [70, 118];
 const LEAN_SCENES = [7, 11];
+const FAST_SCENES = [7, 14];
 const LEAN_MAX_SECONDS = 35;
 const LEAN_HOOKS = ["caught", "wronged", "windfall", "impossible-job", "quiet-secret", "odd-sight"];
 const LEAN_KINDS = ["bet", "plan", "secret", "contest", "chase", "mixup", "mystery", "favour", "prank", "rescue"];
@@ -81,8 +90,8 @@ const recentStories = (id, n) => readdirSync(join(root, "stories")).filter((x) =
   .flatMap((x) => { try { return [JSON.parse(readFileSync(join(root, "stories", x), "utf8"))]; } catch { return []; } });
 const firstWords = (t, n) => String(t ?? "").toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean).slice(0, n).join(" ");
 // Length of the finished video: must match movieMetadata in src/movie/StoryMovie.tsx
-// (0.35 s after each line, 1.15 s for the catchphrase, 1 s at the end).
-const movieSeconds = (scenes) => scenes.reduce((n, x) => n + x.duration + 0.35 + (x.catchphrase === "after" ? 1.15 : 0), 0) + 1;
+// (scene.tail or 0.35 s after each line, 1.15 s for the catchphrase, 1 s at the end).
+const movieSeconds = (scenes) => scenes.reduce((n, x) => n + x.duration + (x.tail ?? 0.35) + (x.catchphrase === "after" ? 1.15 : 0), 0) + 1;
 const FILMS = join(root, "src/movie/films");
 const filmPath = (id) => join(FILMS, `${id}.tsx`);
 
@@ -125,8 +134,9 @@ const validate = (story) => {
   if (lean) {
     const n = story.scenes?.length ?? 0;
     const all = (story.scenes ?? []).map((x) => x.text ?? "").join(" ");
-    need(totalWords >= LEAN_WORDS[0] && totalWords <= LEAN_WORDS[1], `narration is ${totalWords} words; keep it ${LEAN_WORDS.join("-")} (the finished video must be 30-${LEAN_MAX_SECONDS} s)`);
-    need(n >= LEAN_SCENES[0] && n <= LEAN_SCENES[1], `${n} scenes; use ${LEAN_SCENES.join("-")}`);
+    const [wordRange, sceneRange] = isFastStory(story) ? [FAST_WORDS, FAST_SCENES] : [LEAN_WORDS, LEAN_SCENES];
+    need(totalWords >= wordRange[0] && totalWords <= wordRange[1], `narration is ${totalWords} words; keep it ${wordRange.join("-")} (the finished video may be at most ${LEAN_MAX_SECONDS} s)`);
+    need(n >= sceneRange[0] && n <= sceneRange[1], `${n} scenes; use ${sceneRange.join("-")}`);
     const plan = story.plan ?? {};
     for (const [key, what] of Object.entries({
       trouble: "what goes wrong, and Pip's part in it",
@@ -430,7 +440,9 @@ if (process.argv.includes("--windows-voice")) {
 const timing = JSON.parse(readFileSync(join(root, "src/generated", `${spec.id}.json`), "utf8"));
 const byId = Object.fromEntries(timing.scenes.map((s) => [s.id, s]));
 // Squeeze the voice's dead air out of every scene and add the catchphrase.
-// A movie plays the catchphrase itself, with Pip in close-up, and keeps the natural pauses.
+// A movie plays the catchphrase itself, with Pip in close-up. Movies before 2026-12-27 keep
+// the voice's natural pauses.
+const fast = isFastStory(spec);
 const phrase = movie ? null : catchphrase(root);
 const usesPhrase = phrase && spec.scenes.some((s) => s.catchphrase !== undefined);
 const story = {
@@ -438,8 +450,9 @@ const story = {
   keywords: usesPhrase ? [...new Set([...spec.keywords, ...phrase.words.map((w) => clean(w.word))])] : spec.keywords,
   scenes: spec.scenes.map((s) => {
     const voiced = { ...s, file: byId[s.id].file, duration: byId[s.id].duration, words: byId[s.id].words };
-    if (movie) return voiced;
+    if (movie && !fast) return voiced;
     try {
+      if (fast) return { ...tightenScene(root, voiced, null, FAST_PAUSE), tail: FAST_TAIL };
       const tight = tightenScene(root, voiced, phrase);
       if (phrase && s.catchphrase !== undefined) tight.stickers = [...(s.stickers ?? []), { word: phrase.words[0].word, emoji: phrase.emoji }];
       return tight;
@@ -450,7 +463,7 @@ const story = {
   }),
 };
 const voiceSeconds = story.scenes.reduce((n, s) => n + s.duration, 0);
-console.log(`✓ ${movie ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
+console.log(`✓ ${movie && !fast ? "Voice" : "Tightened voice"}: ${voiceSeconds.toFixed(1)} s of narration${usesPhrase ? " (with catchphrase)" : ""}`);
 if (isLeanStory(spec)) {
   const total = movieSeconds(story.scenes);
   console.log(`✓ Finished video: ${total.toFixed(1)} s`);
@@ -458,9 +471,9 @@ if (isLeanStory(spec)) {
     console.error(`✗ The finished video would be ${total.toFixed(1)} s; the limit is ${LEAN_MAX_SECONDS} s (owner decision 2026-12-22). Cut about ${Math.ceil((total - LEAN_MAX_SECONDS) * 3) + 2} words and run again.`);
     process.exit(6);
   }
-  if (total < 28) console.warn(`⚠ The finished video would be ${total.toFixed(1)} s; aim for 30-${LEAN_MAX_SECONDS} s`);
+  if (total < (fast ? 23 : 28)) console.warn(`⚠ The finished video would be ${total.toFixed(1)} s; a queued script may be 23-29 s, a new one should be 30-${LEAN_MAX_SECONDS} s`);
 }
-const [minS, maxS] = isLeanStory(spec) ? [22, 34] : isShortScript(spec) ? [38, 54] : isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
+const [minS, maxS] = fast ? [18, 34] : isLeanStory(spec) ? [22, 34] : isShortScript(spec) ? [38, 54] : isScriptStory(spec) ? [64, 90] : movie ? [38, 56] : isGrowthStory(spec) ? [38, 52] : [24, 37];
 if (voiceSeconds < minS || voiceSeconds > maxS) console.warn(`⚠ Narration is ${voiceSeconds.toFixed(1)} s; aim for ${minS + 1}-${maxS - 2} s (add or cut a beat)`);
 const props = JSON.stringify({ story }, null, 2);
 const propsPath = join(root, "src/generated", `${spec.id}.props.json`);

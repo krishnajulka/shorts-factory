@@ -16,6 +16,15 @@ name in the report what you changed because of it. Also commit `stories/PLAYBOOK
 the numbers can't see (drawing and pacing notes), 3 lines at most. Start the report with the mistake
 we repeat most, what you did about it, and the monetization table.
 
+**PINNED (owner, 2026-12-26): no silent gaps.** The owner said the videos feel slow, and said yes to
+cutting the silence between lines. This changes the word count in every older rule, the run's own
+instructions included: a NEW script (also one you add to the queue) has 100-115 words in 10-13 scenes
+and comes out at 30-35 s. A queued script of 70-90 words stays as it is and comes out at 23-29 s; that
+length is fine, so don't pad it or report it as a problem. The voice is never sped up. Finish every
+action before the line ends: the cut now comes 0.1 s after it (see rule 1 of 2026-12-22 in
+STORY_GUIDE.md). In the report, say how many seconds the finished video is. When judging the Dec 23-27
+test, count 2026-12-27 apart: it is the first one without the gaps.
+
 One line per published story: date — id — category — premise (settings) [bottom].
 Before writing a new one: use a category not in the last 3 lines, a different hero type,
 and a different bottom than the last 2.

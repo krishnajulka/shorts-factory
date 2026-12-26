@@ -6,6 +6,9 @@ finished video is over 35 s). Then change READY to "DONE <id>" and commit this f
 If the `kind` was used in the last 3 Shorts, take the next READY one. No READY left: pitch as usual,
 to the same standard.
 
+**From 2026-12-27 the silent gaps are cut (owner):** the scripts below come out at 23-29 s, which is
+fine. A new script has 100-115 words in 10-13 scenes, for 30-35 s.
+
 **Put `hook` in the story file as `plan.hook`**: it is how scripts/learn.mjs learns which openings work.
 **Keep at least 3 READY.** After posting, if fewer are left, add ONE new script at the end, in this
 same format, marked "READY (robot)": use the hook PLAYBOOK.md asks for, avoid its repeated mistakes

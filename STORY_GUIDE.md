@@ -31,8 +31,15 @@ Yesterday, I ...", "I'm Pip, the mailman. I asked why." The timing fits; it is n
 
 ### The rules (from 2026-12-23; `make.mjs` enforces 1 to 4)
 
-1. **The finished video is 30-35 seconds.** 70-90 words, 7-11 scenes. `make.mjs` stops if the
-   finished video would be longer than 35 s: cut words, never speed up the voice.
+1. **No silent gaps (owner, 2026-12-26: the videos felt slow; from 2026-12-27).** A third of a
+   35 s Short was silence, about a second after every line. `make.mjs` now cuts it by itself:
+   the next line comes about a third of a second later. The voice is never sped up. So:
+   - **A new script: 100-115 words, 10-13 scenes**, which comes out at 30-35 s. Use the extra
+     words for one more try or problem, never for explaining. At most 35 s, or `make.mjs` stops.
+   - **A script already in the queue** (70-90 words) stays word for word and comes out at
+     23-29 s. That is fine: don't pad it.
+   - **In the film, the cut comes 0.1 s after the line ends (`c.dur`)**, so every action must
+     happen while the line is being said. Only the last line has an extra second for a reaction.
 2. **A different kind of story every day.** `plan.kind` is one of bet, plan, secret, contest,
    chase, mixup, mystery, favour, prank, rescue, and not one used in the last 3 Shorts.
    No town-rule stories ("Nobody here may ...").
