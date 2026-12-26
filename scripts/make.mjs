@@ -74,7 +74,7 @@ const isLeanStory = (story) => isScriptStory(story) && String(story.id) >= LEAN_
 // Owner decision 2026-12-26: the films felt slow. About 12 of 35 seconds were silent (over 1 s
 // between lines), so from here the voice's dead air is cut and the next line comes after about
 // a third of a second. The voice itself is never sped up.
-const FAST_START = "2026-12-27";
+const FAST_START = "2026-12-26";
 const isFastStory = (story) => isLeanStory(story) && String(story.id) >= FAST_START;
 const FAST_TAIL = 0.1; // seconds of picture after each line (0.35 in older films), on top of the 0.1 s kept in the voice file
 const FAST_PAUSE = 0.2; // what stays of a pause between two sentences of one line
@@ -440,7 +440,7 @@ if (process.argv.includes("--windows-voice")) {
 const timing = JSON.parse(readFileSync(join(root, "src/generated", `${spec.id}.json`), "utf8"));
 const byId = Object.fromEntries(timing.scenes.map((s) => [s.id, s]));
 // Squeeze the voice's dead air out of every scene and add the catchphrase.
-// A movie plays the catchphrase itself, with Pip in close-up. Movies before 2026-12-27 keep
+// A movie plays the catchphrase itself, with Pip in close-up. Movies before 2026-12-26 keep
 // the voice's natural pauses.
 const fast = isFastStory(spec);
 const phrase = movie ? null : catchphrase(root);

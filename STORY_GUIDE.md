@@ -31,7 +31,7 @@ Yesterday, I ...", "I'm Pip, the mailman. I asked why." The timing fits; it is n
 
 ### The rules (from 2026-12-23; `make.mjs` enforces 1 to 4)
 
-1. **No silent gaps (owner, 2026-12-26: the videos felt slow; from 2026-12-27).** A third of a
+1. **No silent gaps (owner, 2026-12-26: the videos felt slow; from 2026-12-26).** A third of a
    35 s Short was silence, about a second after every line. `make.mjs` now cuts it by itself:
    the next line comes about a third of a second later. The voice is never sped up. So:
    - **A new script: 100-115 words, 10-13 scenes**, which comes out at 30-35 s. Use the extra

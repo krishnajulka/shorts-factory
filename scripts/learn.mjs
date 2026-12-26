@@ -137,8 +137,8 @@ for (const name of Object.keys(judged.find((v) => v.c)?.c ?? {})) {
 // Share still watching at a point (0 = first frame, 1 = last).
 const at = (v, x) => { const p = Math.min(48.999, Math.max(0, x * 50 - 0.5)), i = Math.floor(p); return v.curve[i] + (v.curve[i + 1] - v.curve[i]) * (p - i); };
 // Our narration runs at about 2.65 words a second (88 words in 34 s, 221 in 81 s).
-// Words per second of finished video; the silent gaps are cut from 2026-12-27.
-const seconds = (v) => lineTexts(v.s).reduce((n, x) => n + count(x), 0) / (String(v.s?.id ?? "") >= "2026-12-27" ? 3.4 : 2.65);
+// Words per second of finished video; the silent gaps are cut from 2026-12-26.
+const seconds = (v) => lineTexts(v.s).reduce((n, x) => n + count(x), 0) / (String(v.s?.id ?? "") >= "2026-12-26" ? 3.4 : 2.65);
 const START = 6; // seconds: a fixed time, so long and short scripts are judged alike
 const curved = judged.filter((v) => v.curve && seconds(v) > 15);
 const start = (v) => at(v, START / seconds(v)) / at(v, 1 / seconds(v));

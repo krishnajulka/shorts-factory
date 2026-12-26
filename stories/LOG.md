@@ -23,7 +23,7 @@ and comes out at 30-35 s. A queued script of 70-90 words stays as it is and come
 length is fine, so don't pad it or report it as a problem. The voice is never sped up. Finish every
 action before the line ends: the cut now comes 0.1 s after it (see rule 1 of 2026-12-22 in
 STORY_GUIDE.md). In the report, say how many seconds the finished video is. When judging the Dec 23-27
-test, count 2026-12-27 apart: it is the first one without the gaps.
+test, count Shorts from 2026-12-26 apart: they are the first ones without the gaps.
 
 One line per published story: date — id — category — premise (settings) [bottom].
 Before writing a new one: use a category not in the last 3 lines, a different hero type,
