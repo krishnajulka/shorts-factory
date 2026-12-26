@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+**2026-12-26 run (hypothesis, one Short):** sold-house (prank, wronged): a bath tub works as a ready-made hero frame (head and shoulders over the rim, foam hides the legs); the house numbers must be huge on round plaques in every street shot so the 6 / 9 twist is fair; the queued 82-word script came out at 22.2 s (below the 23-29 s the queue expected), so queued scripts at ~80 words run short: aim new ones at 105-115 words. Instagram: the Dec 23-25 Reels got ~1,400 views each (first above 1,000 since Dec 14), still 0 shares and 0 comments.
+
 **2026-12-24 run (hypothesis, one Short):** kings-million (mixup, windfall): a huge number banner and a coin stream make a readable first frame; a sombrero with a feather reads at any size, so the plant object must be loud and visible in 3 shots; guards flanking a lifted hero look static, lift him higher next time. ElevenLabs voice varies 1-2 s per take, so trim to ~72-78 words to land under 35 s.
 
 **30-35 s AND A DIFFERENT KIND OF STORY EVERY DAY, Dec 23 to 27 (owner said yes, 2026-12-22; top of STORY_GUIDE.md).** Judge on 2026-12-30 by median views (1,032 at 33 s on Dec 6-12; 162 on Dec 17-19), then stayed %. Correction: the claim that long scripts lost viewers before the payoff is wrong; second by second they kept as many to the end as the 33 s ones. This replaces the older note below.

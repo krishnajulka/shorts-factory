@@ -88,7 +88,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > "How much?" he whispered.
 > "One coin."
 
-## 4. Sold — READY
+## 4. Sold — DONE 2026-12-26-sold-house
 - hook: wronged
 - kind: plan
 - title: My neighbour sold my house while I was in the bath 🛁
@@ -162,4 +162,34 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > "Here, your majesty." I held out the bucket.
 > He put it on. The crowd gasped.
 > By Sunday, everyone in Yapton wore a bucket.
+
+## 7. The goose's medal — READY (robot)
+- hook: caught
+- kind: contest
+- title: I won the king's pie contest with a stolen pie 🥧
+- description: Send this to the friend who takes credit for things they didn't do. #shorts #story #animation
+- comment: Who do you know who would blame it on the goose? 🪿
+- trouble: Pip wins the king's pie contest with a pie he stole from the baker's windowsill, and the baker is standing right behind him
+- stakes: Pip's name, and a gold medal he did not earn
+- clock: the king wants another pie by noon
+- payoff: Pip bakes a flat black pie, tells the truth, and the king gives the goose's medal to him for honesty; the goose bites him
+- first frame: the king crying happy tears over a pie, Pip holding a gold medal, the furious baker's face huge right behind Pip's shoulder
+- places: the contest tent (long tables, banners), the bakery kitchen, the royal stage
+- picture notes: the goose is on the stage from the first shot, wearing the medal in the middle shots; the pie has a paper tag "FOR MUM" on it in close-up; the exploded oven covers Pip in soot
+- score (robot, harsh): Opening 4, Clear 4, Trouble 4, Feeling 3, Surprise 3, Fresh 3, Picture 4. Owner: reject it if the ending is too flat.
+
+> I won the king's pie contest with a stolen pie.
+> The king took one bite and wept.
+> Behind me, the baker whispered, "That's my mum's pie."
+> The king stood up. "Who made this?"
+> I pointed at a goose. The goose bowed.
+> The king gave the goose a gold medal.
+> Then he said, "Everyone bake another by noon."
+> I ran to the bakery. The baker locked the door.
+> So I baked one myself. The oven exploded.
+> At noon I carried in a flat, black pie.
+> The king took one bite. "Disgusting. Who made this?"
+> My hand shook. "I did."
+> He gave me the goose's medal. "For honesty."
+> The goose bit me.
 

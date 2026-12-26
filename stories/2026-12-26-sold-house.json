@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-26-sold-house",
+  "title": "Sold",
+  "format": "movie",
+  "youtube": {
+    "title": "My neighbour sold my house while I was in the bath 🛁",
+    "description": "Send this to the neighbour who sings too loud. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Pip's neighbour sells Pip's house behind his back to stop his singing. The papers say number nine, and the neighbour has sold his own house.",
+  "comment": "Who do you know who sings way too loud? 🎤",
+  "plan": {
+    "hook": "wronged",
+    "kind": "prank",
+    "trouble": "the neighbour, sick of Pip's singing, sells Pip's house behind his back",
+    "stakes": "Pip loses his home and everything in it",
+    "clock": "Pip has to be out by noon",
+    "payoff": "the neighbour never read the papers: he sold his own house, and now he needs a bed at Pip's"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["house", "bath", "neighbour", "singing", "number", "papers", "bed", "noon"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "gus": { "species": "bean", "color": "#ff922b", "name": "Neighbour" },
+    "dad": { "species": "bean", "color": "#4dabf7", "name": "Dad" },
+    "girl": { "species": "bean", "color": "#f783ac", "name": "Girl" }
+  },
+  "scenes": [
+    { "id": "sold", "text": "My neighbour sold my house while I was inside.", "speaker": "pip" },
+    { "id": "bath", "text": "I was in the bath when the new family walked in.", "speaker": "pip" },
+    { "id": "noon", "text": "\"Out by noon,\" he said. \"You sing too loud.\"", "speaker": "pip" },
+    { "id": "carry", "text": "They carried out my bed. They carried out the bath. I was still in it.", "speaker": "pip" },
+    { "id": "papers", "text": "Then their little girl read the papers.", "speaker": "pip" },
+    { "id": "nine", "text": "\"This says number nine.\"", "speaker": "pip" },
+    { "id": "six", "text": "I live at number six.", "speaker": "pip" },
+    { "id": "him", "text": "He lives at number nine.", "speaker": "pip" },
+    { "id": "knock", "text": "That night, somebody knocked. \"Can I sleep here?\" he said.", "speaker": "pip" },
+    { "id": "sing", "text": "I said, \"Only if you like singing.\"", "speaker": "pip" }
+  ]
+}

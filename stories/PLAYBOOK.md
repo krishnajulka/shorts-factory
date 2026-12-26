@@ -1,6 +1,6 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-26 15:37 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-26 16:13 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
