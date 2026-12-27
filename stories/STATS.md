@@ -1,6 +1,6 @@
 # Channel stats
 
-Updated 2026-12-27 06:34 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 127457 · videos: 164.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
+Updated 2026-12-27 09:14 UTC by `node scripts/youtube.mjs stats`. **Subscribers: 103 · total channel views: 127457 · videos: 165.** Monetization (YouTube Partner Program) needs 1,000 subscribers plus 10M Shorts views in 90 days (or 500 subscribers plus 3M Shorts views for the fan-funding tier).
 
 Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (YouTube's engaged views ÷ views; the number to push up: breakout Shorts sit at 70%+). "bottom" = FULL SCREEN for the layout test. "avg watched" is the average share of the Short people watched (YouTube Analytics; lags 1-2 days, "—" = not ready yet).
 
@@ -114,7 +114,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 889 | 42% | 9 | 1 | 55% | 14s | 1 | 2026-11-12-owl-squeak | liam | dominoes | 2026-11-12 06:52 | [Why owls turn their heads all the way around 🦉🐭](https://youtube.com/shorts/NpzcDNCJVCM) |
 | 887 | 44% | 7 | 1 | 45% | 15s | 1 | 2026-12-06-subscriptions | brian | FULL SCREEN | 2026-12-06 06:55 | [In my town, every subscription you forget moves in with you 📺😂](https://youtube.com/shorts/CCYM3sLQkBQ) |
 | 886 | 40% | 8 | 1 | 67% | 22s | 1 | 2026-11-20-fast-clock | jessica | stack | 2026-11-20 06:52 | [Ben set Mia's clock one hour FAST every day ⏰😈 (Part 21)](https://youtube.com/shorts/x9MsIsF7E6Y) |
-| 855 | — | 9 | 1 | 0% | 0s | 0 | 2026-12-25-empty-envelopes | liam | FULL SCREEN | 2026-12-25 07:15 | [She paid me to deliver empty envelopes ✉️](https://youtube.com/shorts/lZzoyVb6hBg) |
+| 874 | — | 9 | 1 | 0% | 0s | 0 | 2026-12-25-empty-envelopes | liam | FULL SCREEN | 2026-12-25 07:15 | [She paid me to deliver empty envelopes ✉️](https://youtube.com/shorts/lZzoyVb6hBg) |
 | 852 | 46% | 9 | 1 | 46% | 15s | 1 | 2026-12-11-sunday-letters | liam | parkour | 2026-12-11 06:54 | [In our town, everyone writes old Mr. Abel a letter every Sunday ✉️🥹](https://youtube.com/shorts/OJf2MsIn8QA) |
 | 851 | 27% | 4 | 1 | 43% | 14s | 0 | 2026-11-10-whoopee-cushion | jessica | obby | 2026-11-10 02:52 | [Ben hid a toot cushion on Mia's chair 5 days 💨🪑 (Part 11)](https://youtube.com/shorts/7U5I1Vcb1wM) |
 | 837 | 55% | 8 | 1 | 48% | 40s | 3 | 2026-12-14-glass-lane | liam | FULL SCREEN | 2026-12-14 15:11 | [Why can nobody here put out this fire? 🔥](https://youtube.com/shorts/LCcuBpPON6A) |
@@ -122,6 +122,7 @@ Sorted by views. **"stayed" = the share of viewers who did NOT swipe away** (You
 | 704 | 26% | 6 | 1 | 38% | 15s | 0 | 2026-11-01-robot-letter | george | soap | 2026-11-01 10:42 | [A tiny robot had 90% battery to deliver ONE letter 🤖✉️](https://youtube.com/shorts/vhcChf9fh-s) |
 | 686 | 57% | 7 | 1 | 72% | 59s | 0 | 2026-12-15-dark-hour | liam | FULL SCREEN | 2026-12-15 11:12 | [Why can nobody here switch on a light after nine? 🌌](https://youtube.com/shorts/QBDkFWYkT1k) |
 | 655 | 61% | 6 | 1 | 56% | 45s | 0 | 2026-12-15-quiet-lane | liam | FULL SCREEN | 2026-12-15 15:12 | [Why can nobody here whistle? 🐑](https://youtube.com/shorts/t9_yh_K6zAc) |
+| 638 | — | 4 | 1 | — | — | — | 2026-12-27-bucket-crown | liam | FULL SCREEN | 2026-12-27 06:44 | [A seagull stole the king's crown ten minutes before the parade 👑](https://youtube.com/shorts/ucXCIJXXWTQ) |
 | 611 | 49% | 5 | 1 | 34% | 27s | 0 | 2026-12-17-felt-doors | liam | FULL SCREEN | 2026-12-18 07:15 | [Why can nobody here slam a door? 🚪](https://youtube.com/shorts/cQAHB79Vtd4) |
 | 597 | 58% | 4 | 1 | 45% | 37s | 0 | 2026-12-15-sun-wheel | liam | FULL SCREEN | 2026-12-16 07:13 | [Why can nobody here move the sun? ☀️](https://youtube.com/shorts/-SbMHfcM30E) |
 | 581 | 40% | 2 | 1 | 51% | 18s | 0 | 2026-11-09-rooster-sun | george | stack | 2026-11-09 10:53 | [Why roosters scream at the sun every morning 🐓☀️](https://youtube.com/shorts/-QoM6Fu03uM) |

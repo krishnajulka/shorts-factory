@@ -139,7 +139,8 @@ const choices = (s, v) => {
 };
 const all = Object.entries(data.videos).map(([id, v]) => ({ id, ...v, time: Date.parse(v.published.replace(" ", "T") + "Z"), s: stories[v.story], v48: viewsAt(v, 48) })).sort((a, b) => a.time - b.time);
 for (const v of all) v.c = choices(v.s, v);
-const judged = all.filter((v) => v.stayed && v.views >= 200);
+// Analytics fills in over days: on day 3 a Short read 12 s watched, a day later 20 s. So wait 4 days.
+const judged = all.filter((v) => v.stayed && v.views >= 200 && now - v.time > 4 * DAY);
 // Better or worse than the Shorts posted within 10 days of it.
 const near = (v, key, list) => med(list.filter((o) => o !== v && Math.abs(o.time - v.time) <= 10 * DAY).map((o) => o[key]));
 for (const v of judged) v.edge = v.stayed - near(v, "stayed", judged);
@@ -232,7 +233,7 @@ for (const v of all.slice(-15)) {
   if (!v.c || v.stayed || data.videos[v.id].guess) continue;
   data.videos[v.id].guess = Math.round(level + effect("hook type", v.c["hook type"]) + 0.5 * effect("money, job, home or shame in the first 2 lines", v.c["money, job, home or shame in the first 2 lines"]));
 }
-const scored = all.filter((v) => data.videos[v.id].guess && v.stayed && v.views >= 200).map((v) => ({ v, off: v.stayed - data.videos[v.id].guess }));
+const scored = judged.filter((v) => data.videos[v.id].guess).map((v) => ({ v, off: v.stayed - data.videos[v.id].guess }));
 
 // ---------- 6. The one thing to try next ----------
 // Best average so far plus a bonus for being little tried: it keeps what works and still explores.
