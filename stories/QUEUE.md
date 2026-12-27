@@ -163,6 +163,37 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > He put it on. The crowd gasped.
 > By Sunday, everyone in Yapton wore a bucket.
 
+## 9. Ninth floor — READY (owner approved 2026-12-27: make this one next)
+- length: 114 words in 13 scenes, one scene per line. That is the owner's new length (2026-12-26), so it wins over the older "70-90 words, 7-11 scenes": keep every word, and cut only if the finished video is over 35 s
+- hook: odd-sight
+- kind: mystery
+- title: Someone knocks on my window every night. I live on the 9th floor 🪟
+- description: Send this to the friend who is too polite to ask for help. #shorts #story #animation
+- comment: Who do you know who would just wait out there? 😂
+- trouble: something knocks on Pip's ninth-floor bedroom window, one more knock every night, and tonight it says his name
+- stakes: Pip is alone up there, and it wants to come in
+- clock: one more knock each night, and tonight is the fifth
+- payoff: it is the polite window cleaner, stuck out there since Monday, and the nails Pip put in stop him from letting the man in
+- first frame: Pip's huge scared face in bed, blanket up to his chin, a big dark hand flat on the glass right behind him
+- places: Pip's bedroom (one big window with a curtain, bed, lamp), the bathroom, the outside of a very tall building at night
+- picture notes, line by line: 1 the hand on the glass behind his face; 2 drop down the outside of the tall building; 3 the blanket jumps with every knock; 4 Pip hammers in far too many nails; 5 Pip in the bath hugging the pan; 6 a shadow fills the curtain, PIP in big letters on his pyjamas (that is how it knows his name); 7 the curtain flies open; 8 two screaming faces nose to nose on the glass; 9 he wipes his face and the foam slides off; 10 his lift hangs by one rope with a pigeon asleep on it; 11 Pip stares, huge bags under his eyes; 12 Pip pulls with one foot on the wall and falls backwards; 13 one small, polite knock
+- the nails from line 4 stay visible in every later window shot; don't show the cleaner's clothes, bucket or lift before line 9, or the ending is given away
+- sound: a soft knock effect only where it doesn't cover the voice
+
+> Somebody is knocking on my bedroom window.
+> I live on the ninth floor.
+> On Monday, it knocked once. On Tuesday, twice.
+> On Wednesday, three times. I nailed the window shut.
+> On Thursday, four. I slept in the bath with a frying pan.
+> Tonight, five knocks. Then a whisper. "Pip, let me in." It knew my name.
+> I lifted the pan and ripped back the curtain.
+> A white face screamed at me. I screamed back.
+> It was the window cleaner, covered in foam.
+> "My lift broke on Monday," he said.
+> "Why didn't you shout?" "I didn't want to wake you."
+> I tried to let him in. The nails wouldn't move.
+> He sighed. "Same time tomorrow?"
+
 ## 7. The goose's medal — READY (robot)
 - hook: caught
 - kind: contest
