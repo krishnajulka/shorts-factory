@@ -138,7 +138,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > I stood at her door with an empty bag.
 > And I knocked.
 
-## 6. The bucket crown — READY (robot)
+## 6. The bucket crown — DONE 2026-12-27-bucket-crown
 - hook: impossible-job
 - kind: chase
 - title: A seagull stole the king's crown ten minutes before the parade 👑
@@ -193,3 +193,29 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > He gave me the goose's medal. "For honesty."
 > The goose bit me.
 
+
+## 8. The love letter — READY (robot)
+- hook: caught
+- kind: secret
+- title: I read the king's love letter out loud to the whole market 💌
+- description: Send this to the friend who reads everything out loud. #shorts #story #animation
+- comment: Who do you know who would read your letter out loud? 💌
+- trouble: Pip reads the king's secret love letter aloud, the whole market thinks Brenda is the baker, and the king is hiding behind a cheese stall
+- stakes: Pip's job, the baker's feelings and the king's pride
+- clock: the king arrives in ten seconds
+- payoff: Pip claims he wrote it, the baker falls for him, and the king admits Brenda is his goose; the baker hits Pip with the pie anyway
+- first frame: Pip on a crate in the market holding a pink letter, mouth wide open, the whole crowd staring, the baker mid-faint with a pie under her face, a purple king's hat just visible over a cheese stall
+- places: the market (stalls, a fountain), the cheese stall, the fountain
+- picture notes: the goose is in the crowd from the first shot, wearing a tiny pink bow; the pie is huge and blue; the rolling pin is bright orange; the letter is pink with a heart seal
+
+> I read the king's love letter out loud in the market.
+> It looked like a shopping list.
+> "Dear Brenda, I think about you every day."
+> The whole market gasped. The baker fainted into a pie.
+> "Brenda is the baker!" a man yelled.
+> Then the king arrived, hiding behind a cheese stall.
+> I had ten seconds. So I shouted, "I wrote it! It's my poem!"
+> The baker woke up. "Pip, I love you too."
+> She chased me round the fountain with a rolling pin.
+> The king stepped out. "He didn't write it. Brenda is my goose."
+> The goose honked. The baker hit me with the pie anyway.

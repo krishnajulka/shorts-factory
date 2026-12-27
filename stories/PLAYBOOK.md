@@ -1,6 +1,6 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-26 16:58 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-27 06:35 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
@@ -13,17 +13,17 @@ Written by `node scripts/learn.mjs` on 2026-12-26 16:58 UTC. Don't edit by hand:
 
 - **SWIPED: 5 of 10.** Start with the trouble itself: Pip's face in it, what he can lose said by line 2.
 - **STALLED: 5 of 10.** People who saw it often stayed, but YouTube stopped showing it. The cause isn't known. Be clearly different from the last five: story, first line, title, place.
-- **NOT WATCHED: 4 of 10.** The people who stayed left early, so it felt slow or the story stopped moving. Something new must happen in every line, about every 2 seconds, with no silence and no line that only describes.
 - **NOT PASSED ON: 3 of 10.** Few likes: end on a line people would repeat to a friend, about someone they know.
+- **SLOW START: 3 of 10.** Cut the set-up. The second and third lines must each make it worse, never explain the place.
 - **LOST THE MIDDLE: 3 of 10.** Every middle line must be a new try or a new problem. Cut the line named above, or make it an action.
+- **NOT WATCHED: 3 of 10.** The people who stayed left early, so it felt slow or the story stopped moving. Something new must happen in every line, about every 2 seconds, with no silence and no line that only describes.
 - **SKIPPED ON INSTAGRAM: 2 of 10.** The first 3 seconds failed there. Pip himself in trouble in the first line and the first picture, his face big.
-- **SLOW START: 2 of 10.** Cut the set-up. The second and third lines must each make it worse, never explain the place.
 
 ## Short by short
 
-- **2026-12-24-kings-million** 1,006 views, 60% stayed, 12 s watched (38%); Instagram 1,432 views, 26% skipped. NOT WATCHED: 12 s watched on average, 38% of it; our Shorts of this length usually get 61%; NOT PASSED ON: 4 likes from 1006 views.
-- **2026-12-23-catch-yourself** 1,091 views, 53% stayed, 20 s watched (59%); Instagram 1,426 views, 24% skipped. No clear mistake.
-- **2026-12-24-cake-sneeze** 1,056 views, 50% stayed, 25 s watched (73%); Instagram 228 views, 40% skipped. SKIPPED ON INSTAGRAM: 40% skipped it, usual is 28%; NOT PASSED ON: 4 likes from 1056 views.
+- **2026-12-24-kings-million** 1,006 views, 52% stayed, 20 s watched (60%); Instagram 1,432 views, 26% skipped. NOT PASSED ON: 4 likes from 1006 views.
+- **2026-12-23-catch-yourself** 1,093 views, 53% stayed, 20 s watched (59%); Instagram 1,426 views, 24% skipped. No clear mistake.
+- **2026-12-24-cake-sneeze** 1,056 views, 50% stayed, 25 s watched (73%); Instagram 228 views, 40% skipped. SLOW START: 25% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 40% skipped it, usual is 28%; NOT PASSED ON: 4 likes from 1056 views.
 - **2026-12-23-king-voice** 1,033 views, 44% stayed, 21 s watched (61%); Instagram 276 views, 36% skipped. SWIPED: 56% swiped away; SLOW START: 34% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 36% skipped it, usual is 28%.
 - **2026-12-22-red-telephone** 894 views, 48% stayed, 22 s watched (43%). SWIPED: 52% swiped away; LOST THE MIDDLE: about 31% left around line 2: "It rings once a year, at noon. Nobody lifts it.".
 - **2026-12-20-red-door** 418 views, 27% stayed, 23 s watched (41%). STALLED: 413 views in 48 h, usual is 952; SWIPED: 73% swiped away; SLOW START: 23% left between second 1 and second 6; LOST THE MIDDLE: about 33% left around line 2: "A lamp glows behind it. Twenty-one days."; NOT WATCHED: 23 s watched on average, 41% of it; our Shorts of this length usually get 52%.
@@ -41,15 +41,15 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 **Worse**
 - **hook type: sibling-prank** -5.1 points of stayed, +2% views (21 Shorts, solid)
-- **posted (UTC): 09:00-14:00** -2.7 points of stayed, -3% views (21 Shorts, clue)
+- **posted (UTC): 09:00-14:00** -2.6 points of stayed, -3% views (21 Shorts, clue)
 
 **Watch time** (share of the video watched, against our Shorts of the same length)
-- **who the first line is about: someone else** 4.8 points more watched: good (39 Shorts, clue)
+- **money, job, home or shame in the first 2 lines: yes** 4.9 points more watched: good (25 Shorts, clue)
 - **last line is someone speaking: no** 4.3 points more watched: good (60 Shorts, clue)
 - **who the first line is about: you** 3.9 points more watched: good (17 Shorts, clue)
 
 **Instagram skips** (against the Reels posted around it)
-- **first sentence: 7 words or fewer** 4.0 points more skipped: bad (7 Shorts, clue)
+- **first sentence: 7 words or fewer** 3.9 points more skipped: bad (7 Shorts, clue)
 
 **Rejected by the owner (never make these, or anything close)**
 - 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it
@@ -58,14 +58,14 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-17 | 11 | 338 | 987 | 49% |
-| 2026-12-10 | 23 | 683 | 1,192 | 55% |
-| 2026-12-03 | 15 | 1,013 | 1,156 | 52% |
-| 2026-11-26 | 19 | 1,031 | 1,183 | 51% |
+| 2026-12-18 | 11 | 338 | 987 | 49% |
+| 2026-12-11 | 21 | 683 | 1,192 | 55% |
+| 2026-12-04 | 16 | 1,036 | 1,156 | 52% |
+| 2026-11-27 | 19 | 1,011 | 1,183 | 51% |
 
-**Does a lower swipe rate go with more views here?** Link: 0.31 over all 130 Shorts, 0.11 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
+**Does a lower swipe rate go with more views here?** Link: 0.32 over all 130 Shorts, 0.10 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
-**Does watch time go with more views?** Link: 0.23 over 129 Shorts. **Do fewer Instagram skips go with more Instagram views?** Link: 0.52 over 28 Reels.
+**Does watch time go with more views?** Link: 0.24 over 129 Shorts. **Do fewer Instagram skips go with more Instagram views?** Link: 0.52 over 29 Reels.
 
 **Is this system any good?** Too early: 4 of its predictions can be checked so far (5 needed).
 
@@ -74,6 +74,6 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 | | now | first tier | full ads |
 |---|---|---|---|
 | subscribers | 103 | 500 | 1,000 |
-| Shorts views in 90 days | 124,634 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
+| Shorts views in 90 days | 125,607 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
 
-About 1,731 views a day lately (52% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.
+About 1,570 views a day lately (52% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.

@@ -6,6 +6,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 
 ## Next experiment
 
+**2026-12-27 run (hypothesis, one Short):** bucket-crown (chase, impossible-job): a lamp post in front of a huge clock face gives a ready-made top half (gull + crown + clock); hands of a big clock work as a perch if the hand moves when the gull lands; a bucket upright on a bean's head reads at once as a crown. Queued 82-word script came out at 23.9 s, short again, as the pinned note says it should.
+
 **2026-12-26 run (hypothesis, one Short):** sold-house (prank, wronged): a bath tub works as a ready-made hero frame (head and shoulders over the rim, foam hides the legs); the house numbers must be huge on round plaques in every street shot so the 6 / 9 twist is fair; the queued 82-word script came out at 22.2 s (below the 23-29 s the queue expected), so queued scripts at ~80 words run short: aim new ones at 105-115 words. Instagram: the Dec 23-25 Reels got ~1,400 views each (first above 1,000 since Dec 14), still 0 shares and 0 comments.
 
 **2026-12-24 run (hypothesis, one Short):** kings-million (mixup, windfall): a huge number banner and a coin stream make a readable first frame; a sombrero with a feather reads at any size, so the plant object must be loud and visible in 3 shots; guards flanking a lifted hero look static, lift him higher next time. ElevenLabs voice varies 1-2 s per take, so trim to ~72-78 words to land under 35 s.

@@ -62,3 +62,4 @@ checks this list so a story is never posted twice.
 - 2026-12-24 — 2026-12-24-kings-million — https://www.instagram.com/reel/DhUnQL_M6Fm/ (full screen movie)
 - 2026-12-25 — 2026-12-25-empty-envelopes — https://www.instagram.com/reel/DhXOEj-Avn1/ (full screen movie)
 - 2026-12-26 — 2026-12-26-sold-house — https://www.instagram.com/reel/DhaxtgJxKS9/ (full screen movie)
+- 2026-12-27 — 2026-12-27-bucket-crown — https://www.instagram.com/reel/DhcUJfuT8G6/ (full screen movie)

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-27-bucket-crown",
+  "title": "Bucket Crown",
+  "format": "movie",
+  "youtube": {
+    "title": "A seagull stole the king's crown ten minutes before the parade 👑",
+    "description": "Send this to the friend who loses something every single day. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Pip loses the king's crown to a seagull ten minutes before the parade, so he leads it in a bucket. The king puts the bucket on, and by Sunday the whole town wears one.",
+  "comment": "Who do you know who would wear a bucket to save their job? 🪣",
+  "plan": {
+    "hook": "impossible-job",
+    "kind": "chase",
+    "trouble": "Pip loses the king's crown and a seagull is wearing it",
+    "stakes": "Pip's job and the king's parade",
+    "clock": "ten minutes until the trumpets",
+    "payoff": "Pip leads the parade in a bucket, the king puts it on, and by Sunday the whole town wears one"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["crown", "seagull", "parade", "bucket", "king", "market", "clock", "trumpets"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "King" },
+    "baker": { "species": "bean", "color": "#ff922b", "name": "Baker" }
+  },
+  "scenes": [
+    { "id": "lost", "text": "I lost the king's crown ten minutes before the parade.", "speaker": "pip" },
+    { "id": "gull", "text": "A seagull was wearing it.", "speaker": "pip" },
+    { "id": "market", "text": "I chased it through the market. It ate my lunch.", "speaker": "pip" },
+    { "id": "tower", "text": "I chased it up the clock tower. It sat on the hands.", "speaker": "pip" },
+    { "id": "trumpets", "text": "Then the trumpets blew.", "speaker": "pip" },
+    { "id": "bucket", "text": "So I put a bucket on my head and led the parade.", "speaker": "pip" },
+    { "id": "stared", "text": "The king stared. \"Where is my crown?\"", "speaker": "pip" },
+    { "id": "here", "text": "\"Here, your majesty.\" I held out the bucket.", "speaker": "pip" },
+    { "id": "gasp", "text": "He put it on. The crowd gasped.", "speaker": "pip" },
+    { "id": "sunday", "text": "By Sunday, everyone in Yapton wore a bucket.", "speaker": "pip" }
+  ]
+}

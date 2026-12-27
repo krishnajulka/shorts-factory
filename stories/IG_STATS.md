@@ -1,9 +1,10 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-26 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
+Updated 2026-12-27 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26-sold-house | 366 | 4 | 0 | 0 | 0 | 50.6 | 29.7 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
 | 2026-12-25-empty-envelopes | 1406 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
 | 2026-12-24-kings-million | 1432 | 8 | 0 | 0 | 0 | 42.9 | 25.7 | 2026-12-24 | https://www.instagram.com/reel/DhUnQL_M6Fm/ |
 | 2026-12-23-catch-yourself | 1426 | 14 | 0 | 0 | 0 | 45.6 | 23.5 | 2026-12-23 | https://www.instagram.com/reel/DhSCymuiLN1/ |
