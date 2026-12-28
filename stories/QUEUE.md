@@ -163,7 +163,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > He put it on. The crowd gasped.
 > By Sunday, everyone in Yapton wore a bucket.
 
-## 9. Ninth floor — READY (owner approved 2026-12-27: make this one next)
+## 9. Ninth floor — DONE 2026-12-28-ninth-floor
 - length: 114 words in 13 scenes, one scene per line. That is the owner's new length (2026-12-26), so it wins over the older "70-90 words, 7-11 scenes": keep every word, and cut only if the finished video is over 35 s
 - hook: odd-sight
 - kind: mystery
@@ -250,3 +250,31 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > She chased me round the fountain with a rolling pin.
 > The king stepped out. "He didn't write it. Brenda is my goose."
 > The goose honked. The baker hit me with the pie anyway.
+
+## 10. The goat prize — READY (robot)
+- hook: windfall
+- kind: rescue
+- title: I won the king's raffle. The prize was a goat 🐐
+- description: Send this to the friend who wins things they never wanted. #shorts #story #animation
+- comment: Who do you know who would let the goat eat the speech? 🐐
+- trouble: Pip wins a goat nobody can control, and it must reach the palace by noon or he loses the prize and his job
+- stakes: Pip's job, and the king's big speech
+- clock: the palace bell at noon
+- payoff: the goat eats the king's long speech, and the king thanks Pip for finally making it short
+- first frame: a goat chewing Pip's mailbag with Pip's cap in its mouth, Pip hanging on to its rope with both hands, a huge prize ribbon round the goat's neck, the palace clock behind them at ten to twelve
+- places: Pip's front door and street, the market (stalls, bread), the palace steps and throne room
+- picture notes: the ribbon is bright red and says PRIZE; the king's speech is a very long paper scroll seen unrolled in the throne room in the first shot there; the goat sits on the throne at the end, scroll hanging from its mouth
+- score (robot, harsh): Opening 4, Clear 5, Trouble 4, Feeling 4, Surprise 3, Fresh 3, Picture 5. Owner: reject it if the ending is too gentle.
+
+> I won the king's raffle. The prize was a goat.
+> It ate my hat, my boots, and my mailbag.
+> A note said, "Bring the goat to the palace by noon, or lose your job."
+> So I pushed it through the market. It ate the baker's bread.
+> I dragged it up the palace steps. It ate the red carpet.
+> The noon bell rang. The king looked down at me.
+> "Where is my speech?" he said. "I had it ready."
+> The goat was sitting on his throne.
+> It was chewing a very long piece of paper.
+> I closed my eyes. The king laughed out loud.
+> "Finally," he said. "Somebody shortened my speech."
+

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-28-ninth-floor",
+  "title": "Ninth Floor",
+  "format": "movie",
+  "youtube": {
+    "title": "Someone knocks on my window every night. I live on the 9th floor 🪟",
+    "description": "Send this to the friend who is too polite to ask for help. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Something knocks on Pip's ninth-floor window, one more knock every night. Tonight it whispers his name. It is the polite window cleaner, stuck on a broken lift since Monday, and Pip's nails keep him out.",
+  "comment": "Who do you know who would just wait out there? 😂",
+  "plan": {
+    "hook": "odd-sight",
+    "kind": "mystery",
+    "trouble": "something knocks on Pip's ninth-floor bedroom window, one more knock every night, and tonight it says his name",
+    "stakes": "Pip is alone up there and it wants to come in",
+    "clock": "one more knock each night, and tonight is the fifth",
+    "payoff": "it is the polite window cleaner, stuck on a broken lift since Monday, and the nails Pip hammered in now stop him letting the man in"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "mystery",
+  "keywords": ["knocking", "window", "ninth", "floor", "nailed", "curtain", "cleaner", "foam", "lift"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "cleaner": { "species": "bean", "color": "#a5d8ff", "name": "Cleaner" }
+  },
+  "scenes": [
+    { "id": "knock", "text": "Somebody is knocking on my bedroom window.", "speaker": "pip" },
+    { "id": "ninth", "text": "I live on the ninth floor.", "speaker": "pip" },
+    { "id": "days", "text": "On Monday, it knocked once. On Tuesday, twice.", "speaker": "pip" },
+    { "id": "nails", "text": "On Wednesday, three times. I nailed the window shut.", "speaker": "pip" },
+    { "id": "bath", "text": "On Thursday, four. I slept in the bath with a frying pan.", "speaker": "pip" },
+    { "id": "name", "text": "Tonight, five knocks. Then a whisper. \"Pip, let me in.\" It knew my name.", "speaker": "pip" },
+    { "id": "curtain", "text": "I lifted the pan and ripped back the curtain.", "speaker": "pip" },
+    { "id": "scream", "text": "A white face screamed at me. I screamed back.", "speaker": "pip" },
+    { "id": "foam", "text": "It was the window cleaner, covered in foam.", "speaker": "pip" },
+    { "id": "lift", "text": "\"My lift broke on Monday,\" he said.", "speaker": "pip" },
+    { "id": "shout", "text": "\"Why didn't you shout?\" \"I didn't want to wake you.\"", "speaker": "pip" },
+    { "id": "stuck", "text": "I tried to let him in. The nails wouldn't move.", "speaker": "pip" },
+    { "id": "same", "text": "He sighed. \"Same time tomorrow?\"", "speaker": "pip" }
+  ]
+}

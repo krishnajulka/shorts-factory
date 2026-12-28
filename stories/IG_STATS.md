@@ -1,13 +1,14 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-27 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
+Updated 2026-12-28 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-26-sold-house | 366 | 4 | 0 | 0 | 0 | 50.6 | 29.7 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
-| 2026-12-25-empty-envelopes | 1406 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
+| 2026-12-27-bucket-crown | 307 | 0 | 0 | 0 | 0 | 44.6 | 32.3 | 2026-12-27 | https://www.instagram.com/reel/DhcUJfuT8G6/ |
+| 2026-12-26-sold-house | 487 | 6 | 0 | 0 | 0 | 59.1 | 30.3 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
+| 2026-12-25-empty-envelopes | 1408 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
 | 2026-12-24-kings-million | 1432 | 8 | 0 | 0 | 0 | 42.9 | 25.7 | 2026-12-24 | https://www.instagram.com/reel/DhUnQL_M6Fm/ |
-| 2026-12-23-catch-yourself | 1426 | 14 | 0 | 0 | 0 | 45.6 | 23.5 | 2026-12-23 | https://www.instagram.com/reel/DhSCymuiLN1/ |
+| 2026-12-23-catch-yourself | 1427 | 14 | 0 | 0 | 0 | 45.5 | 23.6 | 2026-12-23 | https://www.instagram.com/reel/DhSCymuiLN1/ |
 | 2026-12-24-cake-sneeze | 228 | 5 | 0 | 0 | 0 | 40.7 | 40 | 2026-12-22 | https://www.instagram.com/reel/DhQscqfKojp/ |
 | 2026-12-23-king-voice | 276 | 4 | 0 | 0 | 0 | 43.0 | 36.2 | 2026-12-22 | https://www.instagram.com/reel/DhPyq0WIT4b/ |
 | 2026-12-15-quiet-lane | 190 | 2 | 0 | 0 | 0 | 20.2 | 41.8 | 2026-12-15 | https://www.instagram.com/reel/Dg9eOWcp_Dv/ |
@@ -21,4 +22,4 @@ Updated 2026-12-27 via vidIQ (5 credits). Story ids from INSTAGRAM.md where know
 | (older, concert) | 717 | 2 | 0 | 0 | 0 | 36.9 | 27.3 | 2026-12-12 | https://www.instagram.com/reel/Dg1RRR2vRFe/ |
 | (older, pie) | 300 | 1 | 0 | 0 | 1 | 35.5 | 24.5 | 2026-12-11 | https://www.instagram.com/reel/Dg0AfurBKsy/ |
 
-Note: the last three 30-35 s Reels (Dec 23-25) got ~1,400 views each on Instagram, the first above ~1,000 since Dec 14. Zero shares and zero comments on all 15.
+Note (Dec 28): bucket-crown, 24 s, 307 views at ~24 h, 0 likes. Earlier note: the last three 30-35 s Reels (Dec 23-25) got ~1,400 views each on Instagram, the first above ~1,000 since Dec 14. Zero shares and zero comments on all 15.

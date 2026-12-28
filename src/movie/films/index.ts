@@ -29,6 +29,7 @@ import { film as f25 } from "./2026-12-24-cake-sneeze";
 import { film as f26 } from "./2026-12-24-kings-million";
 import { film as f27 } from "./2026-12-26-sold-house";
 import { film as f28 } from "./2026-12-27-bucket-crown";
+import { film as f29 } from "./2026-12-28-ninth-floor";
 
 export const films: Record<string, Film> = {
   "2026-12-13-lone-shoes-movie": f0,
@@ -60,4 +61,5 @@ export const films: Record<string, Film> = {
   "2026-12-24-kings-million": f26,
   "2026-12-26-sold-house": f27,
   "2026-12-27-bucket-crown": f28,
+  "2026-12-28-ninth-floor": f29,
 };

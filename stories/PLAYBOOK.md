@@ -1,11 +1,11 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-27 09:15 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2026-12-28 06:35 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
 
-- **Try this hook: windfall** (Pip gets something huge that isn't his). Used 1 time, +0.7 points so far. A READY script in QUEUE.md goes first; use this when writing a new one.
+- **Try this hook: windfall** (Pip gets something huge that isn't his). Used 1 time, +0.8 points so far. A READY script in QUEUE.md goes first; use this when writing a new one.
 - Put the hook's name in the story file as `plan.hook` (one of: caught, wronged, windfall, impossible-job, quiet-secret, odd-sight). Without it nothing is learned.
 - Change only that. Everything else stays as in the last Short, or we can't tell what worked.
 
@@ -21,9 +21,9 @@ Written by `node scripts/learn.mjs` on 2026-12-27 09:15 UTC. Don't edit by hand:
 
 ## Short by short
 
-- **2026-12-23-catch-yourself** 1,093 views, 53% stayed, 20 s watched (59%); Instagram 1,426 views, 24% skipped. SLOW START: 37% left between second 1 and second 6.
-- **2026-12-24-cake-sneeze** 1,056 views, 50% stayed, 25 s watched (73%); Instagram 228 views, 40% skipped. SLOW START: 25% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 40% skipped it, usual is 28%; NOT PASSED ON: 4 likes from 1056 views.
-- **2026-12-23-king-voice** 1,033 views, 44% stayed, 21 s watched (61%); Instagram 276 views, 36% skipped. SWIPED: 56% swiped away; SLOW START: 34% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 36% skipped it, usual is 28%.
+- **2026-12-23-catch-yourself** 1,093 views, 53% stayed, 20 s watched (59%); Instagram 1,427 views, 24% skipped. SLOW START: 37% left between second 1 and second 6.
+- **2026-12-24-cake-sneeze** 1,056 views, 50% stayed, 25 s watched (73%); Instagram 228 views, 40% skipped. SLOW START: 25% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 40% skipped it, usual is 29%; NOT PASSED ON: 4 likes from 1056 views.
+- **2026-12-23-king-voice** 1,033 views, 44% stayed, 21 s watched (61%); Instagram 276 views, 36% skipped. SWIPED: 56% swiped away; SLOW START: 34% left between second 1 and second 6; SKIPPED ON INSTAGRAM: 36% skipped it, usual is 29%.
 - **2026-12-22-red-telephone** 894 views, 48% stayed, 22 s watched (43%). SWIPED: 52% swiped away; LOST THE MIDDLE: about 31% left around line 2: "It rings once a year, at noon. Nobody lifts it.".
 - **2026-12-20-red-door** 418 views, 27% stayed, 23 s watched (41%). STALLED: 413 views in 48 h, usual is 952; SWIPED: 73% swiped away; SLOW START: 23% left between second 1 and second 6; LOST THE MIDDLE: about 33% left around line 2: "A lamp glows behind it. Twenty-one days."; NOT WATCHED: 23 s watched on average, 41% of it; our Shorts of this length usually get 52%.
 - **2026-12-19-burned-loaf** 572 views, 55% stayed, 61 s watched (73%). STALLED: 570 views in 48 h, usual is 952.
@@ -46,11 +46,11 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 **Watch time** (share of the video watched, against our Shorts of the same length)
 - **money, job, home or shame in the first 2 lines: yes** 5.1 points more watched: good (24 Shorts, clue)
 - **who the first line is about: someone else** 4.8 points more watched: good (39 Shorts, clue)
-- **last line is someone speaking: no** 4.3 points more watched: good (60 Shorts, clue)
-- **who the first line is about: you** 3.9 points more watched: good (17 Shorts, clue)
+- **last line is someone speaking: no** 4.2 points more watched: good (60 Shorts, clue)
+- **who the first line is about: you** 3.8 points more watched: good (17 Shorts, clue)
 
 **Instagram skips** (against the Reels posted around it)
-- **first sentence: 7 words or fewer** 3.9 points more skipped: bad (7 Shorts, clue)
+- nothing clear yet
 
 **Rejected by the owner (never make these, or anything close)**
 - 1. The quiet bet — REJECTED by the owner 2026-12-23, never make it
@@ -59,14 +59,14 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-18 | 11 | 338 | 987 | 48% |
-| 2026-12-11 | 21 | 653 | 1,192 | 55% |
-| 2026-12-04 | 17 | 1,013 | 1,156 | 51% |
-| 2026-11-27 | 18 | 1,021 | 1,183 | 51% |
+| 2026-12-19 | 9 | 413 | 987 | 49% |
+| 2026-12-12 | 20 | 595 | 1,086 | 55% |
+| 2026-12-05 | 19 | 1,058 | 1,192 | 52% |
+| 2026-11-28 | 17 | 1,011 | 1,183 | 50% |
 
 **Does a lower swipe rate go with more views here?** Link: 0.32 over all 129 Shorts, 0.10 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
-**Does watch time go with more views?** Link: 0.24 over 128 Shorts. **Do fewer Instagram skips go with more Instagram views?** Link: 0.52 over 29 Reels.
+**Does watch time go with more views?** Link: 0.23 over 128 Shorts. **Do fewer Instagram skips go with more Instagram views?** Link: 0.53 over 30 Reels.
 
 **Is this system any good?** Too early: 4 of its predictions can be checked so far (5 needed).
 
@@ -75,6 +75,6 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 | | now | first tier | full ads |
 |---|---|---|---|
 | subscribers | 103 | 500 | 1,000 |
-| Shorts views in 90 days | 125,607 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
+| Shorts views in 90 days | 126,482 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
 
-About 1,570 views a day lately (52% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.
+About 1,425 views a day lately (52% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.
