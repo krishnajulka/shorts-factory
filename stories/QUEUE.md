@@ -194,7 +194,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > I tried to let him in. The nails wouldn't move.
 > He sighed. "Same time tomorrow?"
 
-## 7. The goose's medal — READY (robot)
+## 7. The goose's medal — DONE 2026-12-29-pie-medal
 - hook: caught
 - kind: contest
 - title: I won the king's pie contest with a stolen pie 🥧
@@ -278,3 +278,29 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > I closed my eyes. The king laughed out loud.
 > "Finally," he said. "Somebody shortened my speech."
 
+
+## 11. The glued crown — READY (robot)
+- hook: caught
+- kind: prank
+- title: I glued the king's crown to his throne by mistake 👑
+- description: Send this to the friend who always grabs the wrong thing in the dark. #shorts #story #animation
+- comment: Who do you know who would say "only that it works"? 🧴
+- trouble: Pip glues the king's crown to the throne by mistake and the king arrives in one minute
+- stakes: Pip's job, and the king's crown
+- clock: the king is walking down the hall, one minute
+- payoff: the king walks in with the baker's chef hat glued to his own head (the baker's revenge for a prank, aimed at the wrong man) and asks Pip about glue; Pip says it works
+- first frame: Pip bent double with both hands round a golden crown, heels dug in, the whole throne tilting up off the floor with him, a glue pot spilling beside him, huge clock showing one minute to ten
+- places: the throne room (red carpet, tall doors, big clock), the long palace hall
+- picture notes: the glue pot is bright yellow and labelled GLUE in the first shot; the baker's chef hat sits on the table by the door in the first shot so the ending is fair; the goose pecks the crown in the middle; the doors in the last shot open wide with the king in the gap wearing the chef hat
+- score (robot, harsh): Opening 4, Clear 4, Trouble 4, Feeling 3, Surprise 3, Fresh 3, Picture 4. Owner: reject it if the ending is too small.
+
+> I glued the king's crown to his throne. By mistake.
+> I meant the baker's hat. It was dark. Both are round.
+> The king was one minute away.
+> I pulled. The throne came up off the floor.
+> I pulled harder. The throne followed me down the hall.
+> Butter didn't work. Soap didn't work. The goose bit it. That didn't work either.
+> The doors flew open. I sat on the throne and hid the crown under my cap.
+> The king walked in. The baker's chef hat was on his head.
+> "Pip," he said, "somebody glued this to me. Do you know anything about glue?"
+> I swallowed. "Only that it works."

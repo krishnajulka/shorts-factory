@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-29-pie-medal",
+  "title": "Pie Medal",
+  "format": "movie",
+  "youtube": {
+    "title": "I won the king's pie contest with a stolen pie 🥧",
+    "description": "Send this to the friend who takes credit for things they didn't do. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "Pip wins the king's pie contest with a stolen pie and blames a goose, then must bake a new one by noon. His oven explodes, he tells the truth, and the goose bites him.",
+  "comment": "Who do you know who would blame it on the goose? 🪿",
+  "plan": {
+    "hook": "caught",
+    "kind": "contest",
+    "trouble": "Pip wins the king's pie contest with a pie he stole, and the baker is standing right behind him",
+    "stakes": "Pip's name, and a gold medal he did not earn",
+    "clock": "the king wants another pie by noon",
+    "payoff": "Pip serves a flat black pie, tells the truth, and the king gives him the goose's medal for honesty; the goose bites him"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": [
+    "pie",
+    "contest",
+    "king",
+    "baker",
+    "goose",
+    "medal",
+    "oven",
+    "noon",
+    "honesty"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ff922b",
+      "name": "Baker"
+    }
+  },
+  "scenes": [
+    {
+      "id": "win",
+      "text": "I won the king's pie contest with a stolen pie.",
+      "speaker": "pip"
+    },
+    {
+      "id": "weep",
+      "text": "The king took one bite and wept.",
+      "speaker": "pip"
+    },
+    {
+      "id": "mum",
+      "text": "Behind me, the baker whispered, \"That's my mum's pie.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "goose",
+      "text": "The king stood up. \"Who made this?\" I pointed at a goose. The goose bowed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "medal",
+      "text": "The king gave the goose a gold medal.",
+      "speaker": "pip"
+    },
+    {
+      "id": "noon",
+      "text": "Then he said, \"Everyone bake another by noon.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "locked",
+      "text": "I ran to the bakery. The baker locked the door.",
+      "speaker": "pip"
+    },
+    {
+      "id": "oven",
+      "text": "So I baked one myself. The oven exploded.",
+      "speaker": "pip"
+    },
+    {
+      "id": "black",
+      "text": "At noon I carried in a flat, black pie. The king took one bite. \"Disgusting. Who made this?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "hand",
+      "text": "My hand shook. \"I did.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "honest",
+      "text": "He gave me the goose's medal. \"For honesty.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "bit",
+      "text": "The goose bit me.",
+      "speaker": "pip"
+    }
+  ]
+}
