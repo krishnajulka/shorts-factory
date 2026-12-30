@@ -1,10 +1,12 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-29 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
+Updated 2026-12-30 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28-ninth-floor | 1520 | 9 | 0 | 0 | 0 | 57.1 | 24.1 | 2026-12-28 | https://www.instagram.com/reel/Dhe6Thqg1XZ/ |
+| 2026-12-30-love-letter | 0 | 0 | 0 | 0 | 0 | - | - | 2026-12-30 | https://www.instagram.com/reel/DhkDbv6ocBj/ |
+| 2026-12-29-pie-medal | 194 | 2 | 0 | 0 | 0 | 42.2 | 42.9 | 2026-12-29 | https://www.instagram.com/reel/DhhfYixzxqX/ |
+| 2026-12-28-ninth-floor | 1521 | 9 | 0 | 0 | 0 | 57.0 | 24.2 | 2026-12-28 | https://www.instagram.com/reel/Dhe6Thqg1XZ/ |
 | 2026-12-27-bucket-crown | 308 | 0 | 0 | 0 | 0 | 44.3 | 32.6 | 2026-12-27 | https://www.instagram.com/reel/DhcUJfuT8G6/ |
 | 2026-12-26-sold-house | 487 | 6 | 0 | 0 | 0 | 59.1 | 30.3 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
 | 2026-12-25-empty-envelopes | 1408 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |

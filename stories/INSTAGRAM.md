@@ -65,3 +65,4 @@ checks this list so a story is never posted twice.
 - 2026-12-27 — 2026-12-27-bucket-crown — https://www.instagram.com/reel/DhcUJfuT8G6/ (full screen movie)
 - 2026-12-28 — 2026-12-28-ninth-floor — https://www.instagram.com/reel/Dhe6Thqg1XZ/ (full screen movie)
 - 2026-12-29 — 2026-12-29-pie-medal — https://www.instagram.com/reel/DhhfYixzxqX/ (full screen movie)
+- 2026-12-30 — 2026-12-30-love-letter — https://www.instagram.com/reel/DhkDbv6ocBj/ (full screen movie)

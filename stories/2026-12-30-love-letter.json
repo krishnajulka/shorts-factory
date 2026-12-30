@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-30-love-letter",
+  "title": "Love Letter",
+  "format": "movie",
+  "youtube": {
+    "title": "I read the king's love letter out loud to the whole market 💌",
+    "description": "Send this to the friend who reads everything out loud. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "Pip reads the king's secret love letter aloud in the market and everyone thinks Brenda is the baker. He claims he wrote it, the baker chases him with a rolling pin, and Brenda turns out to be the king's goose.",
+  "comment": "Who do you know who would read your letter out loud? 💌",
+  "plan": {
+    "hook": "caught",
+    "kind": "secret",
+    "trouble": "Pip reads the king's secret love letter aloud, the whole market thinks Brenda is the baker, and the king is hiding behind a cheese stall",
+    "stakes": "Pip's job, the baker's feelings and the king's pride",
+    "clock": "the king arrives in ten seconds",
+    "payoff": "Pip claims he wrote it, the baker falls for him, and the king admits Brenda is his goose; the baker hits Pip with the pie anyway"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": [
+    "letter",
+    "king",
+    "market",
+    "baker",
+    "Brenda",
+    "goose",
+    "poem",
+    "pie",
+    "fountain"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ff922b",
+      "name": "Baker"
+    }
+  },
+  "scenes": [
+    {
+      "id": "read",
+      "text": "I read the king's love letter out loud.",
+      "speaker": "pip"
+    },
+    {
+      "id": "list",
+      "text": "It looked like a shopping list.",
+      "speaker": "pip"
+    },
+    {
+      "id": "dear",
+      "text": "\"Dear Brenda, I think about you every day.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "faint",
+      "text": "The whole market gasped. The baker fainted into a pie.",
+      "speaker": "pip"
+    },
+    {
+      "id": "yell",
+      "text": "\"Brenda is the baker!\" a man yelled.",
+      "speaker": "pip"
+    },
+    {
+      "id": "hide",
+      "text": "Then the king arrived, hiding behind a cheese stall.",
+      "speaker": "pip"
+    },
+    {
+      "id": "shout",
+      "text": "I had ten seconds. So I shouted, \"I wrote it! It's my poem!\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "woke",
+      "text": "The baker woke up. \"Pip, I love you too.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "chase",
+      "text": "She chased me round the fountain with a rolling pin.",
+      "speaker": "pip"
+    },
+    {
+      "id": "king",
+      "text": "The king stepped out. \"He didn't write it. Brenda is my goose.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "honk",
+      "text": "The goose honked. The baker hit me with the pie anyway.",
+      "speaker": "pip"
+    }
+  ]
+}

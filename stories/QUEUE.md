@@ -225,7 +225,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > The goose bit me.
 
 
-## 8. The love letter — READY (robot)
+## 8. The love letter — DONE 2026-12-30-love-letter
 - hook: caught
 - kind: secret
 - title: I read the king's love letter out loud to the whole market 💌
@@ -304,3 +304,31 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > The king walked in. The baker's chef hat was on his head.
 > "Pip," he said, "somebody glued this to me. Do you know anything about glue?"
 > I swallowed. "Only that it works."
+
+
+## 12. The sofa cake — READY (robot)
+- hook: windfall
+- kind: plan
+- title: A ten-foot cake appeared on my doorstep 🎂
+- description: Send this to the friend who eats first and asks questions later. #shorts #story #animation
+- comment: Who do you know who would eat the roof first? 🎂
+- trouble: Pip eats a giant cake that was the king's, and the king's party is at noon
+- stakes: Pip's job, and the king's birthday
+- clock: the king's party at noon
+- payoff: Pip bakes a fake cake from bread, cheese and his own sofa, and the king loves it more than the real one
+- first frame: Pip up to his waist inside a ten-foot cake with cream on his whole face, a huge bite taken out of the roof, a guard in the doorway behind him pointing at a card that says HAPPY BIRTHDAY
+- places: Pip's front door with the giant cake, the bakery, the palace throne room
+- picture notes: the cake is bright pink with one lit candle on top, seen small in every shot of it; the sofa is bright green and seen in Pip's room early; the guard from line 4 is in the last shot too, hand over his eyes
+- score (robot, harsh): Opening 4, Clear 5, Trouble 4, Feeling 3, Surprise 3, Fresh 3, Picture 5. Owner: reject it if the ending is too small.
+
+> A ten-foot cake appeared on my doorstep.
+> The card said, "Happy birthday." I took it personally.
+> I ate a window. I ate the door. I ate half the roof.
+> Then a guard knocked. "That's the king's cake. His party is at noon."
+> I had two hours and an empty doorstep. So I ran to the bakery.
+> The baker laughed. "Ten feet? I only make ten inches."
+> So I built a new cake out of bread, cheese, and my own sofa.
+> I covered it in cream and stuck on a candle.
+> At noon, the king took one big bite. He chewed. He swallowed.
+> "Delicious," he said. "What is the crunchy bit?"
+> "Spring," I said. He ate another slice.
