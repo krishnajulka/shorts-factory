@@ -251,7 +251,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > The king stepped out. "He didn't write it. Brenda is my goose."
 > The goose honked. The baker hit me with the pie anyway.
 
-## 10. The goat prize — READY (robot)
+## 10. The goat prize — DONE 2026-12-31-goat-prize
 - hook: windfall
 - kind: rescue
 - title: I won the king's raffle. The prize was a goat 🐐
@@ -332,3 +332,31 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > At noon, the king took one big bite. He chewed. He swallowed.
 > "Delicious," he said. "What is the crunchy bit?"
 > "Spring," I said. He ate another slice.
+
+
+## 13. The castle in my name — READY (robot)
+- hook: wronged
+- kind: mixup
+- title: Somebody bought a castle in my name 🏰
+- description: Send this to the friend who talks to anyone about anything. #shorts #story #animation
+- comment: Who do you know who would shout "I'll take it" at a pet shop window? 🦜
+- trouble: a bill for a four-million-coin castle arrives at Pip's door, signed with his name, due at five
+- stakes: jail, and Pip's whole life savings
+- clock: the bill is due at five o'clock, and the clock tower shows ten to
+- payoff: the buyer is a pet-shop parrot that copied Pip's loud voice through the window; the king cancels the castle and makes Pip keep the parrot, which says it is cheaper than him
+- first frame: Pip holding up a huge bill with a castle drawn on it and a row of zeros, his mouth wide open, a clerk behind a counter pointing at the signature "PIP", the big clock behind them at ten to five
+- places: Pip's front door, the bank counter, the market with a pet shop window, the palace steps
+- picture notes: the parrot is bright red and sits in a cage in the pet shop window in every market shot, small but big enough to see, beak open; the signature is huge on the bill; the last shot has the parrot on Pip's shoulder, its beak right beside his ear
+- score (robot, harsh): Opening 4, Clear 4, Trouble 4, Feeling 3, Surprise 3, Fresh 4, Picture 4. Owner: reject it if the parrot is guessed too early.
+
+> Somebody just bought a castle in my name.
+> The bill came to my door. Four million coins, due at five.
+> I ran to the bank. "You signed it yourself," said the clerk.
+> I ran to the castle. A man in a tall hat bowed. "Welcome home, sir."
+> I ran through the market, panting. A voice yelled, "I'll take the castle!"
+> It was my voice. It came from a pet shop window.
+> A red parrot sat in a cage, shouting my words at everyone who walked past.
+> I grabbed the cage. It was one minute to five.
+> I dragged the parrot up to the king. It screamed, "Sign here! Yapton Post!"
+> The king covered his ears. "Cancel the castle. The bird stays with you."
+> The parrot looked at me. "Cheaper than you," it said.

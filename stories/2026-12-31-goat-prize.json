@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-31-goat-prize",
+  "title": "Goat Prize",
+  "format": "movie",
+  "youtube": {
+    "title": "The king's raffle prize was a goat, and I won it 🐐",
+    "description": "Send this to the friend who wins things they never wanted. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Pip wins a goat that eats his hat, boots and mailbag, then has to get it to the palace by noon or lose his job. The goat eats the carpet and then the king's very long speech, and the king thanks Pip for shortening it.",
+  "comment": "Who do you know who would let the goat eat the speech? 🐐",
+  "plan": {
+    "hook": "windfall",
+    "kind": "rescue",
+    "trouble": "Pip wins a goat that eats everything, and it must reach the palace by noon",
+    "stakes": "Pip's job, and the king's big speech",
+    "clock": "the palace bell at noon",
+    "payoff": "the goat eats the king's very long speech and the king thanks Pip for shortening it"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["goat", "raffle", "king", "palace", "speech", "noon", "carpet", "bread", "throne"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "King" },
+    "baker": { "species": "bean", "color": "#ff922b", "name": "Baker" }
+  },
+  "scenes": [
+    { "id": "prize", "text": "The king's raffle prize was a goat. I won it.", "speaker": "pip" },
+    { "id": "ate", "text": "It ate my hat, my boots, and my mailbag.", "speaker": "pip" },
+    { "id": "note", "text": "A note said, \"Bring the goat to the palace by noon, or lose your job.\"", "speaker": "pip" },
+    { "id": "market", "text": "So I pushed it through the market. It ate the baker's bread.", "speaker": "pip" },
+    { "id": "steps", "text": "I dragged it up the palace steps. It ate the red carpet.", "speaker": "pip" },
+    { "id": "bell", "text": "The noon bell rang. The king looked down at me.", "speaker": "pip" },
+    { "id": "speech", "text": "\"Where is my speech?\" he said. \"I had it ready.\"", "speaker": "pip" },
+    { "id": "throne", "text": "The goat was sitting on his throne.", "speaker": "pip" },
+    { "id": "chew", "text": "It was chewing a very long piece of paper.", "speaker": "pip" },
+    { "id": "laugh", "text": "I closed my eyes. The king laughed out loud.", "speaker": "pip" },
+    { "id": "short", "text": "\"Finally,\" he said. \"Somebody shortened my speech.\"", "speaker": "pip" }
+  ]
+}
