@@ -279,7 +279,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > "Finally," he said. "Somebody shortened my speech."
 
 
-## 11. The glued crown — READY (robot)
+## 11. The glued crown — DONE 2027-01-01-glued-crown
 - hook: caught
 - kind: prank
 - title: I glued the king's crown to his throne by mistake 👑
@@ -360,3 +360,31 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > I dragged the parrot up to the king. It screamed, "Sign here! Yapton Post!"
 > The king covered his ears. "Cancel the castle. The bird stays with you."
 > The parrot looked at me. "Cheaper than you," it said.
+
+
+## 14. The scarecrow's job — READY (robot)
+- hook: wronged
+- kind: contest
+- title: My boss gave my job to a scarecrow 🌾
+- description: Send this to the friend who talks more than they work. #shorts #story #animation
+- comment: Who do you know who the crows would ask to stop talking? 🐦‍⬛
+- trouble: the boss replaces Pip with a scarecrow that never talks and never stops, and Pip has until five to prove he is better
+- stakes: Pip's job
+- clock: the post office bell at five o'clock
+- payoff: the boss says Pip's talking is the problem, gives the scarecrow the medal and Pip's bag, and gives Pip the scarecrow's old job in the field, where the crows ask him to stop talking
+- first frame: a scarecrow in Pip's cap and mailbag standing proudly on the post office counter with a letter in its stick hand, Pip's huge shocked face right beside it, the boss pointing at the door behind them, the wall clock at nine
+- places: the post office (counter, pigeonholes, wall clock), the market street, the clock tower, the field with the scarecrow pole
+- picture notes: the scarecrow is the same straw yellow and wears a red scarf in every shot; three crows sit on it from the market shot onwards; the last shot is the field, Pip on the pole with the scarf round his neck and a crow on each shoulder and one on his head, his mouth open mid-word
+- score (robot, harsh): Opening 4, Clear 5, Trouble 4, Feeling 3, Surprise 4, Fresh 4, Picture 4. Owner: reject it if a scarecrow feels too odd.
+
+> My boss gave my job to a scarecrow.
+> "It never talks," he said. "It never takes a break."
+> I had until five o'clock to prove I was better.
+> I raced it through the market. The crows carried its bag. I carried mine.
+> I took a shortcut through the river. I came out soaked. The scarecrow was waiting, dry.
+> By noon, the whole town was cheering it.
+> So I climbed the clock tower and yelled, "I can talk!"
+> My boss winced. "Yes. That's the problem."
+> At five, he gave the scarecrow a medal, and my bag.
+> Then he gave me the scarecrow's old job.
+> I've been in the field a week. Yesterday, the crows asked me to stop talking.

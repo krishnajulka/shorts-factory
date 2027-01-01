@@ -67,3 +67,4 @@ checks this list so a story is never posted twice.
 - 2026-12-29 — 2026-12-29-pie-medal — https://www.instagram.com/reel/DhhfYixzxqX/ (full screen movie)
 - 2026-12-30 — 2026-12-30-love-letter — https://www.instagram.com/reel/DhkDbv6ocBj/ (full screen movie)
 - 2026-12-31 — 2026-12-31-goat-prize — https://www.instagram.com/reel/DhmpS58ISxy/ (full screen movie)
+- 2027-01-01 — 2027-01-01-glued-crown — https://www.instagram.com/reel/DhpMu77B1AU/ (full screen movie)

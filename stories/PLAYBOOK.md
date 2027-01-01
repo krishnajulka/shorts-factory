@@ -1,11 +1,11 @@
 # Playbook
 
-Written by `node scripts/learn.mjs` on 2026-12-31 07:02 UTC. Don't edit by hand: it is rewritten every day.
+Written by `node scripts/learn.mjs` on 2027-01-01 06:34 UTC. Don't edit by hand: it is rewritten every day.
 **These are orders for the next script.** The owner's rules in STORY_GUIDE.md always win (length, movie style, one a day).
 
 ## Next script
 
-- **Try this hook: wronged** (someone cheats, blames or robs Pip). Used 1 time, +1.4 points so far. A READY script in QUEUE.md goes first; use this when writing a new one.
+- **Try this hook: wronged** (someone cheats, blames or robs Pip). Used 1 time, +1.3 points so far. A READY script in QUEUE.md goes first; use this when writing a new one.
 - Put the hook's name in the story file as `plan.hook` (one of: caught, wronged, windfall, impossible-job, quiet-secret, odd-sight). Without it nothing is learned.
 - Change only that. Everything else stays as in the last Short, or we can't tell what worked.
 
@@ -22,7 +22,7 @@ Written by `node scripts/learn.mjs` on 2026-12-31 07:02 UTC. Don't edit by hand:
 ## Short by short
 
 - **2026-12-27-bucket-crown** 913 views, 51% stayed, 17 s watched (69%); Instagram 308 views, 33% skipped. SLOW START: 34% left between second 1 and second 6; NOT PASSED ON: 4 likes from 913 views.
-- **2026-12-26-sold-house** 1,002 views, 45% stayed, 27 s watched (118%); Instagram 488 views, 30% skipped. SWIPED: 55% swiped away.
+- **2026-12-26-sold-house** 1,001 views, 45% stayed, 26 s watched (114%); Instagram 488 views, 30% skipped. SWIPED: 55% swiped away.
 - **2026-12-25-empty-envelopes** 885 views, 49% stayed, 22 s watched (65%); Instagram 1,408 views, 29% skipped. SWIPED: 51% swiped away; SLOW START: 42% left between second 1 and second 6.
 - **2026-12-24-kings-million** 1,006 views, 52% stayed, 20 s watched (60%); Instagram 1,432 views, 26% skipped. SLOW START: 41% left between second 1 and second 6; NOT PASSED ON: 4 likes from 1006 views.
 - **2026-12-23-catch-yourself** 1,093 views, 53% stayed, 20 s watched (59%); Instagram 1,427 views, 24% skipped. SLOW START: 37% left between second 1 and second 6.
@@ -44,12 +44,12 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 - **posted (UTC): 09:00-14:00** -2.5 points of stayed, -3% views (21 Shorts, clue)
 
 **Watch time** (share of the video watched, against our Shorts of the same length)
-- **money, job, home or shame in the first 2 lines: yes** 6.4 points more watched: good (27 Shorts, clue)
-- **title: statement** 4.6 points more watched: good (37 Shorts, clue)
+- **money, job, home or shame in the first 2 lines: yes** 6.3 points more watched: good (27 Shorts, clue)
+- **title: statement** 4.5 points more watched: good (37 Shorts, clue)
 - **last line is someone speaking: no** 4.3 points more watched: good (62 Shorts, clue)
-- **first sentence: 8-10 words** 3.8 points more watched: good (36 Shorts, clue)
 - **who the first line is about: you** 3.8 points more watched: good (17 Shorts, clue)
-- **someone speaks in the first 3 lines: yes** 3.6 points more watched: good (64 Shorts, clue)
+- **first sentence: 8-10 words** 3.7 points more watched: good (36 Shorts, clue)
+- **someone speaks in the first 3 lines: yes** 3.5 points more watched: good (64 Shorts, clue)
 
 **Instagram skips** (against the Reels posted around it)
 - nothing clear yet
@@ -61,10 +61,10 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 
 | 7 days from | Shorts | middle views at 48 h | best at 48 h | stayed |
 |---|---|---|---|---|
-| 2026-12-22 | 6 | 937 | 1,208 | 50% |
-| 2026-12-15 | 19 | 413 | 1,086 | 56% |
-| 2026-12-08 | 19 | 961 | 1,192 | 53% |
-| 2026-12-01 | 18 | 1,004 | 1,183 | 51% |
+| 2026-12-23 | 5 | 890 | 1,208 | 51% |
+| 2026-12-16 | 17 | 338 | 1,086 | 50% |
+| 2026-12-09 | 20 | 891 | 1,192 | 55% |
+| 2026-12-02 | 17 | 1,011 | 1,183 | 52% |
 
 **Does a lower swipe rate go with more views here?** Link: 0.31 over all 133 Shorts, 0.05 over the last 30 (0 = none, 1 = perfect). If the second number stays near 0, tell the owner: swipes alone are not what is holding us back.
 
@@ -77,6 +77,6 @@ Points of "stayed" compared with Shorts posted within 10 days. *Solid* = many Sh
 | | now | first tier | full ads |
 |---|---|---|---|
 | subscribers | 105 | 500 | 1,000 |
-| Shorts views in 90 days | 129,659 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
+| Shorts views in 90 days | 130,452 | 3,000,000 | 10,000,000 (20,000,000 from 2027-02-01) |
 
-About 1,168 views a day lately (51% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.
+About 1,097 views a day lately (49% stayed); the first tier needs about 33,333 a day for 90 days. Steady ~1,000-view Shorts can't reach that: it takes breakouts, so the target is a Short with 70%+ stayed that people share.

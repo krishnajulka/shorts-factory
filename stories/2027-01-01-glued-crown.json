@@ -1,0 +1,42 @@
+{
+  "id": "2027-01-01-glued-crown",
+  "title": "Glued Crown",
+  "format": "movie",
+  "youtube": {
+    "title": "I glued the king's crown to his throne by mistake 👑",
+    "description": "Send this to the friend who always grabs the wrong thing in the dark. #shorts #story #animation",
+    "tags": ["shorts", "story", "animation"]
+  },
+  "logline": "Pip glues the king's crown to the throne by mistake and the king is one minute away. Butter, soap and a goose fail, so he hides the crown under his cap and the king walks in with the baker's chef hat glued to his own head, asking Pip about glue.",
+  "comment": "Who do you know who would say \"only that it works\"? 🧴",
+  "plan": {
+    "hook": "caught",
+    "kind": "prank",
+    "trouble": "Pip glues the king's crown to the throne by mistake and the king arrives in one minute",
+    "stakes": "Pip's job, and the king's crown",
+    "clock": "the king is walking down the hall, one minute",
+    "payoff": "the king walks in with the baker's chef hat glued to his own head and asks Pip about glue; Pip says it works"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": ["glue", "crown", "throne", "king", "baker", "chef hat", "goose", "butter", "soap", "doors"],
+  "cast": {
+    "pip": { "species": "bean", "color": "#69db7c", "name": "Pip" },
+    "king": { "species": "bean", "color": "#9775fa", "name": "King" },
+    "baker": { "species": "bean", "color": "#ff922b", "name": "Baker" }
+  },
+  "scenes": [
+    { "id": "glued", "text": "I glued the king's crown to his throne. By mistake.", "speaker": "pip" },
+    { "id": "dark", "text": "I meant the baker's hat. It was dark. Both are round.", "speaker": "pip" },
+    { "id": "minute", "text": "The king was one minute away.", "speaker": "pip" },
+    { "id": "pull", "text": "I pulled. The throne came up off the floor.", "speaker": "pip" },
+    { "id": "harder", "text": "I pulled harder. The throne followed me down the hall.", "speaker": "pip" },
+    { "id": "butter", "text": "Butter didn't work. Soap didn't work. The goose bit it. That didn't work either.", "speaker": "pip" },
+    { "id": "doors", "text": "The doors flew open. I sat on the throne and hid the crown under my cap.", "speaker": "pip" },
+    { "id": "walked", "text": "The king walked in. The baker's chef hat was on his head.", "speaker": "pip" },
+    { "id": "sticky", "text": "\"Pip,\" he said, \"somebody glued this to me. Do you know anything about glue?\"", "speaker": "pip" },
+    { "id": "works", "text": "I swallowed. \"Only that it works.\"", "speaker": "pip" }
+  ]
+}

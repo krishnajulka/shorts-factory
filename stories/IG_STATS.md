@@ -1,13 +1,14 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2026-12-31 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
+Updated 2027-01-01 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30-love-letter | 1091 | 7 | 0 | 0 | 0 | 61.9 | 25.1 | 2026-12-30 | https://www.instagram.com/reel/DhkDbv6ocBj/ |
+| 2026-12-31-goat-prize | 227 | 1 | 0 | 0 | 0 | 35.9 | 27.8 | 2026-12-31 | https://www.instagram.com/reel/DhmpS58ISxy/ |
+| 2026-12-30-love-letter | 1137 | 7 | 0 | 0 | 0 | 61.6 | 25.8 | 2026-12-30 | https://www.instagram.com/reel/DhkDbv6ocBj/ |
 | 2026-12-29-pie-medal | 194 | 2 | 0 | 0 | 0 | 42.2 | 42.9 | 2026-12-29 | https://www.instagram.com/reel/DhhfYixzxqX/ |
 | 2026-12-28-ninth-floor | 1522 | 9 | 0 | 0 | 0 | 56.9 | 24.3 | 2026-12-28 | https://www.instagram.com/reel/Dhe6Thqg1XZ/ |
-| 2026-12-27-bucket-crown | 308 | 0 | 0 | 0 | 0 | 44.3 | 32.6 | 2026-12-27 | https://www.instagram.com/reel/DhcUJfuT8G6/ |
+| 2026-12-27-bucket-crown | 309 | 0 | 0 | 0 | 0 | 44.1 | 32.9 | 2026-12-27 | https://www.instagram.com/reel/DhcUJfuT8G6/ |
 | 2026-12-26-sold-house | 488 | 6 | 0 | 0 | 0 | 59.0 | 30.2 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
 | 2026-12-25-empty-envelopes | 1408 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
 | 2026-12-24-kings-million | 1432 | 8 | 0 | 0 | 0 | 42.9 | 25.7 | 2026-12-24 | https://www.instagram.com/reel/DhUnQL_M6Fm/ |
@@ -30,3 +31,5 @@ Note (Dec 28): bucket-crown, 24 s, 307 views at ~24 h, 0 likes. Earlier note: th
 Note (Dec 29): ninth-floor (33 s, mystery) 1,520 views, 57% watched, skip 24%: best of the 30-35 s Reels along with Dec 23-25; the two 22-24 s Reels (sold-house, bucket-crown) got 487 and 308. Still 0 shares and 0 comments.
 
 Note (Dec 31): love-letter (29 s, secret) 1,091 views, 7 likes, 61.9% watched, skip 25% at ~24 h: best watched % of any 30-35 s Reel. Still 0 shares and 0 comments on all 15.
+
+Note (Jan 1): goat-prize (30 s) 227 views, 1 like, 35.9% watched, skip 27.8% at ~24 h: the weakest watched % of the 30-35 s Reels. Still 0 shares and 0 comments on all 15.

@@ -7,6 +7,8 @@ Keep under 30 bullets; cite stories; label 1-2 Short results as hypotheses.
 ## Next experiment
 
 **RESULT of the owner's Dec 23-27 test (written 2026-12-30):** the five 30-35 s Shorts of Dec 23-27 have a median of 1,001 views (885-1,093) and 51% stayed (44-53%), against 1,032 for the 33 s Shorts of Dec 6-12 and 162 for Dec 17-19. So 30-35 s with a different story daily matches the best old length and is far better than the 80 s ones, but it did not break through: nothing is near the 3M tier.
+**2027-01-01 run (hypothesis, one Short):** glued-crown (prank, caught; queued 105-word script, 29.1 s): arms that reach a glued crown cross the bean's face, so draw the arms before the body and only the hands after the prop; a king with both hands up on his hat needs the arms outside his body outline or they read as bars over his face; a goose standing on the throne seat works as the third actor in a close-up. Instagram: goat-prize (30 s) 227 views, 35.9% watched, the lowest watched % of any 30-35 s Reel.
+
 **2026-12-31 run (hypothesis, one Short):** goat-prize (rescue, windfall; queued 110-word script, 30.4 s): a side-view goat flipped to face left needs its tag text and mouth item counter-flipped or the words mirror; a sitting goat needs the king drawn well away from its head or the held paper lands on his face; hands over eyes only read when the circles are bigger than the eyes (r 44), same-colour small ones vanish. Instagram: love-letter (29 s) got 1,091 views and 61.9% watched, the best watched % of any 30-35 s Reel.
 
 **2026-12-30 run (hypothesis, one Short):** love-letter (secret, caught): a goose with a pink bow in every crowd shot lets the final line land; keep the letter pink and huge in the first frame.
