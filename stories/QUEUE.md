@@ -306,7 +306,7 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > I swallowed. "Only that it works."
 
 
-## 12. The sofa cake — READY (robot)
+## 12. The sofa cake — DONE 2027-01-02-sofa-cake
 - hook: windfall
 - kind: plan
 - title: A ten-foot cake appeared on my doorstep 🎂
@@ -388,3 +388,30 @@ and everything REJECTED, and score it as in step 4 of the run. The owner can rej
 > At five, he gave the scarecrow a medal, and my bag.
 > Then he gave me the scarecrow's old job.
 > I've been in the field a week. Yesterday, the crows asked me to stop talking.
+
+
+## 15. The toll bridge — READY (robot)
+- hook: wronged
+- kind: plan
+- title: The baker put a toll on the only bridge to my house 🌉
+- description: Send this to the friend who would charge you to walk past their house. #shorts #story #animation
+- comment: Who do you know who would pay the singer to stop? 🎤
+- trouble: the baker charges Pip a coin each way on the only bridge home, and Pip must get the king's letter across by five
+- stakes: Pip's job, and the letter
+- clock: the king's letter is due by five o'clock
+- payoff: Pip earns forty coins by singing until the crowd pays him to stop, and the soggy letter is the king's fine to the baker for building a bridge without asking
+- first frame: Pip in the middle of a wooden bridge holding up two coins, the baker in a toll booth hat-first at the end with his hand out, a long queue behind Pip, the big clock at ten to five
+- places: the bridge over the river (toll booth, queue, water), the market, the palace steps
+- picture notes: the toll sign with a huge "1 COIN" is in every bridge shot; the king's red wax seal on the letter is big in the first frame, so the ending is fair; the last shot has the baker's booth with a huge FINE notice stuck on it
+- score (robot, harsh): Opening 4, Clear 5, Trouble 4, Feeling 3, Surprise 4, Fresh 4, Picture 4. Owner: reject it if the bridge is too plain.
+
+> The baker put a toll on the only bridge to my house.
+> One coin each way. I had two coins.
+> I also had a letter for the king, due by five.
+> I paid. I crossed. The wind took the letter into the river.
+> I swam after it. The baker charged me for the swimming.
+> I crossed back. He charged me again. I was out of coins.
+> So I stood in the middle of the bridge and sang. Very loudly.
+> A crowd gathered. Each person paid me a coin to stop.
+> I crossed with forty coins and one soggy letter.
+> The king read it and smiled. "It's a fine," he said. "For the baker. Nobody asked me about the bridge."

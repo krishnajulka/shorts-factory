@@ -1,17 +1,18 @@
 # Instagram stats (@yappercoreig)
 
-Updated 2027-01-01 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
+Updated 2027-01-02 via vidIQ (5 credits). Story ids from INSTAGRAM.md where known.
 
 | story | views | likes | comments | shares | saves | avg watched % | skip rate % | posted | permalink |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31-goat-prize | 227 | 1 | 0 | 0 | 0 | 35.9 | 27.8 | 2026-12-31 | https://www.instagram.com/reel/DhmpS58ISxy/ |
+| 2027-01-01-glued-crown | 344 | 0 | 0 | 0 | 0 | 26.9 | 49.6 | 2027-01-01 | https://www.instagram.com/reel/DhpMu77B1AU/ |
+| 2026-12-31-goat-prize | 228 | 1 | 0 | 0 | 0 | 35.7 | 28.2 | 2026-12-31 | https://www.instagram.com/reel/DhmpS58ISxy/ |
 | 2026-12-30-love-letter | 1137 | 7 | 0 | 0 | 0 | 61.6 | 25.8 | 2026-12-30 | https://www.instagram.com/reel/DhkDbv6ocBj/ |
 | 2026-12-29-pie-medal | 194 | 2 | 0 | 0 | 0 | 42.2 | 42.9 | 2026-12-29 | https://www.instagram.com/reel/DhhfYixzxqX/ |
 | 2026-12-28-ninth-floor | 1522 | 9 | 0 | 0 | 0 | 56.9 | 24.3 | 2026-12-28 | https://www.instagram.com/reel/Dhe6Thqg1XZ/ |
 | 2026-12-27-bucket-crown | 309 | 0 | 0 | 0 | 0 | 44.1 | 32.9 | 2026-12-27 | https://www.instagram.com/reel/DhcUJfuT8G6/ |
 | 2026-12-26-sold-house | 488 | 6 | 0 | 0 | 0 | 59.0 | 30.2 | 2026-12-26 | https://www.instagram.com/reel/DhaxtgJxKS9/ |
-| 2026-12-25-empty-envelopes | 1408 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
-| 2026-12-24-kings-million | 1432 | 8 | 0 | 0 | 0 | 42.9 | 25.7 | 2026-12-24 | https://www.instagram.com/reel/DhUnQL_M6Fm/ |
+| 2026-12-25-empty-envelopes | 1410 | 19 | 0 | 0 | 0 | 41.0 | 29.3 | 2026-12-25 | https://www.instagram.com/reel/DhXOEj-Avn1/ |
+| 2026-12-24-kings-million | 1434 | 8 | 0 | 0 | 0 | 42.9 | 25.7 | 2026-12-24 | https://www.instagram.com/reel/DhUnQL_M6Fm/ |
 | 2026-12-23-catch-yourself | 1427 | 14 | 0 | 0 | 0 | 45.5 | 23.6 | 2026-12-23 | https://www.instagram.com/reel/DhSCymuiLN1/ |
 | 2026-12-24-cake-sneeze | 228 | 5 | 0 | 0 | 0 | 40.7 | 40 | 2026-12-22 | https://www.instagram.com/reel/DhQscqfKojp/ |
 | 2026-12-23-king-voice | 276 | 4 | 0 | 0 | 0 | 43.0 | 36.2 | 2026-12-22 | https://www.instagram.com/reel/DhPyq0WIT4b/ |

@@ -1,0 +1,129 @@
+{
+  "id": "2027-01-02-sofa-cake",
+  "title": "Sofa Cake",
+  "format": "movie",
+  "youtube": {
+    "title": "A ten-foot cake appeared on my doorstep 🎂",
+    "description": "Send this to the friend who eats first and asks questions later. #shorts #story #animation",
+    "tags": [
+      "shorts",
+      "story",
+      "animation"
+    ]
+  },
+  "logline": "A ten-foot house-shaped cake appears on Pip's doorstep and he eats a window, the door and half the roof. It is the king's birthday cake, due at noon, so Pip builds a new one from bread, cheese and his own sofa, and the king loves it and asks about the crunchy bit.",
+  "comment": "Who do you know who would eat the roof first? 🎂",
+  "plan": {
+    "hook": "windfall",
+    "kind": "plan",
+    "trouble": "Pip eats a giant cake that was the king's, and the king's party is at noon",
+    "stakes": "Pip's job, and the king's birthday",
+    "clock": "the king's party at noon",
+    "payoff": "Pip bakes a fake cake from bread, cheese and his own sofa, and the king loves it more than the real one"
+  },
+  "narrator": "liam",
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "music": "playful",
+  "keywords": [
+    "cake",
+    "birthday",
+    "king",
+    "sofa",
+    "baker",
+    "bakery",
+    "spring",
+    "guard",
+    "noon",
+    "cream"
+  ],
+  "cast": {
+    "pip": {
+      "species": "bean",
+      "color": "#69db7c",
+      "name": "Pip"
+    },
+    "king": {
+      "species": "bean",
+      "color": "#9775fa",
+      "name": "King"
+    },
+    "baker": {
+      "species": "bean",
+      "color": "#ff922b",
+      "name": "Baker"
+    },
+    "guard": {
+      "species": "bean",
+      "color": "#4dabf7",
+      "name": "Guard"
+    },
+    "dame": {
+      "species": "bean",
+      "color": "#f783ac",
+      "name": "Dame"
+    },
+    "lord": {
+      "species": "bean",
+      "color": "#ffd43b",
+      "name": "Lord"
+    }
+  },
+  "scenes": [
+    {
+      "id": "cake",
+      "text": "A ten-foot cake appeared on my doorstep.",
+      "speaker": "pip"
+    },
+    {
+      "id": "card",
+      "text": "The card said, \"Happy birthday.\" I took it personally.",
+      "speaker": "pip"
+    },
+    {
+      "id": "ate",
+      "text": "I ate a window. I ate the door. I ate half the roof.",
+      "speaker": "pip"
+    },
+    {
+      "id": "guard",
+      "text": "Then a guard knocked. \"That's the king's cake. His party is at noon.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "bakery",
+      "text": "I had two hours and an empty doorstep. So I ran to the bakery.",
+      "speaker": "pip"
+    },
+    {
+      "id": "laughed",
+      "text": "The baker laughed. \"Ten feet? I only make ten inches.\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "built",
+      "text": "So I built a new cake out of bread, cheese, and my own sofa.",
+      "speaker": "pip"
+    },
+    {
+      "id": "cream",
+      "text": "I covered it in cream and stuck on a candle.",
+      "speaker": "pip"
+    },
+    {
+      "id": "noon",
+      "text": "At noon, the king took one big bite. He chewed. He swallowed.",
+      "speaker": "pip"
+    },
+    {
+      "id": "crunchy",
+      "text": "\"Delicious,\" he said. \"What is the crunchy bit?\"",
+      "speaker": "pip"
+    },
+    {
+      "id": "spring",
+      "text": "\"Spring,\" I said. He ate another slice.",
+      "speaker": "pip"
+    }
+  ]
+}
